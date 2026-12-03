@@ -1,0 +1,965 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="is" xml:lang="is"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>9&nbsp; Föll og nokkrar gerðir af líkönum – Hagnýtt stærðfræði í kennslu og námi</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./K-Likon-skolar.html" rel="next">
+<link href="./K-Trje-prof.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-01a495efc5497ac6e3f5457e7ed18e65.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Engar niðurstöður",
+    "search-matching-documents-text": "Skjöl sem passa",
+    "search-copy-link-title": "Afrita krækju í leitarglugga",
+    "search-hide-matches-text": "Fela aðrar samsvarandi niðurstöður",
+    "search-more-match-text": "önnur samsvörun í þessu skjali",
+    "search-more-matches-text": "aðrar samsvaranir í þessu skjali",
+    "search-clear-button-title": "Eyða",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Hætta við",
+    "search-submit-button-title": "Senda inn",
+    "search-label": "Leita"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Verkfærastika">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Víxla hliðarslá" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Brauðmolaslóð"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./K-Foll-likon.html"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Föll og nokkrar gerðir af líkönum</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Leita" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Vefur">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Hagnýtt stærðfræði í kennslu og námi</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Leita"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Yfirlit</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./K-Likon-sem-leid.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Líkön sem leið til náms</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./K-Graflaesi.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Læsi á gröf og sambönd breytistærða</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./K-Hopar-flokkar-tengsl.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Hópar, flokkar og tengsl</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./K-Mengi-val-radir.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Að velja og raða</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./K-Likindi-dreifingar.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Líkindadreifingar</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./K-Talningareglur.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Tvíliðuregla og talningareglur</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./K-Likindi-skilyrt.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Líkindi og kúlur</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./K-Trje-prof.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Tré og próf</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./K-Foll-likon.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Föll og nokkrar gerðir af líkönum</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./K-Likon-skolar.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Líkön í skólum</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./K-Likon-veruleiki.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Stærðfræði mótar veruleikann</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./K-Staerri-verkefni.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Líkön um loftslagsbreytingar</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./K-Aukaverkefni.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Aukaverkefni</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Heimildir</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Efnisyfirlit</h2>
+   
+  <ul>
+  <li><a href="#sec-foll" id="toc-sec-foll" class="nav-link active" data-scroll-target="#sec-foll"><span class="header-section-number">9.1</span> Föll</a></li>
+  <li><a href="#sec-midsaekni" id="toc-sec-midsaekni" class="nav-link" data-scroll-target="#sec-midsaekni"><span class="header-section-number">9.2</span> Miðsækni</a></li>
+  <li><a href="#sec-bakteriur" id="toc-sec-bakteriur" class="nav-link" data-scroll-target="#sec-bakteriur"><span class="header-section-number">9.3</span> Bakteríur</a></li>
+  <li><a href="#sec-skiptagulli" id="toc-sec-skiptagulli" class="nav-link" data-scroll-target="#sec-skiptagulli"><span class="header-section-number">9.4</span> Að skipta gulli</a></li>
+  <li><a href="#sec-tekjur" id="toc-sec-tekjur" class="nav-link" data-scroll-target="#sec-tekjur"><span class="header-section-number">9.5</span> Tekjur af sölu á skyrtum</a></li>
+  <li><a href="#sec-framleidsla-voxtur" id="toc-sec-framleidsla-voxtur" class="nav-link" data-scroll-target="#sec-framleidsla-voxtur"><span class="header-section-number">9.6</span> Vöxtur þjóðarframleiðslu</a></li>
+  <li><a href="#sec-hljod-1" id="toc-sec-hljod-1" class="nav-link" data-scroll-target="#sec-hljod-1"><span class="header-section-number">9.7</span> Hljóðstyrkur I</a></li>
+  <li><a href="#sec-hljod-2" id="toc-sec-hljod-2" class="nav-link" data-scroll-target="#sec-hljod-2"><span class="header-section-number">9.8</span> Hljóðstyrkur II</a></li>
+  <li><a href="#sec-gerdir-likana" id="toc-sec-gerdir-likana" class="nav-link" data-scroll-target="#sec-gerdir-likana"><span class="header-section-number">9.9</span> Gerðir af líkönum</a>
+  <ul class="collapse">
+  <li><a href="#sec-línulegt-samband" id="toc-sec-línulegt-samband" class="nav-link" data-scroll-target="#sec-línulegt-samband">Línulegt samband</a></li>
+  <li><a href="#sec-annars-stigs-samband-og-haerra-stigs-sambond" id="toc-sec-annars-stigs-samband-og-haerra-stigs-sambond" class="nav-link" data-scroll-target="#sec-annars-stigs-samband-og-haerra-stigs-sambond">Annars stigs samband (og hærra stigs sambönd)</a></li>
+  <li><a href="#sec-ofugt-hlutfall" id="toc-sec-ofugt-hlutfall" class="nav-link" data-scroll-target="#sec-ofugt-hlutfall">Öfugt hlutfall</a></li>
+  <li><a href="#sec-veldisfall" id="toc-sec-veldisfall" class="nav-link" data-scroll-target="#sec-veldisfall">Veldisfall</a></li>
+  <li><a href="#sec-veldisvisisvoxtur" id="toc-sec-veldisvisisvoxtur" class="nav-link" data-scroll-target="#sec-veldisvisisvoxtur">Veldisvísisvöxtur</a></li>
+  <li><a href="#sec-lografoll" id="toc-sec-lografoll" class="nav-link" data-scroll-target="#sec-lografoll">Lograföll</a></li>
+  <li><a href="#sec-tviveldislogmál" id="toc-sec-tviveldislogmál" class="nav-link" data-scroll-target="#sec-tviveldislogmál">Tvíveldislögmál</a></li>
+  </ul></li>
+  <li><a href="#sec-hornafoll" id="toc-sec-hornafoll" class="nav-link" data-scroll-target="#sec-hornafoll"><span class="header-section-number">9.10</span> Hornaföll</a></li>
+  <li><a href="#sec-empirisk-teoretisk" id="toc-sec-empirisk-teoretisk" class="nav-link" data-scroll-target="#sec-empirisk-teoretisk"><span class="header-section-number">9.11</span> Empírísk líkön og fræðileg líkön</a></li>
+  <li><a href="#sec-feriladlogun" id="toc-sec-feriladlogun" class="nav-link" data-scroll-target="#sec-feriladlogun"><span class="header-section-number">9.12</span> Ferilaðlögun - prinsipp</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span id="sec-foll-tiltekin-likon" class="quarto-section-identifier"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Föll og nokkrar gerðir af líkönum</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="sec-foll" class="level2" data-number="9.1">
+<h2 data-number="9.1" class="anchored" data-anchor-id="sec-foll"><span class="header-section-number">9.1</span> Föll</h2>
+<p>Við höfum þegar fjallað um og notað framsetningar með mengjum, netum og líkindadreifingum og höfum einnig notað föll og jöfnur. Nú lítum við aðeins nánar á notkun falla með formlegri hætti.</p>
+<p><strong>Fall</strong> er gefið upp með því að skilgreina (óháða) breytu (önnur orð eru ílag og inntak, enska orðið er independent variable, eða input) og það hvernig hægt er að finna útkomuna (annað orð er úttak eða frálag, enska orðið er output) út frá óháðu breytunni. Hér hef ég notað orðalag sem er nálægt því hvernig við hugsum um raunverulegar aðstæður, en eins og svo oft í stærðfræði eru líka notaðar aðrar leiðir í öðru samhengi. Í líkinda- og tölfræði myndum við oftast kalla tala um óháða breytu eða óháða breytistærð eða frumbreytu (enska orðið er independent variable). Í því samhengi myndum við þá tala um útkomuna sem háða breytu, eða fylgibreytu (enska orðið er dependent variable). Í hreinni stærðfræði er venja að tala meira um mengið sem óháða breytan tilheyrir, <strong>formengið</strong> (annað orð er skilgreiningarmengi, enskt orð er domain), og oft er talað meira um gildi (fallgildi) heldur en háða breytu (en þetta er sami hlutur), og við tölum um mengið sem fallgildin tilheyra, <strong>myndmengi</strong> (annað orð er varpmengi, enskt orð er range eða image). Við gefum stundum upp stærra mengi sem inniheldur fallgildin en gæti innihaldið meira (og við vitum ekki endilega fyrirfram hvert myndmengið er). Það nefnist <strong>bakmengi</strong> eða ráðstöfunarmengi (enskt orð er co-domain).</p>
+<p>Skólabókarskilgreining á falli í <em>Skala 2A</em> (bls. 68) er</p>
+<blockquote class="blockquote">
+<p>Fall er reikniregla sem sýnir tengsl milli stærða sem geta haft mismunandi gildi og eru innbyrðis háðar.</p>
+</blockquote>
+<p>Þá eru á sömu síðu hugtökin <strong>fallgildi</strong> og <strong>fallstæða</strong> kynnt á eftirfarandi hátt:</p>
+<blockquote class="blockquote">
+<p>Fallgildi er svarið sem þú færð þegar þú setur inn gildi á breytunni <span class="math inline">\(x\)</span>.</p>
+</blockquote>
+<blockquote class="blockquote">
+<p>Fallstæða er stæðan hægra megin við jöfnumerkið í formúlu fyrir falli. Dæmi: Í fallinu <span class="math inline">\(f(x)=3x-1\)</span> er fallstæðan <span class="math inline">\(3x-1\)</span>.</p>
+</blockquote>
+<p>Önnur skilgreining á falli er svo sett fram í <em>Skala 3B</em> (bls. 7):</p>
+<blockquote class="blockquote">
+<p>Fall er regla sem reiknar fallgildi fyrir hverja tölu í formenginu.</p>
+</blockquote>
+<p>Þá er tekið fram í þessum bókum að fall megi gefa upp með orðum, formúlu, lista með hnitum punkta (gildistöflu) eða grafi.</p>
+<p>Í framhaldinu í <em>Skala 3B</em> er sagt að nemendur hafi fram að þessu séð línuleg föll og empírísk föll byggð á reynslu. Með <em>línulegum föllum</em> er átt við samband breytistærða (oftast <span class="math inline">\(x\)</span> og <span class="math inline">\(y\)</span>) sem hægt er að lýsa með jöfnu af gerðinni <span class="math inline">\(y = ax + b\)</span>. Graf þeirra er bein lína. Með <em>empírískum föllum</em> er átt við samband breytistærða út frá mælingum, og þá eru upplýsingarnar sem til eru um sambandið settar í töflu (sem skoða má sem lista af hnitum).</p>
+<p>Í mörgum bókum er sett sérstök áhersla á að fyrir hvert inntaksgildi (það er, tölu í formenginu) sé aðeins nákvæmlega eitt fallgildi (úttaksgildi, tala í myndmenginu).</p>
+<p>Til að æfa fallarithátt skoðum við fallstæðuna <span class="math inline">\(f(x,y)=\frac{x+y}{2}\)</span>.</p>
+<ol type="a">
+<li><p>Satt eða ósatt: „Skilgreiningarmengi <span class="math inline">\(f\)</span> er allar rauntölur.” (Verið nákvæm - er óháða breytan rauntala?)</p></li>
+<li><p>Satt eða ósatt: „Myndmengi <span class="math inline">\(f\)</span> er mengi ræðra talna, <span class="math inline">\(\mathbb{Q}\)</span>.</p></li>
+<li><p>Alltaf satt, stundum satt eða aldrei satt: <span class="math inline">\(f(a,b)=f(b,a)\)</span>.</p></li>
+<li><p>Alltaf satt, stundum satt eða aldrei satt: <span class="math inline">\(f(a,a)=a\)</span>.</p></li>
+<li><p>Finnið tvær tölur <span class="math inline">\(x\)</span> og <span class="math inline">\(y\)</span> þannig að <span class="math inline">\(f(x,y)=5\)</span>. Finnið svo annað slíkt par af tölum, og enn annað.</p></li>
+<li><p>Hvað reiknar fallið <span class="math inline">\(f\)</span> út?</p></li>
+<li><p>Látum <span class="math inline">\(g(x,y)=f(|x-f(x,y)|,|y-f(x,y)|)\)</span>. Reiknið <span class="math inline">\(g(0,5)\)</span>, <span class="math inline">\(g(5,5)\)</span>, og <span class="math inline">\(g(2,3)\)</span>. Athugið að <span class="math inline">\(|x|\)</span> táknar algildi (e. absolute value) <span class="math inline">\(x\)</span>, sem er fjarlægð <span class="math inline">\(x\)</span> frá 0. Til hvers gæti fallið <span class="math inline">\(g\)</span> verið?</p></li>
+</ol>
+</section>
+<section id="sec-midsaekni" class="level2" data-number="9.2">
+<h2 data-number="9.2" class="anchored" data-anchor-id="sec-midsaekni"><span class="header-section-number">9.2</span> Miðsækni</h2>
+<div id="fig-kulur-midsaekni" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-kulur-midsaekni-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/kulur.svg" class="img-fluid figure-img" style="width:75.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-kulur-midsaekni-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Mynd&nbsp;9.1: Mynd fyrir verkefni <a href="#sec-midsaekni" class="quarto-xref"><span>9.2</span></a>.
+</figcaption>
+</figure>
+</div>
+<p>Finna á upp aðferð (með því að finna upp fall) til að meta það hve nálægt punktar í hnitakerfi eru við hver annan. Það er hægt að hugsa sér að verið sé að meta tæki sem skýtur ögnum, eða finna leið til að ákveða sigurvegara í leik sem gengur út á að kasta kúlum og reyna að láta kúlurnar enda sem næst hver annarri. Raðið eftirfarandi myndum í röð eftir því hve nálægt punktarnir eru hver öðrum. Finnið svo upp aðferð (fall þar sem inn koma hnit fjögurra punkta) og útkoman er tala sem hægt er að nota til að bera saman myndir. Best er að finna nokkrar aðferðir og meta kosti og galla hverrar. (Það þarf ekki endilega að skrifa formúlur, það er nóg að lýsa því hvað ætti að reikna út).</p>
+</section>
+<section id="sec-bakteriur" class="level2" data-number="9.3">
+<h2 data-number="9.3" class="anchored" data-anchor-id="sec-bakteriur"><span class="header-section-number">9.3</span> Bakteríur</h2>
+<p>Bakteríur fjölga sér með skiptingu. Það þýðir að hver og ein baktería skiptir sér í tvennt og þá verða til tvær bakteríur úr einni. Segjum að tiltekin gerð sé einn klukkutíma að skipta sér og við byrjum með eina slíka bakteríu, og hún heldur áfram að fjölga sér óhindrað.</p>
+<ol type="a">
+<li><p>Hve margar bakteríur verða eftir 1, 2, 3, og 4 klukkutíma?</p></li>
+<li><p>Hve margar bakteríur verða eftir 1 sólarhring og hve margar eftir eina viku, samkvæmt þessu líkani? Eru svörin raunhæf? Hvers vegna eða hvers vegna ekki?</p></li>
+<li><p>Finnið fallstæðu <span class="math inline">\(f(x)\)</span> sem lýsir fjöldanum eftir <span class="math inline">\(x\)</span> klukkutíma. Takið fram formengi og myndmengi.</p></li>
+<li><p>Teiknið graf fallsins í Desmos eða GeoGebru. Stillið <span class="math inline">\(x\)</span>-ásinn þannig að <span class="math inline">\(0 \leq x \leq 22\)</span>. Stillið <span class="math inline">\(y\)</span>-ásinn þannig að <span class="math inline">\(0 \leq y \leq 200000\)</span>.</p></li>
+<li><p>Eftir um það bil hve marga klukkutíma eru bakteríurnar orðnar 700.000? Hér gæti þurft að laga sýnilega gluggann úr síðasta lið ef þið viljið sjá þetta á myndinni.</p></li>
+</ol>
+</section>
+<section id="sec-skiptagulli" class="level2" data-number="9.4">
+<h2 data-number="9.4" class="anchored" data-anchor-id="sec-skiptagulli"><span class="header-section-number">9.4</span> Að skipta gulli</h2>
+<p>Segjum að við höfum 1 lítra af fljótandi gulli. Ef búnir eru til skartgripir úr gullinu og í hvern grip fara <span class="math inline">\(\frac{1}{1000}=0.001\)</span> lítrar, er hægt að búa til 1000 gripi.</p>
+<ol type="a">
+<li><p>Hve marga gripi má búa til úr 1 lítra af gulli, ef <span class="math inline">\(0.004\)</span> lítrar fara í einn grip?</p></li>
+<li><p>Finnið fallstæðu <span class="math inline">\(f(x)\)</span> sem lýsir því hve marga gripi má búa til úr 1 lítra af gulli, ef <span class="math inline">\(x\)</span> lítrar fara í hvern grip.</p></li>
+<li><p>Teiknið graf fallsins í GeoGebru eða Desmos. Stillið <span class="math inline">\(x\)</span>-ásinn þannig að <span class="math inline">\(0 \leq x \leq 1\)</span>. Stillið <span class="math inline">\(y\)</span>-ásinn þannig að <span class="math inline">\(0 \leq y \leq 25\)</span>.</p></li>
+<li><p>Hvað er raunhæft að segja um fjölda skartgripa þegar <span class="math inline">\(x\)</span> nálgast 0? Hvað er raunhæft að segja um fjölda skartgripa þegar <span class="math inline">\(x\)</span> nálgast 1? Heldur fallstæðan ykkar áfram að gilda?</p></li>
+</ol>
+</section>
+<section id="sec-tekjur" class="level2" data-number="9.5">
+<h2 data-number="9.5" class="anchored" data-anchor-id="sec-tekjur"><span class="header-section-number">9.5</span> Tekjur af sölu á skyrtum</h2>
+<p>Verslun telur að ef hún selji skyrtu á 4000 kr muni neytendur kaupa 55 skyrtur á mánuði. Hún telur einnig að fyrir hverjar 100 krónur sem skyrtan lækkar í verði muni 5 fleiri skyrtur seljast í hverjum mánuði. (Hvernig gæti verslunin metið þetta?) Hvaða söluverð mun hámarka tekjur búðarinnar? Af hvaða gerð er líkanið? Vísbendingar: Hafið á hreinu hver óháða breytan er og hver háða breytan er. Hafið í huga hvernig hægt er að reikna tekjur út frá fjölda seldra eininga og verði hverrar einingar.</p>
+</section>
+<section id="sec-framleidsla-voxtur" class="level2" data-number="9.6">
+<h2 data-number="9.6" class="anchored" data-anchor-id="sec-framleidsla-voxtur"><span class="header-section-number">9.6</span> Vöxtur þjóðarframleiðslu</h2>
+<p>Gefum okkur hér að landsframleiðsla sé áhugaverð stærð. Spyrjum eftirfarandi spurninga:</p>
+<ol type="a">
+<li><p>Ef árlegur vöxtur er 3%, hve lengi er landsframleiðsla að tvöfaldast?</p></li>
+<li><p>Setjið fram fallstæðu til að reikna út frá prósentutölu <span class="math inline">\(p\%\)</span> hve lengi landsframleiðsla er að <span class="math inline">\(n\)</span>-faldast? Teiknið í hnitakerfi (með tölvu), fyrir einhver gildi á <span class="math inline">\(n\)</span>.</p></li>
+<li><p>Er 3% árlegur vöxtur til langs tíma raunhæf forsenda?</p></li>
+</ol>
+</section>
+<section id="sec-hljod-1" class="level2" data-number="9.7">
+<h2 data-number="9.7" class="anchored" data-anchor-id="sec-hljod-1"><span class="header-section-number">9.7</span> Hljóðstyrkur I</h2>
+<p>Hljóðbylgjur breiðast út frá hljóðgjafa, eins í allar áttir í þrívíðu rúmi. Aflið dreifist því eftir því sem hljóðið fjarlægist hljóðgjafann á sífellt stærra kúluyfirborð. (Sjá mynd). Styrkur hljóðs (I) er skilgreindur sem afl eða afköst (P) á flatareiningu (A) (yfirleitt vött á fermetra).</p>
+<div id="fig-inv-square" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-inv-square-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/Inverse_square_law.svg" class="img-fluid figure-img" style="width:60.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-inv-square-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Mynd&nbsp;9.2: Mynd fyrir verkefni <a href="#sec-hljod-1" class="quarto-xref"><span>9.7</span></a>. Afl dreifist frá uppsprettu. Mynd af Wikipediu.
+</figcaption>
+</figure>
+</div>
+<p>Segjum að aflið frá hljóðgjafa sé 100 vött.</p>
+<ol type="a">
+<li><p>Hver er styrkur hljóðsins þegar það skellur á eyrum 4 metra í burtu frá hljóðgjafanum?</p></li>
+<li><p>Hver er styrkur hljóðsins þegar það skellur á eyrum okkar <span class="math inline">\(x\)</span> metra í burtu frá hljóðgjafanum?</p></li>
+</ol>
+</section>
+<section id="sec-hljod-2" class="level2" data-number="9.8">
+<h2 data-number="9.8" class="anchored" data-anchor-id="sec-hljod-2"><span class="header-section-number">9.8</span> Hljóðstyrkur II</h2>
+<p>Upplifun fólks af hljóðstyrk er ekki í réttu hlutfalli við hann. Tilraunir hafa leitt í ljós að til að eyrun skynji tvöföldun í hljóðstyrk, þarf að tífalda eiginlega styrkinn I. Þetta leiddi svo til skilgreiningar á annarri mælieiningu, desibeli (dB), <span class="math inline">\(D = 10 \log_{10} (\frac{I}{I_0})\)</span> þar sem <span class="math inline">\(I_0=10^{-12}\)</span> er viðmiðunargildi, mörk þess sem mannseyrað nemur.</p>
+<ol type="a">
+<li><p>Hve mörg desibel gefur bíll frá sér ef hljóðstyrkurinn sem hann gefur frá sér er <span class="math inline">\(6.5 \cdot 10^{-6}\)</span> vött á fermetra í 1 metra fjarlægð?</p></li>
+<li><p>Hve mörg desibel er hljóðið frá bílnum í 20 metra fjarlægð? (Skoðið verkefnið á undan.)</p></li>
+<li><p>Skrifum fallstæðu og teiknum línurit sem sýnir hljóð í desibelum á bílnum í <span class="math inline">\(x\)</span> metra fjarlægð.</p></li>
+</ol>
+</section>
+<section id="sec-gerdir-likana" class="level2" data-number="9.9">
+<h2 data-number="9.9" class="anchored" data-anchor-id="sec-gerdir-likana"><span class="header-section-number">9.9</span> Gerðir af líkönum</h2>
+<p>Mörg stærðfræðilíkön sem eru á færi nemenda í efstu bekkjum grunnskóla og nemenda í framhaldsskóla fela í sér einhverja af eftirfarandi „grunngerðum”. Í líkani getur samt verið um að ræða fleiri hluti en þessa eða til dæmis summu af fleiri en einni af þessum gerðum. Í <em>Skala</em> kennslubókunum er fjallað sérstaklega um fyrstu þrjár tegundir sambanda, en aðrar koma stundum fyrir í einhverjum verkefnum, auk þess sem hlutverk þeirra verður stærra í framhaldsskólum þó það sé ekki endilega fjallað um þær undir formerkjum líkanagerðar.</p>
+<ol type="a">
+<li><p>Skoðið verkefni <a href="#sec-bakteriur" class="quarto-xref"><span>9.3</span></a> - <a href="#sec-hljod-2" class="quarto-xref"><span>9.8</span></a>. Fyrir hvert þeirra, flokkið eftir gerðunum sem lýst er hér að neðan. Athugið að flokkarnir eru ekki sundurlægir svo sum líkön geta fallið í fleiri en einn flokk.</p></li>
+<li><p>Búið til, eða aðlagið út frá einhverju sem þið finnið, eitt nýtt verkefni fyrir hverja gerð, og gerið það tilbúið til afhendingar nemendum á einhverju tilteknu stigi.</p></li>
+</ol>
+<section id="sec-línulegt-samband" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="sec-línulegt-samband">Línulegt samband</h3>
+<p>Línuleg líkön einkennast af því að sambönd breytistærða eru „línuleg”. Breyta <span class="math inline">\(y\)</span> er háð breytu <span class="math inline">\(x\)</span> með jöfnu af gerðinni <span class="math inline">\(y=ax+b\)</span>. [Einnig geta verið fleiri jöfnur og fleiri víddir í línulegu líkani, <span class="math inline">\(y=a_0x_0+a_1x_1+\cdots+a_nx_n\)</span> osfr.]</p>
+</section>
+<section id="sec-annars-stigs-samband-og-haerra-stigs-sambond" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="sec-annars-stigs-samband-og-haerra-stigs-sambond">Annars stigs samband (og hærra stigs sambönd)</h3>
+<p>Annars stigs líkön einkennast af því að sambandi óháðu stærðarinnar <span class="math inline">\(x\)</span> og háðu stærðarinnar <span class="math inline">\(y\)</span> má lýsa með annars stigs jöfnu <span class="math inline">\(y=ax^2+bx+c\)</span>, <span class="math inline">\(a \neq 0\)</span>. Við getum svo útvíkkað hugmyndina og gert þriðja stigs, fjórða stigs og almennt <span class="math inline">\(n\)</span>-ta stigs líkön.</p>
+</section>
+<section id="sec-ofugt-hlutfall" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="sec-ofugt-hlutfall">Öfugt hlutfall</h3>
+<p>Breyturnar <span class="math inline">\(x\)</span> og <span class="math inline">\(y\)</span> eru í öfugu hlutfalli við hvor aðra ef margfeldi þeirra er fasti. Þessu má líka lýsa þannig að ef önnur þeirra er margfölduð með tölunni <span class="math inline">\(k\)</span> þá margfaldast hin með <span class="math inline">\(\frac{1}{k}\)</span>, eða með jöfnu eins og <span class="math inline">\(y=\frac{k}{x}\)</span>.</p>
+</section>
+<section id="sec-veldisfall" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="sec-veldisfall">Veldisfall</h3>
+<p>Breytan <span class="math inline">\(y\)</span> er veldisfall af <span class="math inline">\(x\)</span> ef hægt er að lýsa sambandinu með jöfnu af gerðinni <span class="math inline">\(y=ax^p\)</span>, þar sem <span class="math inline">\(a\)</span> og <span class="math inline">\(p\)</span> eru fastar tölur.</p>
+</section>
+<section id="sec-veldisvisisvoxtur" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="sec-veldisvisisvoxtur">Veldisvísisvöxtur</h3>
+<p>Veldisvísislíkön einkennast af því að ein breytistærð (<span class="math inline">\(y\)</span>) er háð annarri (<span class="math inline">\(x\)</span>) með jöfnu á borð við <span class="math inline">\(y=a^x\)</span>. Það er að segja <span class="math inline">\(y\)</span> vex eða minnkar sem margfeldi fyrir hverja „viðbótareiningu” af <span class="math inline">\(x\)</span>. Við þetta má bæta föstum margfeldisþætti <span class="math inline">\(k\)</span>, svo sambandið má rita með jöfnu á forminu <span class="math inline">\(y=ka^x\)</span>. Af tæknilegum og góðum ástæðum sem fjallað er um í stærðfræðigreiningu (á háskólastigi) er slíkt samband oftast sett fram á forminu <span class="math inline">\(y=ae^{kx}\)</span>. (Hér er <span class="math inline">\(e^x\)</span> veldisvísisfallið með grunntölu <span class="math inline">\(e\)</span>.)</p>
+</section>
+<section id="sec-lografoll" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="sec-lografoll">Lograföll</h3>
+<p>Lograföll eru andhverfur veldisvísisfalla. Við getum til dæmis ritað <span class="math inline">\(y=\log_4(x)\)</span> til að segja að <span class="math inline">\(y\)</span> sé fundið með því að finna í hvaða veldi þarf að setja <span class="math inline">\(4\)</span> til að fá út <span class="math inline">\(x\)</span>. Talan 4 var hér grunntala lografallsins. Víða er venja í framhaldsskólum að tákna lografall með grunntölu <span class="math inline">\(e\)</span> með <span class="math inline">\(y=\ln(x)\)</span>, en lografall með grunntölu 10 með <span class="math inline">\(y=\log(x)\)</span>.</p>
+</section>
+<section id="sec-tviveldislogmál" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="sec-tviveldislogmál">Tvíveldislögmál</h3>
+<p>Breytan <span class="math inline">\(y\)</span> er háð <span class="math inline">\(x\)</span> samkvæmt tvíveldislögmáli ef <span class="math inline">\(y\)</span> er í öfugu hlutfalli við annað veldi <span class="math inline">\(x\)</span>. Jafna sem lýsir því er á forminu <span class="math inline">\(y=\frac{k}{x^2}\)</span>. Í eðlisfræði er <span class="math inline">\(k\)</span> oft sett saman úr öðrum stærðum með einhverjum hætti, til dæmis þyngdarlögmál og lögmál um rafkrafta og segulkrafta.</p>
+</section>
+</section>
+<section id="sec-hornafoll" class="level2" data-number="9.10">
+<h2 data-number="9.10" class="anchored" data-anchor-id="sec-hornafoll"><span class="header-section-number">9.10</span> Hornaföll</h2>
+<p>Hornaföll (e. trigonometric functions) lýsa lotubundnum samböndum. Þau eru til dæmis notuð til að lýsa hreyfingu á sveiflu, eða hreyfingu á hringlaga braut. Þau eru einnig notuð til að lýsa bylgjum, svo sem hljóðbylgjum og ljóseindabylgjum og fleiri hlutum. Hornaföll sem fjallað er um í íslenskum framhaldsskólum eru <span class="math inline">\(y=\sin(x)\)</span>, <span class="math inline">\(y=\cos(x)\)</span>, og <span class="math inline">\(y=\tan(x)\)</span>. Erlendis er víða minnst á hornaföll í grunnskólum í samhengi við rétthyrnda þríhyrninga en það hefur ekki verið á Íslandi.</p>
+</section>
+<section id="sec-empirisk-teoretisk" class="level2" data-number="9.11">
+<h2 data-number="9.11" class="anchored" data-anchor-id="sec-empirisk-teoretisk"><span class="header-section-number">9.11</span> Empírísk líkön og fræðileg líkön</h2>
+<p>Stundum eru líkön (eða öllu heldur einhverjir hlutar líkansins) smíðuð út frá eðli málsins, út frá orsakatengslum milli efnislegra þátta, eins og þegar við vitum að stærð vex um 3% á ári og skrifum fall sem tjáir þetta. En oft er orsakatengsl óþekkt að hluta eða öllu leyti. Það eina sem við höfum þá í höndum eru mælingar, hráar tölur. Þá er reynt að finna fallstæður sem passa við tölurnar, í ferilaðlögun (e. curve-fitting). Stundum er eitthvað vitað um eðli sambandsins en leitað að réttu föstunum (stikum, e. parameters). Til dæmis gætum við vitað að samband tveggja stærða væri línulegt en það sem við finnum út frá gögnunum væri hallatalan. Venjulega eru notaðar tölvur til að framkvæma ferilaðlögun, því útreikningarnir verða fljótt mjög viðamiklir. Hægt er að nota R í þessu skyni en forrit á borð við Desmos og GeoGebra henta betur nemendum í grunn- og framhaldsskólum. Þau bjóða upp á þann möguleika að gefa lista af punktum og finna svo „besta” fallið af tiltekinni gerð fyrir gögnin. Hægt er að velja línulega, annars stigs og <span class="math inline">\(n\)</span>-ta stigs (upp að vissu hámarki) margliður, veldisföll, veldisvísisföll, lograföll, og fleiri gerðir svo sem hornaföll. Í GeoGebru er til dæmis notað inntakið <code>Aðhvarf( &lt;Listi af Punktum&gt;,&lt;Fall&gt; )</code> eða önnur eins og <code>AðhvarfMargliðu( &lt;Listi af punktum&gt;, &lt;Stig margliðu&gt; )</code>. Skoðið og búið til mynd í stærðfræðiforriti af nokkrum punktum í hnitakerfi (sjá mynd).</p>
+<div id="fig-linupunktar" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-linupunktar-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/linumynd.svg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:50.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-linupunktar-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Mynd&nbsp;9.3: Mynd fyrir verkefni: Nokkrir punktar
+</figcaption>
+</figure>
+</div>
+<p>Gefum okkur að punktarnir á grafinu hafi hnit sem öll eru heilar tölur eða mitt á milli tveggja heilla talna, eins og sýnist á myndinni.</p>
+<ol type="a">
+<li><p>Án þess að reikna, setjið fram jöfnu línunnar sem þið teljið vera „bestu” línuna. (Hvaða lína lítur út fyrir að vera „nálægt” flestum punktunum?)</p></li>
+<li><p>Finnið jöfnu bestu línu gegnum punktana með því að nota stærðfræðiforrit.</p></li>
+<li><p>Finnið jöfnu 6. stigs margliðu gegnum punktana.</p></li>
+<li><p>Hvort fallið teljið þið henta betur fyrir líkan af því ímyndaða fyrirbæri sem gæti verið um að ræða hér?</p></li>
+<li><p>Er einhver önnur gerð af falli sem þið teljið henta betur?</p></li>
+</ol>
+</section>
+<section id="sec-feriladlogun" class="level2" data-number="9.12">
+<h2 data-number="9.12" class="anchored" data-anchor-id="sec-feriladlogun"><span class="header-section-number">9.12</span> Ferilaðlögun - prinsipp</h2>
+<p>Það er of langt mál að skoða ferilaðlögun af dýpt í þessu námsefni. En það er hægt að nefna nokkur grundvallaratriði. Í verkefni <a href="#sec-foll" class="quarto-xref"><span>9.1</span></a> var meðal annars skoðað fall sem finnur út meðalfrávik tveggja talna, það er: meðalfjarlægð þeirra frá meðaltali þeirra. Í verkefni <a href="#sec-midsaekni" class="quarto-xref"><span>9.2</span></a> var líka fjallað um fjarlægð frá einhvers konar meðaltali eða miðju. Ferilaðlögunaraðferðir ganga út á að finna út fallstæðu sem lágmarkar fjarlægð ferils fallsins frá mæligildunum (gögnunum). Byrjum á að hugsa okkur að við höfum fall <span class="math inline">\(f(x)\)</span> sem við viljum athuga hvort passi vel við gögnin. Tökum gagnapunkt <span class="math inline">\((a,b)\)</span> og reiknum mismuninn milli fallgildis fyrir sama <span class="math inline">\(x\)</span>-hnit, og <span class="math inline">\(y\)</span>-hnits gagnapunktsins, <span class="math inline">\(|f(a)-b|\)</span>. Reiknum þennan mismun fyrir alla gagnapunktana og leggjum saman. Þá fáum við mælikvarða á það hve vel fallið passar við gögnin. Ef annað fall gefur minni summu, væri það „betra” í þessum skilningi. Af tæknilegum ástæðum er ekki venja að nota þennan mælikvarða. Í staðinn fyrir frávik eru ferningar frávika notaðir, það er að segja frávik í öðru veldi. Með aðferðum stærðfræðigreiningar er svo hægt að reikna út „bestu” fallstæðuna út frá tiltekinni gerð: jöfnu bestu línu, jöfnu bestu annars stigs margliðu, og svo framvegis. Til þess að fá einhverja tilfinningu fyrir þessu er lagt til að skoða Desmos verkefni hér: <a href="https://www.desmos.com/calculator/enwe6yfevq">Þrír punktar</a>. Í verkefninu eru þrír punktar í hnitakerfi, <span class="math inline">\((2,3), (5,8), (7,5)\)</span>. Við reynum fyrst að velja góða línu út frá því sem okkur sýnist en svo látum við tölvuna reikna út bestu línuna, sem er sú lína sem lágmarkar ferninga allra frávikanna. Það gæti verið fróðlegt að bera saman frammistöðu línuna sem okkur sýnist best og þeirrar sem tölvan reiknar út.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Afritað!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Afritað!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Skrunanlegur kóði","output":"Skrunanlegt frálag"};
+  </script>
+<nav class="page-navigation" aria-label="Síða">
+  <div class="nav-page nav-page-previous">
+      <a href="./K-Trje-prof.html" class="pagination-link" aria-label="Tré og próf">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Tré og próf</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./K-Likon-skolar.html" class="pagination-link" aria-label="Líkön í skólum">
+        <span class="nav-page-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Líkön í skólum</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

@@ -1,0 +1,1009 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="is" xml:lang="is"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>7&nbsp; Líkindi og kúlur – Hagnýtt stærðfræði í kennslu og námi</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./K-Trje-prof.html" rel="next">
+<link href="./K-Talningareglur.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-01a495efc5497ac6e3f5457e7ed18e65.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Engar niðurstöður",
+    "search-matching-documents-text": "Skjöl sem passa",
+    "search-copy-link-title": "Afrita krækju í leitarglugga",
+    "search-hide-matches-text": "Fela aðrar samsvarandi niðurstöður",
+    "search-more-match-text": "önnur samsvörun í þessu skjali",
+    "search-more-matches-text": "aðrar samsvaranir í þessu skjali",
+    "search-clear-button-title": "Eyða",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Hætta við",
+    "search-submit-button-title": "Senda inn",
+    "search-label": "Leita"
+  }
+}</script>
+<script src="site_libs/quarto-diagram/mermaid.min.js"></script>
+<script src="site_libs/quarto-diagram/mermaid-init.js"></script>
+<link href="site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Verkfærastika">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Víxla hliðarslá" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Brauðmolaslóð"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./K-Likindi-skilyrt.html"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Líkindi og kúlur</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Leita" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Vefur">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Hagnýtt stærðfræði í kennslu og námi</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Leita"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Yfirlit</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./K-Likon-sem-leid.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Líkön sem leið til náms</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./K-Graflaesi.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Læsi á gröf og sambönd breytistærða</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./K-Hopar-flokkar-tengsl.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Hópar, flokkar og tengsl</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./K-Mengi-val-radir.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Að velja og raða</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./K-Likindi-dreifingar.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Líkindadreifingar</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./K-Talningareglur.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Tvíliðuregla og talningareglur</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./K-Likindi-skilyrt.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Líkindi og kúlur</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./K-Trje-prof.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Tré og próf</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./K-Foll-likon.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Föll og nokkrar gerðir af líkönum</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./K-Likon-skolar.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Líkön í skólum</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./K-Likon-veruleiki.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Stærðfræði mótar veruleikann</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./K-Staerri-verkefni.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Líkön um loftslagsbreytingar</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./K-Aukaverkefni.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Aukaverkefni</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Heimildir</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Efnisyfirlit</h2>
+   
+  <ul>
+  <li><a href="#sec-dreifing-bolu" id="toc-sec-dreifing-bolu" class="nav-link active" data-scroll-target="#sec-dreifing-bolu"><span class="header-section-number">7.1</span> Líkindadreifing - bólusetning</a></li>
+  <li><a href="#sec-tvohlid" id="toc-sec-tvohlid" class="nav-link" data-scroll-target="#sec-tvohlid"><span class="header-section-number">7.2</span> Tvö hlið</a></li>
+  <li><a href="#sec-simpson" id="toc-sec-simpson" class="nav-link" data-scroll-target="#sec-simpson"><span class="header-section-number">7.3</span> Þversögn Simpsons</a></li>
+  <li><a href="#reykingar" id="toc-reykingar" class="nav-link" data-scroll-target="#reykingar"><span class="header-section-number">7.4</span> Reykingar</a></li>
+  <li><a href="#sec-sigilda-draga-kulur" id="toc-sec-sigilda-draga-kulur" class="nav-link" data-scroll-target="#sec-sigilda-draga-kulur"><span class="header-section-number">7.5</span> Hið sígilda að draga kúlur</a></li>
+  <li><a href="#sec-sigilda-draga-endurt" id="toc-sec-sigilda-draga-endurt" class="nav-link" data-scroll-target="#sec-sigilda-draga-endurt"><span class="header-section-number">7.6</span> Hið sígilda að draga kúlur með endurtekningu</a></li>
+  <li><a href="#sec-hanna-kuluverkefni" id="toc-sec-hanna-kuluverkefni" class="nav-link" data-scroll-target="#sec-hanna-kuluverkefni"><span class="header-section-number">7.7</span> Að hanna kúluverkefni</a></li>
+  <li><a href="#sec-konfektleikur" id="toc-sec-konfektleikur" class="nav-link" data-scroll-target="#sec-konfektleikur"><span class="header-section-number">7.8</span> Konfektleikur</a></li>
+  <li><a href="#sec-vedur" id="toc-sec-vedur" class="nav-link" data-scroll-target="#sec-vedur"><span class="header-section-number">7.9</span> Veðurspá I</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span id="sec-likindi-kulur" class="quarto-section-identifier"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Líkindi og kúlur</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="sec-dreifing-bolu" class="level2" data-number="7.1">
+<h2 data-number="7.1" class="anchored" data-anchor-id="sec-dreifing-bolu"><span class="header-section-number">7.1</span> Líkindadreifing - bólusetning</h2>
+<p>Manneskja sem hefur verið bólusett, hefur líkindin 85% á að fá <strong>ekki</strong> tiltekin sjúkdóm á næstu 5 árum. Þrjár manneskjur eru bólusettar. Látum <span class="math inline">\(X\)</span> tákna fjölda þeirra sem fá ekki sjúkdóminn á næstu 5 árum. Finnið líkindadreifingu <span class="math inline">\(X\)</span>: gerið töflu þar sem líkindi þess að <span class="math inline">\(X=0\)</span>, <span class="math inline">\(X=1\)</span>, <span class="math inline">\(X=2\)</span>, <span class="math inline">\(X=3\)</span> koma fram. Gerið einnig súlurit (t.d. með R).</p>
+</section>
+<section id="sec-tvohlid" class="level2" data-number="7.2">
+<h2 data-number="7.2" class="anchored" data-anchor-id="sec-tvohlid"><span class="header-section-number">7.2</span> Tvö hlið</h2>
+<p>Maður kemur að tveimur hliðum. Hann þarf að komast í gegnum hlið til að ná takmarki sínu (★). Hvort hliðið um sig er stundum lokað, en stundum opið. Líkindin á því að hvort um sig sé opið á hverjum tíma eru 0.4 og 0.6 (hliðin eru óháð hvert öðru).</p>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div id="fig-tvohlid" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-tvohlid-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div>
+
+<pre class="mermaid mermaid-js" data-label="fig-tvohlid">flowchart LR
+  A{"Þú ert hér"} --&gt; B("0.4")
+  A --&gt; C("0.6")
+  B --&gt; D("★")
+  C --&gt; D
+</pre>
+</div>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-tvohlid-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Mynd&nbsp;7.1: Tvö óháð hlið
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>Hér eru spurningar um þessar aðstæður:</p>
+<ol type="a">
+<li><p>Hver eru líkindi þess að bæði hliðin séu opin?</p></li>
+<li><p>Hver eru líkindi þess að bæði hliðin séu lokuð?</p></li>
+<li><p>Hver eru líkindi þess að maðurinn komist að markinu?</p></li>
+<li><p>Búið til annað svona verkefni, þannig að líkindi þess að bæði hliðin séu lokuð (í einu) séu <span class="math inline">\(0.56\)</span>.</p></li>
+<li><p>Hvað gerist ef það eru þrjú hlið? Búið til dæmi og reiknið líkindi þess að maðurinn komist að markinu?</p></li>
+<li><p>Alhæfið og búið til reglur um hvaða fjölda af hliðum sem er.</p></li>
+</ol>
+</section>
+<section id="sec-simpson" class="level2" data-number="7.3">
+<h2 data-number="7.3" class="anchored" data-anchor-id="sec-simpson"><span class="header-section-number">7.3</span> Þversögn Simpsons</h2>
+<p>Í eftirfarandi dæmi eru gögn úr raunverulegri rannsókn, sjá <span class="citation" data-cites="grimmett2014">(<a href="references.html#ref-grimmett2014" role="doc-biblioref">Grimmett og Welsh 2014</a>)</span>, bls. 19.</p>
+<p>Tilraun var gerð með tvær mismunandi meðferðir við nýrnasteinum. Meðferð A var prófuð á 350 sjúklingum, þar sem 263 þeirra voru með stóra nýrnasteina, en 87 voru með smáa nýrnasteina. Meðferð B var einnig prófuð á 350 sjúklingum, en af þeim voru 80 með stóra nýrnasteina en 270 með smáa.</p>
+<p>Árangur meðferðanna má sjá í þessari töflu, þar sem talan í hverjum reit táknar fjöldann sem náði fullum bata.</p>
+<div class="center-table">
+<div id="tbl-simpsons" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<div aria-describedby="tbl-simpsons-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="table">
+<thead>
+<tr class="header">
+<th></th>
+<th style="text-align: center;">A</th>
+<th style="text-align: center;">B</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Stórir</td>
+<td style="text-align: center;">192</td>
+<td style="text-align: center;">55</td>
+</tr>
+<tr class="even">
+<td>Litlir</td>
+<td style="text-align: center;">81</td>
+<td style="text-align: center;">234</td>
+</tr>
+</tbody>
+</table>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-tbl" id="tbl-simpsons-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tafla&nbsp;7.1: Bati við meðferð A og B við nýrnasteinum
+</figcaption>
+</figure>
+</div>
+</div>
+<ol type="a">
+<li><p>Ef við veljum einn sjúkling af handahófi, hvaða líkindi eru á því að hann hafi náð fullum bata?</p></li>
+<li><p>Ef við veljum sjúkling af handahófi, hvaða líkindi eru á því að hann hafi náð fullum bata, <strong>gefið að hann fékk meðferð A</strong>.</p></li>
+<li><p>Ef við veljum sjúkling af handahófi, hvaða líkindi eru á því að hann hafi náð fullum bata, <strong>gefið að hann fékk meðferð B</strong>.</p></li>
+<li><p>Ef við veljum sjúkling með stóran nýrnastein af handahófi, hvaða líkindi eru á því að hann hafi náð fullum bata, <strong>gefið að hann fékk meðferð A</strong>.</p></li>
+<li><p>Ef við veljum sjúkling með stóran nýrnastein af handahófi, hvaða líkindi eru á því að hann hafi náð fullum bata, <strong>gefið að hann fékk meðferð B</strong>.</p></li>
+<li><p>Ef við veljum sjúkling með lítinn nýrnastein af handahófi, hvaða líkindi eru á því að hann hafi náð fullum bata, <strong>gefið að hann fékk meðferð A</strong>.</p></li>
+<li><p>Ef við veljum sjúkling með lítinn nýrnastein af handahófi, hvaða líkindi eru á því að hann hafi náð fullum bata, <strong>gefið að hann fékk meðferð B</strong>.</p></li>
+<li><p>Hvor meðferðin er betri, A eða B?</p></li>
+<li><p>Leitið að þversögn Simpsons á netinu (e. Simpson’s paradox) ef þið viljið kynna ykkur fleiri sambærileg dæmi.</p></li>
+</ol>
+</section>
+<section id="reykingar" class="level2" data-number="7.4">
+<h2 data-number="7.4" class="anchored" data-anchor-id="reykingar"><span class="header-section-number">7.4</span> Reykingar</h2>
+<p>Á heilbrigðisstofnun voru 250 einstaklingar skoðaðir til að athuga hvort reykingar tengdust tilteknum lungnasjúkdóm. Eftirfarandi niðurstöður fengust (ekki raunveruleg gögn):</p>
+<div class="center-table-80">
+<div id="tbl-reykingar" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<div aria-describedby="tbl-reykingar-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="table">
+<thead>
+<tr class="header">
+<th></th>
+<th style="text-align: right;">Lungnasjúkdómur</th>
+<th style="text-align: right;">Ekki lungnasjúkdómur</th>
+<th style="text-align: right;">Samtals</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Reykja</td>
+<td style="text-align: right;">90</td>
+<td style="text-align: right;">60</td>
+<td style="text-align: right;">150</td>
+</tr>
+<tr class="even">
+<td>Reykja ekki</td>
+<td style="text-align: right;">60</td>
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">100</td>
+</tr>
+<tr class="odd">
+<td>Samtals</td>
+<td style="text-align: right;">150</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">250</td>
+</tr>
+</tbody>
+</table>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-tbl" id="tbl-reykingar-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tafla&nbsp;7.2: Reykingar og lungnasjúkdómar.
+</figcaption>
+</figure>
+</div>
+</div>
+<ol type="a">
+<li><p>Út frá þessum upplýsingum, myndirðu halda, að fyrir þennan hóp af fólki tengdust reykingar og lungnasjúkdómurinn? Rökstyðjið.</p></li>
+<li><p>Búið til aðra hliðstæða töflu þar sem tengsl tveggja atriða eru könnuð (annað en reykingar við lungnasjúkdóminn) þar sem það væru sterk rök fyrir mjög sterkri tengingu og aðra töflu þar sem það væru mjög lítil eða jafnvel engin tengsl.</p></li>
+<li><p>Hér eru nokkrar fullyrðingar. Segið hvort þið séuð sammála eða ósammála og útskýrið vel.</p></li>
+</ol>
+<ul>
+<li>„Reykingar tengjast lungnasjúkdómnum af því að stór meirihluti þeirra sem reykja eru með hann.“</li>
+<li>„Við vitum að reykingar eru óhollar fyrir lungun svo reykingar tengjast líklega lungnasjúkdómnum.“</li>
+<li>„Reykingar tengjast örugglega ekki lungnasjúkdómnum því það eru margir einstaklingar sem reykja sem eru ekki með sjúkdóminn.“</li>
+<li>„Reykingar tengjast ekki lungnasjúkdómnum því það er svo lítill hópur sem reykir ekki og er ekki með sjúkdóminn.“</li>
+</ul>
+<p>Útskýrið stuttlega að minnsta kosti fjórar villur eða forhugmyndir í tengslum við verkefnið (sjá grein Batanero, C., Sanchez, E., &amp; Jones, G. A. (2013). )</p>
+</section>
+<section id="sec-sigilda-draga-kulur" class="level2" data-number="7.5">
+<h2 data-number="7.5" class="anchored" data-anchor-id="sec-sigilda-draga-kulur"><span class="header-section-number">7.5</span> Hið sígilda að draga kúlur</h2>
+<p>Í krukku eru 100 kúlur. Af þeim eru 34 rauðar og 66 bláar.</p>
+<ol type="a">
+<li><p>Ef dregin er ein kúla af handahófi, hver eru líkindi þess að við drögum rauða kúlu?</p></li>
+<li><p>Ef dregnar eru tvær kúlur af handahófi, hver eru líkindi þess að við drögum tvær rauðar kúlur?</p></li>
+<li><p>Ef dregnar eru þrjár kúlur af handahófi, hver eru líkindi þess að við drögum tvær rauðar kúlur og eina bláa kúlu? (Röðin skiptir ekki máli.)</p></li>
+<li><p>Rannsakið þetta nógu vel til að geta svarað öllum spurningum af þessu tagi. Til dæmis: ef dregnar eru 45 kúlur, hver eru líkindi þess að 23 þeirra séu rauðar og hinar bláar?</p></li>
+</ol>
+</section>
+<section id="sec-sigilda-draga-endurt" class="level2" data-number="7.6">
+<h2 data-number="7.6" class="anchored" data-anchor-id="sec-sigilda-draga-endurt"><span class="header-section-number">7.6</span> Hið sígilda að draga kúlur með endurtekningu</h2>
+<p>Í krukku eru 100 kúlur. Af þeim eru 34 rauðar og 66 bláar.</p>
+<ol type="a">
+<li><p>Ef dregin er ein kúla, hún sett aftur ofan í krukkuna, og svo aftur dregin ein kúla, hver eru líkindi þess að við drögum rauða kúlu í hvert skipti?</p></li>
+<li><p>Ef dregnar eru þrjár kúlur í röð upp úr krukkunni, en þannig að kúla sem er dregin er alltaf sett aftur ofan í fyrir næsta drátt, hver eru líkindi þess að við drögum tvisvar rauða kúlu og einu sinni bláa kúlu? (Röðin skiptir ekki máli.)</p></li>
+<li><p>Rannsakið þetta nógu vel til að geta svarað öllum spurningum af þessu tagi. Til dæmis: ef dregið er 45 sinnum (dregin kúla alltaf sett aftur ofan í), hver eru líkindi þess að í 23 skipti hafi verið dregin rauð kúla (og í hin skiptin blá)?</p></li>
+</ol>
+</section>
+<section id="sec-hanna-kuluverkefni" class="level2" data-number="7.7">
+<h2 data-number="7.7" class="anchored" data-anchor-id="sec-hanna-kuluverkefni"><span class="header-section-number">7.7</span> Að hanna kúluverkefni</h2>
+<p>Þú færð 100 kúlur. Af þeim eru 50 rauðar og 50 bláar. Það eru tvær krukkur. Ein kúla verður dregin af handahófi og þú átt að ákveða hvernig á að skipta kúlunum í krukkurnar þannig að <strong>hámarks líkindi séu á því að valin verði blá kúla</strong>.<br>
+Til dæmis: ef þú myndir velja að setja allar bláu kúlurnar í aðra krukkuna og allar rauðu kúlurnar í hina krukkuna, þá væru líkindin 50%<br>
+Er hægt að gera betur? Hvernig?<br>
+(*Ef nemendur nota töflureikni eða forritun er hægt að gera tæmandi töflu. Þeir gætu þá líka búið til önnur dæmi með fleiri kúlum, krukkum, …)</p>
+</section>
+<section id="sec-konfektleikur" class="level2" data-number="7.8">
+<h2 data-number="7.8" class="anchored" data-anchor-id="sec-konfektleikur"><span class="header-section-number">7.8</span> Konfektleikur</h2>
+<p>Leikurinn er fyrir tvo.</p>
+<p>Í poka eru tvær gerðir af konfekti. Fyrri spilari dregur einn mola af handahófi úr pokanum. Síðan dregur seinni spilarinn annan mola.</p>
+<p>Ef molarnir eru eins fær fyrri spilarinn báða. Ef þeir eru ólíkir fær seinni spilarinn þau.</p>
+<p>Hversu margir molar af hvorri gerð þurfa að vera í pokanum til þess að leikurinn verði sanngjarn?</p>
+<p>Hvaða heildarfjöldi mola getur komið til greina? Hvernig breytist svarið ef fyrri spilarinn á að hafa 60% líkur á að vinna? Hvað með aðrar vinningslíkur?</p>
+<p>Verkefnið er úr <span class="citation" data-cites="francome2017">(<a href="references.html#ref-francome2017" role="doc-biblioref">Francome og Hewitt 2017</a>)</span>.</p>
+</section>
+<section id="sec-vedur" class="level2" data-number="7.9">
+<h2 data-number="7.9" class="anchored" data-anchor-id="sec-vedur"><span class="header-section-number">7.9</span> Veðurspá I</h2>
+<p>Setjum upp ofureinfalt líkan af veðri. Í því höfum við einungis áhuga á tvenns konar veðri: rigningu og þurrki. Við stillum líkanið þannig: Ef það rignir í dag eru líkurnar á því að það rigni aftur á morgun <span class="math inline">\(0.5\)</span>. Ef það er þurrt í dag eru líkurnar á því að það verði aftur þurrt á morgun <span class="math inline">\(0.75\)</span>. Við táknum þetta með eftirfarandi mynd af neti, þar sem <span class="math inline">\(A\)</span> táknar rigningu og <span class="math inline">\(B\)</span> táknar þurrk. Sem net er þetta þá <em>vegið</em> net (af því leggirnir hafa fengið talnagildi) og <strong>ekki</strong> <em>einfalt</em> net (af því hnútur getur tengst sjálfum sér).</p>
+<div id="fig-markov-vedur" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-markov-vedur-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/vedurspa.svg" class="img-fluid figure-img" style="width:65.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-markov-vedur-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Mynd&nbsp;7.2: Veðurkerfi
+</figcaption>
+</figure>
+</div>
+<p>Setjum sem svo að í dag sé þurrt.</p>
+<ol type="a">
+<li><p>Hve líklegt er að það rigni á morgun?</p></li>
+<li><p>Hve líklegt er að það rigni hinn daginn (næsta dag eftir morgundaginn)?</p></li>
+<li><p>Hve líklegt er að það rigni eftir viku?</p></li>
+<li><p>(Áskorun) Hvað getum við búist við mörgum rigningardögum á ári?</p></li>
+</ol>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-francome2017" class="csl-entry" role="listitem">
+Francome, Tom, og Dave Hewitt. 2017. <em>Practising <span>Mathematics</span>: <span>Developing</span> the Mathematician as Well as the Mathematics</em>. Association of Teachers of Mathematics.
+</div>
+<div id="ref-grimmett2014" class="csl-entry" role="listitem">
+Grimmett, Geoffrey, og D. J. A. Welsh. 2014. <em>Probability: An Introduction</em>. Second edition. Oxford University.
+</div>
+</div>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Afritað!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Afritað!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Skrunanlegur kóði","output":"Skrunanlegt frálag"};
+  </script>
+<nav class="page-navigation" aria-label="Síða">
+  <div class="nav-page nav-page-previous">
+      <a href="./K-Talningareglur.html" class="pagination-link" aria-label="Tvíliðuregla og talningareglur">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Tvíliðuregla og talningareglur</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./K-Trje-prof.html" class="pagination-link" aria-label="Tré og próf">
+        <span class="nav-page-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Tré og próf</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

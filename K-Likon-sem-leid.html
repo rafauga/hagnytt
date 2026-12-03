@@ -1,0 +1,1067 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="is" xml:lang="is"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>1&nbsp; Líkön sem leið til náms – Hagnýtt stærðfræði í kennslu og námi</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./K-Graflaesi.html" rel="next">
+<link href="./index.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-01a495efc5497ac6e3f5457e7ed18e65.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Engar niðurstöður",
+    "search-matching-documents-text": "Skjöl sem passa",
+    "search-copy-link-title": "Afrita krækju í leitarglugga",
+    "search-hide-matches-text": "Fela aðrar samsvarandi niðurstöður",
+    "search-more-match-text": "önnur samsvörun í þessu skjali",
+    "search-more-matches-text": "aðrar samsvaranir í þessu skjali",
+    "search-clear-button-title": "Eyða",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Hætta við",
+    "search-submit-button-title": "Senda inn",
+    "search-label": "Leita"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Verkfærastika">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Víxla hliðarslá" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Brauðmolaslóð"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./K-Likon-sem-leid.html"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Líkön sem leið til náms</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Leita" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Vefur">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Hagnýtt stærðfræði í kennslu og námi</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Leita"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Yfirlit</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./K-Likon-sem-leid.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Líkön sem leið til náms</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./K-Graflaesi.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Læsi á gröf og sambönd breytistærða</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./K-Hopar-flokkar-tengsl.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Hópar, flokkar og tengsl</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./K-Mengi-val-radir.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Að velja og raða</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./K-Likindi-dreifingar.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Líkindadreifingar</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./K-Talningareglur.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Tvíliðuregla og talningareglur</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./K-Likindi-skilyrt.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Líkindi og kúlur</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./K-Trje-prof.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Tré og próf</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./K-Foll-likon.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Föll og nokkrar gerðir af líkönum</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./K-Likon-skolar.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Líkön í skólum</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./K-Likon-veruleiki.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Stærðfræði mótar veruleikann</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./K-Staerri-verkefni.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Líkön um loftslagsbreytingar</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./K-Aukaverkefni.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Aukaverkefni</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Heimildir</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Efnisyfirlit</h2>
+   
+  <ul>
+  <li><a href="#sec-likon-fyrsta" id="toc-sec-likon-fyrsta" class="nav-link active" data-scroll-target="#sec-likon-fyrsta"><span class="header-section-number">1.1</span> Líkön: fyrsta skilgreining</a></li>
+  <li><a href="#sec-olik-markmid" id="toc-sec-olik-markmid" class="nav-link" data-scroll-target="#sec-olik-markmid"><span class="header-section-number">1.2</span> Ólík markmið og áherslur í kennslu</a>
+  <ul class="collapse">
+  <li><a href="#sec-ahersla-ferlid" id="toc-sec-ahersla-ferlid" class="nav-link" data-scroll-target="#sec-ahersla-ferlid"><span class="header-section-number">1.2.1</span> Ferlið: áhersla (a)</a></li>
+  <li><a href="#sec-ahersla-gegnum" id="toc-sec-ahersla-gegnum" class="nav-link" data-scroll-target="#sec-ahersla-gegnum"><span class="header-section-number">1.2.2</span> Stærðfræðinám gegnum líkanagerð: áhersla (b)</a></li>
+  <li><a href="#sec-ahersla-kenna-tiltekin" id="toc-sec-ahersla-kenna-tiltekin" class="nav-link" data-scroll-target="#sec-ahersla-kenna-tiltekin"><span class="header-section-number">1.2.3</span> Að kenna tiltekin líkön: áhersla (c)</a></li>
+  <li><a href="#verkefni-flugvél-undirbúin-fyrir-næsta-flug" id="toc-verkefni-flugvél-undirbúin-fyrir-næsta-flug" class="nav-link" data-scroll-target="#verkefni-flugvél-undirbúin-fyrir-næsta-flug"><span class="header-section-number">1.2.4</span> Verkefni: Flugvél undirbúin fyrir næsta flug</a></li>
+  </ul></li>
+  <li><a href="#sec-likon-rme-pisa" id="toc-sec-likon-rme-pisa" class="nav-link" data-scroll-target="#sec-likon-rme-pisa"><span class="header-section-number">1.3</span> Líkön, RME og PISA</a>
+  <ul class="collapse">
+  <li><a href="#sec-atridi-rme" id="toc-sec-atridi-rme" class="nav-link" data-scroll-target="#sec-atridi-rme"><span class="header-section-number">1.3.1</span> Atriði sem þarf að hafa í huga í RME-kennslu</a></li>
+  </ul></li>
+  <li><a href="#sec-jafna-bein-lina" id="toc-sec-jafna-bein-lina" class="nav-link" data-scroll-target="#sec-jafna-bein-lina"><span class="header-section-number">1.4</span> Jafna beinnar línu</a>
+  <ul class="collapse">
+  <li><a href="#sec-jafna-hefd" id="toc-sec-jafna-hefd" class="nav-link" data-scroll-target="#sec-jafna-hefd"><span class="header-section-number">1.4.1</span> Hefðbundin leið</a></li>
+  <li><a href="#sec-jafna-likanaleid" id="toc-sec-jafna-likanaleid" class="nav-link" data-scroll-target="#sec-jafna-likanaleid"><span class="header-section-number">1.4.2</span> Líkön sem leið til náms</a></li>
+  </ul></li>
+  <li><a href="#sec-verkefni-keppni" id="toc-sec-verkefni-keppni" class="nav-link" data-scroll-target="#sec-verkefni-keppni"><span class="header-section-number">1.5</span> Verkefni: Keppni</a></li>
+  <li><a href="#sec-lausnir-keppni" id="toc-sec-lausnir-keppni" class="nav-link" data-scroll-target="#sec-lausnir-keppni"><span class="header-section-number">1.6</span> Verkefni: Keppnislausnir</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span id="likon-sem-leid" class="quarto-section-identifier"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Líkön sem leið til náms</span></span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>Í þessum kafla eru kynnt frumatriði um stærðfræðilíkön í námi og kennslu.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Athugasemd</span>Hugleiðið og ræðið
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li>Hvað veist þú um stærðfræðileg líkön?</li>
+<li>Hvað er stærðfræðilegt líkan í þínum huga?</li>
+<li>Þekkirðu einhver dæmi um stærðfræðileg líkön? Hvað veistu um þau?</li>
+<li>Hvert er hlutverk stærðfræðilíkana í stærðfræðikennslu í grunn- og framhaldsskóla og hvað gæti það verið?</li>
+</ul>
+</div>
+</div>
+<section id="sec-likon-fyrsta" class="level2" data-number="1.1">
+<h2 data-number="1.1" class="anchored" data-anchor-id="sec-likon-fyrsta"><span class="header-section-number">1.1</span> Líkön: fyrsta skilgreining</h2>
+<p><strong>Stærðfræðilegt líkan</strong> eða <strong>stærðfræðilíkan</strong> (e. mathematical model) er einfölduð framsetning á einhverjum hluta raunverulegra aðstæðna eða fyrirbæra með stærðfræðilegum hugtökum, fullyrðingum og framsetningum. Líkanið inniheldur nauðsynlega, og af ásetningi, einungis upplýsingar um tilteknar hliðar á viðfangsefninu en ekki aðrar. Það fer eftir samhenginu hvað skiptir máli og hvað skiptir ekki máli fyrir markmiðin hverju sinni.</p>
+<p>Við notum stærðfræðilíkön til þess að <strong>lýsa</strong>, <strong>útskýra</strong> og <strong>spá</strong> fyrir um aðstæður, ferli og fyrirbæri. Auk þess eru stærðfræðilíkön í auknum mæli notuð til þess að <strong>stjórna</strong> eða <strong>móta</strong> veruleika okkar, til dæmis því hvað við sjáum á samfélagsmiðlum og borgum í skatta.</p>
+<p>Í grófum dráttum eru stærðfræðilíkön einkum smíðuð á tvo vegu:</p>
+<ol type="1">
+<li><p>Út frá hráum gögnum eru fundnar jöfnur, gröf og föll sem falla „vel“ gögnunum. Þá er ekki endilega tengt við eðli fyrirbæranna, líkanasmiðirnir hafa ef til vill enga kenningu um það hvers vegna gögnin eru eins og þau eru.</p></li>
+<li><p>Út frá þekktum lögmálum náttúrufræða og kenningum á því „hvað er að gerast“. Dæmi um það er HadCM3 loftslagslíkanið (Hadley Centre Coupled Model, version 3) sem notar lögmál eðlisfræðinnar (jöfnur, diﬀurjöfnur…) og tölvur til að reikna gildi breytistærða bæði afturábak og áfram í tíma, og þær niðurstöður bornar saman við raunveruleg mæligildi.</p></li>
+</ol>
+<p>Oft vinna þessar tvær leiðir saman. Við vitum eitthvað um eðli hlutanna og notum gögn til að fylla inn í kenningarnar.</p>
+<p>Hvort sem nemendur læra um stærðfræðilíkön gegnum enduruppgötvun eða beina kennslu eru markmiðin að nemendur skilji betur hlutverk stærðfræðinnar í heiminum og verði hæfari til að taka vel ígrundaðar og undirbyggðar ákvarðanir og afstöðu, eins og nauðsynlegt er fyrir virka, hugsandi og gagnrýna borgara.</p>
+<p>PISA-stofnunin leggur mikla áherslu á stærðfræðilíkön í skilgreiningu sinni á <strong>stærðfræðilæsi</strong>. Líta má á stærðfræðilæsi sem hæfni í að búa til, vinna með og túlka stærðfræðilíkön. Hér er skýringarmynd úr íslenskri skýrslu um PISA frá 2015, í kafla eftir Freyju Hreinsdóttur.</p>
+<div id="fig-PISA-hringur" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-PISA-hringur-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="images/PISA_laesi_model.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:75.0%">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-PISA-hringur-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Mynd&nbsp;1.1: Hringrás stærðfræðilæsis í PISA-skýrslu 2015
+</figcaption>
+</figure>
+</div>
+<p>Takið eftir því að stærðfræðilíkanið er smíðað í fasanum <em>setja fram</em>. Því er svo beitt og hlutir reiknaðir út í fasanum <em>beita</em>. Þá er stærðfræðilega lausnin skoðuð og <em>túlkuð</em> yfir á upphaflega verkefnið: Hvað segir stærðfræðilausnin um raunveruleikann? Að lokum er lagt <em>mat</em> á lausnina. Út frá því er stærðfræðilíkanið oft endurskoðað og annar hringur hefst.</p>
+</section>
+<section id="sec-olik-markmid" class="level2" data-number="1.2">
+<h2 data-number="1.2" class="anchored" data-anchor-id="sec-olik-markmid"><span class="header-section-number">1.2</span> Ólík markmið og áherslur í kennslu</h2>
+<p>Í <a href="https://www.adalnamskra.is/grunnskoli/kafli-25-staerdfraedi-2024">aðalnámskrá, kafla 25 (Stærðfræði)</a> segir í undirkaflanum <strong>Að geta spurt og svarað með stærðfræði</strong> að við lok 10. bekkjar geti nemandi:</p>
+<blockquote class="blockquote">
+<p>sett upp, túlkað og gagnrýnt stærðfræðilegt líkan af raunverulegum aðstæðum. Það getur m.a. falið í sér reikning, teikningar, myndrit, jöfnur og föll.</p>
+</blockquote>
+<p>Þessu markmiði má skipta í tvennt: annars vegar að geta smíðað stærðfræðilíkan frá grunni og hins vegar að geta notað tilteknar, þekktar gerðir stærðfræðilíkana. Greina má að minnsta kosti þrenns konar áherslu í kennslu:</p>
+<ol type="1">
+<li><strong>Ferli:</strong> Að kenna nemendum að smíða stærðfræðilíkön frá grunni.</li>
+<li><strong>Stærðfræðihugtök:</strong> Að nota smíði stærðfræðilíkana til þess að kenna og læra stærðfræði.</li>
+<li><strong>Þekkt líkön:</strong> Að kenna nemendum að nota og/eða túlka tiltekin stærðfræðilíkön.</li>
+</ol>
+<p>Hugmyndin með áherslu á ferlið er yfirleitt að raunverulegt samhengi skipti meginmáli, að það sé „raunverulega raunverulegt“ og tekið alvarlega. Þá er gert ráð fyrir að stærðfræðilega inntakið sem ætlast er til að nemendur noti sé þeim mjög vel tamt, til dæmis að þeir hafi þekkt það í að minnsta kosti tvö ár.</p>
+<p>Í áherslunni á stærðfræðihugtök hefur stærðfræðin forgang. Þá skiptir ekki öllu máli að verkefnið sé algerlega raunverulegt eða að allar flækjur raunveruleikans séu teknar inn í myndina. Tilgangurinn er að byggja upp þekkingu og skilning á stærðfræði.</p>
+<p>Með áherslu á þekkt líkön er farið nær því sem hefðbundið er: Nemendum er kennt að nota tilteknar, vel skilgreindar gerðir stærðfræðilíkana sem þeir æfa sig að nota. Að sjálfsögðu er hægt að samþætta markmiðin og fara einhvers konar millileið.</p>
+<section id="sec-ahersla-ferlid" class="level3" data-number="1.2.1">
+<h3 data-number="1.2.1" class="anchored" data-anchor-id="sec-ahersla-ferlid"><span class="header-section-number">1.2.1</span> Ferlið: áhersla (a)</h3>
+<p>Ef áherslan er á að kenna nemendum ferlið við að búa til stærðfræðilíkan er mikilvægt að verkefnið sé mjög „raunverulegt“ fyrir nemendum. Þeir gætu sjálfir þurft að finna út hvaða upplýsinga þarf að afla og afla þeirra. Veita má stuðning, til dæmis með því að beina nemendum að áreiðanlegum upplýsingaveitum, en upplýsingarnar ættu ekki að vera á tilbúnu „stærðfræðiformi“.</p>
+<p>Ekki er hægt að ætlast til þess að nemendur noti stærðfræðihugtök sem þeir hafa ekki náð góðum tökum á, þar sem verkefnið sjálft og allt ferlið er nógu flókið. Mikil áhersla er þá á að setja skýrt fram allar forsendur, reikniaðferðir, túlkun niðurstaðna og mat á nákvæmni og réttmæti líkansins. Ef unnið er á þennan hátt þarf að gefa góðan tíma.</p>
+<p>Stærðfræðikennari verður að vega og meta hvort tíminn sem fer í „annað en stærðfræði“ sé þess virði. Vinsæl dæmi um verkefni af þessu tagi gætu verið að skipuleggja veislu eða hópferðalag eða að spara fyrir einhverju. Stundum verður stærðfræðin sjálf þó nánast að engu eða er allt of einföld. Ef ekki þarf stærðfræði umfram samlagningu og frádrátt á verkefnið til dæmis varla heima í námsefni efri bekkja grunnskóla.</p>
+</section>
+<section id="sec-ahersla-gegnum" class="level3" data-number="1.2.2">
+<h3 data-number="1.2.2" class="anchored" data-anchor-id="sec-ahersla-gegnum"><span class="header-section-number">1.2.2</span> Stærðfræðinám gegnum líkanagerð: áhersla (b)</h3>
+<p>Ef áherslan er á að nemendur læri stærðfræðihugtök má draga úr áherslunni á að verkefnið sé áþreifanlegt og aðkallandi og gefa nemendum allar nauðsynlegar upplýsingar. Verkefnið þarf að vera raunverulegt fyrir nemendum, en sleppa má mörgum þeim flækjum sem koma upp í raunverulegum verkefnum. Einnig má nota þrautir og hálfstærðfræðilegt samhengi og gefa einfaldaðar upplýsingar, hugsanlega að hluta á stærðfræðilegu formi sem nemendum er vel tamt.</p>
+<p>Tilgangurinn er að nemendur verði meðvitaðir um stærðfræðileg tengsl sem þeir hafa ekki áður áttað sig á. Þetta eru verkefni sem henta RME-nálgun á stærðfræði, þar sem nemendur enduruppgötva stærðfræðina. Verkefnin eru hönnuð þannig að nemendur neyðist til að átta sig á þessum tengslum. Kennarinn verður því að vita fyrirfram að hvaða stærðfræðihugtökum er stefnt. Þetta er ólíkt áherslu (a), þar sem nemendur eiga þegar að hafa nauðsynleg stærðfræðihugtök á valdi sínu. Verkefnin þurfa ekki endilega að vera jafn viðamikil eða tímafrek og ferlisverkefni. Eftirfarandi er dæmi um líkanaverkefni þar sem stefnt er að því að nemendur auki skilning sinn á stærðfræði.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Athugasemd</span>Spurning: Hve lengi er hundur að sprengja 100 blöðrur?
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li>Skoðið verkefnið <a href="https://blog.mrmeyer.com/2017/the-difference-between-math-and-modeling-with-math-in-five-seconds">Hve lengi er hundur að sprengja 100 blöðrur?</a></li>
+<li>Hvers konar stærðfræðilíkan myndirðu nota til þess að lýsa, spá fyrir um og skilja aðstæðurnar?</li>
+<li>Hvaða möguleikar felast í verkefninu til að kenna stærðfræði?</li>
+</ul>
+</div>
+</div>
+</section>
+<section id="sec-ahersla-kenna-tiltekin" class="level3" data-number="1.2.3">
+<h3 data-number="1.2.3" class="anchored" data-anchor-id="sec-ahersla-kenna-tiltekin"><span class="header-section-number">1.2.3</span> Að kenna tiltekin líkön: áhersla (c)</h3>
+<p>Ef áherslan er á að nemendur læri tiltekin líkön eða gerðir af líkönum ætti verkefnið að vera raunverulegt fyrir nemendum en þarf þó ekki að vera hluti af þeirra eigin veruleika. Upplýsingar eru yfirleitt gefnar og einfaldaðar og ef til vill eru þægilegar tölur valdar. Forsendur og þær upplýsingar sem nota á hafa verið ákveðnar.</p>
+<p>Stundum er ætlast til þess að nemendur átti sig sjálfir á stærðfræðilegum tengslum og aðferðum, en stundum eru þessir hlutir kynntir fyrirfram. Hlutverk nemenda er þá að nota hugtök og aðferðir sem þegar hafa verið útskýrð. Líkönin eru yfirleitt tiltölulega háþróuð og því ekki alltaf raunhæft að nemendur smíði þau sjálfir. Þau eru þó misflókin og misjafnt hve mikinn tíma nemendur þurfa til að ná tökum á þeim. Stundum tekur það margra ára nám.</p>
+<p>Algeng dæmi í skólanámsefni eru verkefni um línuleg líkön. Þá er jöfnu beinnar línu beitt til að svara spurningum um aðstæður sem augljóslega má lýsa með slíku líkani. Hér er dæmi úr <em>Skala 2A</em>, bls. 75, þar sem línulega líkanið er gefið og nemendur vinna út frá því.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/skali-2a-bls-75.png" class="img-fluid figure-img" style="width:75.0%"></p>
+<figcaption>Dæmi um línulegt líkan úr Skala 2A, bls. 75</figcaption>
+</figure>
+</div>
+</section>
+<section id="verkefni-flugvél-undirbúin-fyrir-næsta-flug" class="level3" data-number="1.2.4">
+<h3 data-number="1.2.4" class="anchored" data-anchor-id="verkefni-flugvél-undirbúin-fyrir-næsta-flug"><span class="header-section-number">1.2.4</span> Verkefni: Flugvél undirbúin fyrir næsta flug</h3>
+<p>Skoðið eftirfarandi verkefni úr <span class="citation" data-cites="burkhardt2024a">Burkhardt o.fl. (<a href="references.html#ref-burkhardt2024a" role="doc-biblioref">2024, 11</a>)</span>. Leysið verkefnið og setjið síðan fram greiningu út frá líkaninu í <a href="#sec-likon-fyrsta" class="quarto-xref"><span>1.1</span></a>: hvað gerið þið sem fellur undir hvern þátt í líkaninu og hvað teljið þið líklegt að nemendur geri? Hvaða stærðfræðilega þekking er nauðsynleg fyrir nemendur til að takast á við verkefnið? Að hvaða markmiði fellur verkefnið best: (a) að kenna nemendum að smíða stærðfræðilíkan, (b) að nota smíði stærðfræðilíkana til að kenna stærðfræði eða (c) að kenna nemendum að nota eða túlka þekkt stærðfræðilíkön?</p>
+<p>Frá því að flugvélin lendir þar til hún tekur aftur á loft þarf að vinna eftirfarandi verk.</p>
+<div class="center-table-70">
+<table class="table">
+<thead>
+<tr class="header">
+<th style="text-align: left;"></th>
+<th style="text-align: left;">Verk</th>
+<th style="text-align: right;">Tími (mínútur)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">A</td>
+<td style="text-align: left;">Koma farþegunum út úr flugvélinni</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">B</td>
+<td style="text-align: left;">Þrífa farþegarýmið</td>
+<td style="text-align: right;">20</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">C</td>
+<td style="text-align: left;">Fylla á eldsneyti</td>
+<td style="text-align: right;">40</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">D</td>
+<td style="text-align: left;">Taka farangurinn úr farangursrýminu</td>
+<td style="text-align: right;">25</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">E</td>
+<td style="text-align: left;">Koma farþegum næsta flugs um borð</td>
+<td style="text-align: right;">25</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">F</td>
+<td style="text-align: left;">Hlaða farangri næsta flugs í farangursrýmið</td>
+<td style="text-align: right;">35</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">G</td>
+<td style="text-align: left;">Gera lokaöryggisathugun fyrir flugtak</td>
+<td style="text-align: right;">5</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Hver er stysti tíminn sem þarf til að ljúka öllum verkunum?</p>
+</section>
+</section>
+<section id="sec-likon-rme-pisa" class="level2" data-number="1.3">
+<h2 data-number="1.3" class="anchored" data-anchor-id="sec-likon-rme-pisa"><span class="header-section-number">1.3</span> Líkön, RME og PISA</h2>
+<p>Ein nálgun á kennslu og nám í stærðfræði mætti nefna <strong>líkön sem leið til stærðfræðináms</strong>. Hugmyndirnar sem ræddar eru hér eru meðal annars byggðar á vinnu og rannsóknum hollenskra fræðimanna sem kalla nálgun sína <strong>Realistic Mathematics Education</strong> (RME).</p>
+<p>Grunnhugmyndin er að nemendur læri stærðfræði með því að enduruppgötva hana með stuðningi. Vinnu nemenda má greina í tvo fasa, sem oft blandast saman:</p>
+<ol type="1">
+<li><strong>Lárétt stærðfræði (<em>horizontal mathematization</em>):</strong> Að finna leiðir til að setja fram aðstæður sem eru nemendum raunverulegar og skiljanlegar. Leiðirnar sem nemendur finna verða nauðsynlega stærðfræðilegar <strong>vegna eðlis viðfangsefna og spurninga</strong> en ekki vegna þess að textinn fari beinum orðum fram á það.</li>
+<li><strong>Lóðrétt stærðfræði (<em>vertical mathematization</em>):</strong> Að þróa stærðfræðina sem verður til áfram á stærðfræðilegum forsendum. Fókusinn færist frá tengslum raunveruleikans við stærðfræði yfir á stærðfræðina sjálfa.</li>
+</ol>
+<p>Hugsunin er að nemendur fáist bæði við að finna upp leiðir til að <strong>setja fram</strong> og <strong>skrásetja</strong>, sem er oft uppspretta stærðfræðihugtaka, og finna nauðsynlegar afleiðingar af framsetningum sínum og eiginleikum þeirra. Hlutverk kennara er meðal annars að viðhalda hugsun nemenda, fá nemendur til að tjá hugmyndir sínar og setja sig inn í hugmyndir annarra. Kennari bendir einnig á veikleika, spyr krefjandi spurninga og tengir hugmyndir nemenda við viðtekin hugtök og framsetningar í skólabókum.</p>
+<section id="sec-atridi-rme" class="level3" data-number="1.3.1">
+<h3 data-number="1.3.1" class="anchored" data-anchor-id="sec-atridi-rme"><span class="header-section-number">1.3.1</span> Atriði sem þarf að hafa í huga í RME-kennslu</h3>
+<ol type="1">
+<li>Upphaflegu verkefnin í láréttu stærðfræðinni eiga að vera á tungumáli sem nemendur skilja. Kennarar verða að ganga úr skugga um að allir nemendur skilji þau. Verkefnin eiga ekki að innihalda tæknileg hugtök eða orðalag sem nemendur skilja ekki. Ef slíkt kemur fyrir þarf kennari að gera verkefnið <strong>skiljanlegt</strong> án þess að gera það <strong>einfaldara</strong>. Verkefnin geta, og þurfa oft, að innihalda stærðfræðihugtök sem nemendur skilja.</li>
+<li>Kennari á ekki að sitja á hliðarlínunni. Hann þarf að vera virkur í að draga fram hugsun nemenda og spyrja spurninga sem reyna á þá. Kennari þarf einnig að draga saman og tengja hugmyndir sem eru að fæðast við aðrar og fyrri hugmyndir, fá nemendur til að vera nákvæmir og að lokum kynna tæknileg heiti og viðteknar framsetningar.</li>
+</ol>
+<p>RME-nálgunin hefur haft mikil áhrif á sýn PISA á stærðfræði. PISA-verkefnin eru hugsuð út frá verkefnum í anda RME. Lárétta stærðfræðin samsvarar vel líkanagerð, sérstaklega því sem kallað er <strong>setja fram</strong>, <strong>túlka</strong> og <strong>meta</strong>. Lóðrétta stærðfræðin samsvarar ekki endilega <strong>beitingu</strong>, því hún leggur meiri áherslu á rökhugsun og sköpun en beiting getur falist í hreinum reikningi.</p>
+</section>
+</section>
+<section id="sec-jafna-bein-lina" class="level2" data-number="1.4">
+<h2 data-number="1.4" class="anchored" data-anchor-id="sec-jafna-bein-lina"><span class="header-section-number">1.4</span> Jafna beinnar línu</h2>
+<p>Hvernig kennum við „jöfnu beinnar línu“? Hér eru geﬁn mjög einfölduð og gróf dæmi sem ber að taka með viðeigandi fyrirvara.</p>
+<section id="sec-jafna-hefd" class="level3" data-number="1.4.1">
+<h3 data-number="1.4.1" class="anchored" data-anchor-id="sec-jafna-hefd"><span class="header-section-number">1.4.1</span> Hefðbundin leið</h3>
+<p>Hefðbundin kennsluleið gæti verið á þessa leið:</p>
+<ol type="1">
+<li>Sýna nemendum dæmi um beinar línur í hnitakerfi og ef til vill dæmi úr raunveruleikanum.</li>
+<li>Útskýra jöfnu beinnar línu og tengsl hennar við punkta í hnitakerfinu.</li>
+<li>Sýna hvernig finna má jöfnu beinnar línu út frá gefinni mynd í hnitakerfi.</li>
+<li>Nemendur reikna svipuð dæmi og kennari gengur á milli og aðstoðar.</li>
+</ol>
+</section>
+<section id="sec-jafna-likanaleid" class="level3" data-number="1.4.2">
+<h3 data-number="1.4.2" class="anchored" data-anchor-id="sec-jafna-likanaleid"><span class="header-section-number">1.4.2</span> Líkön sem leið til náms</h3>
+<p>Ef kennt er með <em>líkönum sem leið til náms</em> væri lýsingin nær þessari:</p>
+<ol type="1">
+<li>Nemendur fá verkefni, til dæmis að spá fyrir um eitthvað út frá upplýsingum sem þeir skilja, til dæmis:
+<ul>
+<li><a href="https://blog.mrmeyer.com/2017/the-difference-between-math-and-modeling-with-math-in-five-seconds">Hve lengi er hundur að sprengja 100 blöðrur?</a></li>
+<li><a href="https://threeacts.mrmeyer.com/leakyfaucet/">Hvenær fyllist vaskurinn?</a></li>
+<li>Hve lengi er farsími að hlaðast?</li>
+</ul></li>
+<li>Kennari styður nemendur og fær þá til að finna leiðir til að skrásetja og setja fram upplýsingarnar sem þeir hafa. Ef til vill þekkja þeir hnitakerﬁ að einhverju leyti á þessu stigi og þá kemur til greina að stinga upp á því ef nemendur gera það ekki sjálﬁr.</li>
+<li>Nemendur nota þær leiðir sem þeir hafa til að finna svör og reikna það sem þarf.</li>
+<li>Kennari eða verkefnið spyr fleiri spurninga sem vekja athygli á mikilvægum atriðum og skapa þörf fyrir að setja upplýsingar fram með jöfnu beinnar línu.</li>
+<li>Kennari tekur lærdóminn saman í samvinnu við nemendur.</li>
+<li>Fleiri verkefni geta fylgt, bæði æfingar og verkefni um sambærilegar aðstæður.</li>
+</ol>
+<p>Þessi lýsing er frekar dæmi um lárétta stærðfræði en lóðrétta. Lóðrétta stærðfræðin felst í að komast að stærðfræðilegum eiginleikum beinna lína, til dæmis „tvær línur eru lóðréttar hvor á aðra ef og aðeins ef margfeldi hallatalna þeirra er −1“, sem svo má líka tjá á stærðfræðilegu táknmáli:</p>
+<p><span class="math display">\[
+\text{Tvær línur eru hornréttar} \iff m_1m_2=-1,
+\]</span></p>
+<p>þar sem <span class="math inline">\(m_1\)</span> og <span class="math inline">\(m_2\)</span> eru hallatölur línanna.</p>
+<p>Hefðbundna leiðin er að segja nemendum regluna, útskýra hugsanlega hvers vegna hún gildir, sýna dæmi og láta nemendur æfa sig. Ef kennt er með líkönum sem leið til náms rannsaka nemendur málið sjálfir og finna svarið með eigin hugkvæmni út frá spurningum og leiðbeiningum. Slík verkefni má byggja upp þannig að allir nemendur (sem geta haft mismunandi forsendur) fái tækifæri. Samkvæmt hugmyndum RME er stærðfræðin aðalatriðið og markmiðið er aukin hæfni nemenda í stærðfræði. Það er ekki aðalatriði að líkönin séu algerlega „raunveruleg“.</p>
+</section>
+</section>
+<section id="sec-verkefni-keppni" class="level2" data-number="1.5">
+<h2 data-number="1.5" class="anchored" data-anchor-id="sec-verkefni-keppni"><span class="header-section-number">1.5</span> Verkefni: Keppni</h2>
+<p>Við eigum að skipuleggja liðakeppni í íþrótt þar sem hvert lið spilar tvisvar við hvert hinna liðanna, heima og heiman.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Athugasemd</span>Spurningar
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li>Hvaða upplýsingar þarf?</li>
+<li>Hvaða framsetningar hjálpa?</li>
+<li>Hvaða spurningum þarf að geta svarað?</li>
+</ul>
+</div>
+</div>
+</section>
+<section id="sec-lausnir-keppni" class="level2" data-number="1.6">
+<h2 data-number="1.6" class="anchored" data-anchor-id="sec-lausnir-keppni"><span class="header-section-number">1.6</span> Verkefni: Keppnislausnir</h2>
+<p>Eftir að hafa skoðað spurninguna um skipulagningu keppninnar, skoðum við nemendasvör. Verkefnið núna er að ákveða viðbrögð við þessum lausnum: spurningar til nemenda um lausnir sínar eða annarra til þess að ýta námi þeirra áfram.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/lausnir_keppni.png" class="img-fluid figure-img" style="width:90.0%"></p>
+<figcaption>Dæmi um lausnir á keppnisverkefni</figcaption>
+</figure>
+</div>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Ábending</span>Athugasemd
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-4" class="callout-4-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Lesa má um ýmsar tillögur að spurningum til nemenda í greininni þar sem verkefnið og lausnirnar eru: <a href="https://www.educationaldesigner.org/ed/volume3/issue9/article33/">Can designed student responses support teachers to interact with students in a productive way?</a>.</p>
+</div>
+</div>
+</div>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-burkhardt2024a" class="csl-entry" role="listitem">
+Burkhardt, Hugh, Daniel Pead, og Kaye Stacey. 2024. <em>Learning and Teaching for Mathematical Literacy: <span>Making</span> Mathematics Useful for Everyone</em>. Routledge.
+</div>
+</div>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Afritað!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Afritað!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Skrunanlegur kóði","output":"Skrunanlegt frálag"};
+  </script>
+<nav class="page-navigation" aria-label="Síða">
+  <div class="nav-page nav-page-previous">
+      <a href="./index.html" class="pagination-link" aria-label="Yfirlit">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Yfirlit</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./K-Graflaesi.html" class="pagination-link" aria-label="Læsi á gröf og sambönd breytistærða">
+        <span class="nav-page-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Læsi á gröf og sambönd breytistærða</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

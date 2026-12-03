@@ -1,0 +1,1172 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Hagnýtt stærðfræði í kennslu og námi",
+    "section": "",
+    "text": "Yfirlit\nÞessi texti er um tvö meginefni:\nÍ textanum er líka efni um fléttufræði (talningafræði, umraðanir og samantektir) og um net, sem hvorutveggja nýtast í hugsun um líkindi. Í textanum er því litið á stærðfræðiefni úr nokkrum áttum auk þess að tengt er við kennslufræðilega fagþekkingu um efnisatriðin, svo sem hugmyndir og forhugmyndir nemenda og ólíkar framsetningar á stærðfræðihugtökum og aðferðum.\nTextinn er hugsaður sem kennsluefni í námskeiðinu Hagnýtt stærðfræði í námi og kennslu sem er fyrir stærðfræðikennaranema við Menntavísindasvið Háskóla Íslands. Hann gæti þó nýst nemendum í öðrum námskeiðum og öðrum lesendum sem hafa áhuga á efninu. Textinn kemur þó alls ekki í stað námskeiða á háskólastigi eða kennslubóka í líkindafræði, tölfræði, netafræði eða gerð stærðfræðilíkana.\nÍ textanum er áherslan á undirstöðuhugmyndir en ekki á háþróaðar stærðfræðikenningar eða tæknilegar útfærslur. Þó eru mörg dæmi þar sem við notum tölfræðiforritið R og önnur forrit, en þau dæmi þjóna fyrst og fremst hugmyndunum. Þetta er ekki kennslubók í notkun R eða annarra forrita. Hér er heldur ekki fjallað um ýmsa þætti gagnavinnslu og gagnavísinda, svo sem umbreytingu hrágagna á þægilegri form eða fágaðar tölfræðiaðferðir. Ekki er gert ráð fyrir þekkingu á stærðfræðikenningum eins og stærðfræðigreiningu eða línulegri algebru.\nForm textans er fyrst og fremst sem röð verkefna. Mörg verkefni eru kenningarleg en önnur vísa til raunverulegra gagna og enn önnur beina athyglinni að kennslufræði. Gengið er út frá því að nemendur vinni bæði saman innbyrðis og með kennara sem hefur góða þekkingu á efninu. Þó ættu áhugasamar manneskjur utan slíks samhengis ef til vill að geta nýtt sér textann líka. Verkefnum er raðað þannig að sum efni koma endurtekið fram, og stundum í nýju samhengi eða með aukinni dýpt.",
+    "crumbs": [
+      "Yfirlit"
+    ]
+  },
+  {
+    "objectID": "index.html#sec-yfirlit",
+    "href": "index.html#sec-yfirlit",
+    "title": "Hagnýtt stærðfræði í kennslu og námi",
+    "section": "",
+    "text": "Stærðfræðilíkön, líkindareikning, framsetningu gagna og ályktanir sem hægt er að draga af gögnunum;\nKennslu þar sem viðfangsefnin eru stærðfræðilíkön, líkindareikningur, framsetning gagna og ályktanir sem hægt er að draga af gögnunum.",
+    "crumbs": [
+      "Yfirlit"
+    ]
+  },
+  {
+    "objectID": "index.html#sec-kfr-forsendur",
+    "href": "index.html#sec-kfr-forsendur",
+    "title": "Hagnýtt stærðfræði í kennslu og námi",
+    "section": "Kennslufræðilegar forsendur",
+    "text": "Kennslufræðilegar forsendur\nTil þess að læra krefjandi fræði þarf nemandinn að brjóta heilann. Þess vegna er skipulag textans þannig að lesandi/nemandi ætti að glíma við verkefni áður en sett er fram einhver tiltekin aðferð til að leysa „verkefni af þeirri gerð“. Í mörgum hefðbundnum kennslubókum er aðferð fyrst sett fram, þá sýnidæmi, og loks koma dæmi fyrir nemendur til að leysa. Gallinn við það skipulag er að nemendur fá ekki tækifæri til að brjóta heilann um efnið sjálft til að byrja með og svo fá þeir ekki heldur tækifæri til að hugsa um það hvenær aðferðin á við og hvenær ekki (þeir vita að það á einmitt að nota þessa tilteknu aðferð við verkefnin sem fylgja beint á eftir). Það er hins vegar ekkert sem útilokar að kennari (eða texti) útskýri aðferðir eftir að nemandi hefur reynt sig við verkefni – þó að vænlegast sé að það sé gert í samræðu og samstarfi nemenda og kennara.",
+    "crumbs": [
+      "Yfirlit"
+    ]
+  },
+  {
+    "objectID": "index.html#sec-lestur_nam",
+    "href": "index.html#sec-lestur_nam",
+    "title": "Hagnýtt stærðfræði í kennslu og námi",
+    "section": "Um lestur og nám",
+    "text": "Um lestur og nám\nGengið er út frá því að lesendur vinni bæði saman og með kennara, en áhugasamar manneskjur utan slíks samhengis gætu ef til vill nýtt sér textann líka. Nám (að minnsta kosti akademískt bóknám) er virkt ferli sem felur í sér að brjóta heilann, skapa merkingu og eiga í samskiptum. Mikilvægur hluti þess að lesa texta er að eiga í innri samræðum við hann og um hann. Við erum ekki tómt blað þegar við komum að einhverju námsefni. Við höfum alls konar hugmyndir fyrirfram sem stundum eru nefndar forhugmyndir. Í náminu felst meðal annars að láta forhugmyndirnar mæta nýjum hugmyndum og endurmóta hugmyndir okkar í ljósi þeirra. Þess vegna eru í þessum nótum ýmis verkefni þar sem lesanda er bent á að kanna sínar eigin hugmyndir um efnið sem til umræðu er. Mikilvægt er að hugsa sjálfstætt um spurningarnar og láta til dæmis ekki spjallmenni um að svara þeim. Gagnsemi þessa er mest þegar lesandinn skráir sínar hugleiðingar (í tölvu eða handvirkt). Önnur verkefni reyna svo á það hvort lesandinn hefur raunverulega gert hugmyndir textana að sínum (með sínum eigin áherslum, gagnrýni, tilfinningum og tengingum) og geti notað þær, til dæmis til að leysa stærðfræðiverkefni, greina stærðfræðikennslu eða leggja fram rökstutt álit á kennsluefni. Aftur er ítrekað að til að gagn sé að þarf lesandinn sjálfur að leggja á sig vinnuna en láti ekki vélar eða annað fólk gera það fyrir sig. Mikilvægt er að ljúka öllum verkefnum með fullgerðri lausn, þannig að hver sem er geti lesið og skilið. Ekki síst lesandinn sjálfur seinna þegar hann hefur gleymt því hvað hann var að hugsa. Yfirleitt er þó mjög gagnlegt að ræða lausnir við aðra eftirá og svo er hægt að endurskoða svör sín í ljósi þeirra samskipta. Mörg verkefni eru sett fram á eftirfarandi hátt, með athugasemdum/vísbendingum á eftir sem hægt er að opna með því að smella:",
+    "crumbs": [
+      "Yfirlit"
+    ]
+  },
+  {
+    "objectID": "index.html#sec-hvernig-lesum",
+    "href": "index.html#sec-hvernig-lesum",
+    "title": "Hagnýtt stærðfræði í kennslu og námi",
+    "section": "Hvernig lesum við texta?",
+    "text": "Hvernig lesum við texta?\nHvað gerum við þegar við lesum texta? Hvers vegna er mikilvægt að skrifa okkar eigin hugleiðingar eins skýrt og hnitmiðað og við getum? Skrifið nokkrar línur um þetta. Þegar því er lokið er hægt að smella á eftirfarandi ramma:\n\n\n\n\n\n\nÁbendingAthugasemd\n\n\n\n\n\nÞegar við lesum texta þá mátum við hugmyndir textans við okkar eigin forhugmyndir. Stundum er mikill samhljómur en oft er eitthvert misræmi: nýtt sjónarhorn, ný leið til að tjá eitthvað, eitthvað sem við skiljum alls ekki við fyrsta lestur, og svo framvegis.\nÞað er mikilvægt að skrifa niður okkar eigin athugasemdir á sem skýrastan og „fullgerðastan“ hátt vegna þess að það er mjög auðvelt að hripa niður eitthvað sem okkur finnst merkingarbært í augnablikinu en verður óskiljanlegt fyrir okkur sjálfum seinna. Það er líka eitthvað sem gerist við að þurfa að koma hugmyndum okkar í orð fyrir aðra (sem hlusta eða lesa), við komumst betur að því hverjar hugmyndir okkar eru í raun og veru. Þær mótast og skýrast á leiðinni við að tjá þær.\nLesendum er bent á að koma sér upp dagbók eða öðru kerfi til að halda utan um hugleiðingar og hugmyndir sem þeir fá, bæði vegna lesturs þessa texta en líka vegna annars lesturs og umhyggju fyrir eigin vitsmunalífi.",
+    "crumbs": [
+      "Yfirlit"
+    ]
+  },
+  {
+    "objectID": "index.html#sec-notkun-tungumal",
+    "href": "index.html#sec-notkun-tungumal",
+    "title": "Hagnýtt stærðfræði í kennslu og námi",
+    "section": "Notkun bókar og tungumál",
+    "text": "Notkun bókar og tungumál\nBest er ef lesandi getur keyrt R-skipanir. Þetta er hægt í flestum tölvum, í vafra, eða með því að hala niður R forritinu og/eða einhverjum framenda sem tengist R. Þar sem netið er síbreytilegt er líklega best að mæla einfaldlega með vef-leit að slíkri leið. Sumar skipanir og raðir af skipunum er hægt að keyra innan þessa texta. Hér er dæmi um það: Eins og stendur reiknar R út summu 5 og 7, en lesendur ættu að geta breytt tölunum og fundið aðra summu. Smellt er á Run Code til að keyra forritið. Útkoman birtist þar beint undir.\n\nPlease enable JavaScript to experience the dynamic code cell content on this page.\nÉg ávarpa lesanda textans ýmist sem nemanda (hann), lesanda (hann), en stundum nota ég „þau“, „öll“, og önnur orð til að gefa til kynna að öll eru velkomin að lesa og læra af þessum texta.\n\n\n\n\n\n\nMikilvægtATHUGIÐ\n\n\n\nBókina má aðlaga og nýta að vild, að hluta eða í heild, með eftirfarandi skilyrðum:\n\nBókin sé ekki nýtt til að valda manneskjum skaða, græða peninga, eða til að stuðla að auknum ójöfnuði milli fólks.\nEf umtalsverðir hlutar eru nýttir í öðru verki sé upprunans hér getið.\nHvað sem hver segir\ner fegurðin ekki skraut\nheldur kjarni lífsins.\n(Sigurður Pálsson 2016)\n\n\n\n\n\n\n\nSigurður Pálsson. 2016. Ljóð muna rödd. JPV útgáfa.",
+    "crumbs": [
+      "Yfirlit"
+    ]
+  },
+  {
+    "objectID": "K-Likon-sem-leid.html",
+    "href": "K-Likon-sem-leid.html",
+    "title": "1  Líkön sem leið til náms",
+    "section": "",
+    "text": "1.1 Líkön: fyrsta skilgreining\nÍ þessum kafla eru kynnt frumatriði um stærðfræðilíkön í námi og kennslu.\nStærðfræðilegt líkan eða stærðfræðilíkan (e. mathematical model) er einfölduð framsetning á einhverjum hluta raunverulegra aðstæðna eða fyrirbæra með stærðfræðilegum hugtökum, fullyrðingum og framsetningum. Líkanið inniheldur nauðsynlega, og af ásetningi, einungis upplýsingar um tilteknar hliðar á viðfangsefninu en ekki aðrar. Það fer eftir samhenginu hvað skiptir máli og hvað skiptir ekki máli fyrir markmiðin hverju sinni.\nVið notum stærðfræðilíkön til þess að lýsa, útskýra og spá fyrir um aðstæður, ferli og fyrirbæri. Auk þess eru stærðfræðilíkön í auknum mæli notuð til þess að stjórna eða móta veruleika okkar, til dæmis því hvað við sjáum á samfélagsmiðlum og borgum í skatta.\nÍ grófum dráttum eru stærðfræðilíkön einkum smíðuð á tvo vegu:\nOft vinna þessar tvær leiðir saman. Við vitum eitthvað um eðli hlutanna og notum gögn til að fylla inn í kenningarnar.\nHvort sem nemendur læra um stærðfræðilíkön gegnum enduruppgötvun eða beina kennslu eru markmiðin að nemendur skilji betur hlutverk stærðfræðinnar í heiminum og verði hæfari til að taka vel ígrundaðar og undirbyggðar ákvarðanir og afstöðu, eins og nauðsynlegt er fyrir virka, hugsandi og gagnrýna borgara.\nPISA-stofnunin leggur mikla áherslu á stærðfræðilíkön í skilgreiningu sinni á stærðfræðilæsi. Líta má á stærðfræðilæsi sem hæfni í að búa til, vinna með og túlka stærðfræðilíkön. Hér er skýringarmynd úr íslenskri skýrslu um PISA frá 2015, í kafla eftir Freyju Hreinsdóttur.\nTakið eftir því að stærðfræðilíkanið er smíðað í fasanum setja fram. Því er svo beitt og hlutir reiknaðir út í fasanum beita. Þá er stærðfræðilega lausnin skoðuð og túlkuð yfir á upphaflega verkefnið: Hvað segir stærðfræðilausnin um raunveruleikann? Að lokum er lagt mat á lausnina. Út frá því er stærðfræðilíkanið oft endurskoðað og annar hringur hefst.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Líkön sem leið til náms</span>"
+    ]
+  },
+  {
+    "objectID": "K-Likon-sem-leid.html#sec-likon-fyrsta",
+    "href": "K-Likon-sem-leid.html#sec-likon-fyrsta",
+    "title": "1  Líkön sem leið til náms",
+    "section": "",
+    "text": "Út frá hráum gögnum eru fundnar jöfnur, gröf og föll sem falla „vel“ gögnunum. Þá er ekki endilega tengt við eðli fyrirbæranna, líkanasmiðirnir hafa ef til vill enga kenningu um það hvers vegna gögnin eru eins og þau eru.\nÚt frá þekktum lögmálum náttúrufræða og kenningum á því „hvað er að gerast“. Dæmi um það er HadCM3 loftslagslíkanið (Hadley Centre Coupled Model, version 3) sem notar lögmál eðlisfræðinnar (jöfnur, diﬀurjöfnur…) og tölvur til að reikna gildi breytistærða bæði afturábak og áfram í tíma, og þær niðurstöður bornar saman við raunveruleg mæligildi.\n\n\n\n\n\n\n\n\n\n\nMynd 1.1: Hringrás stærðfræðilæsis í PISA-skýrslu 2015",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Líkön sem leið til náms</span>"
+    ]
+  },
+  {
+    "objectID": "K-Likon-sem-leid.html#sec-olik-markmid",
+    "href": "K-Likon-sem-leid.html#sec-olik-markmid",
+    "title": "1  Líkön sem leið til náms",
+    "section": "1.2 Ólík markmið og áherslur í kennslu",
+    "text": "1.2 Ólík markmið og áherslur í kennslu\nÍ aðalnámskrá, kafla 25 (Stærðfræði) segir í undirkaflanum Að geta spurt og svarað með stærðfræði að við lok 10. bekkjar geti nemandi:\n\nsett upp, túlkað og gagnrýnt stærðfræðilegt líkan af raunverulegum aðstæðum. Það getur m.a. falið í sér reikning, teikningar, myndrit, jöfnur og föll.\n\nÞessu markmiði má skipta í tvennt: annars vegar að geta smíðað stærðfræðilíkan frá grunni og hins vegar að geta notað tilteknar, þekktar gerðir stærðfræðilíkana. Greina má að minnsta kosti þrenns konar áherslu í kennslu:\n\nFerli: Að kenna nemendum að smíða stærðfræðilíkön frá grunni.\nStærðfræðihugtök: Að nota smíði stærðfræðilíkana til þess að kenna og læra stærðfræði.\nÞekkt líkön: Að kenna nemendum að nota og/eða túlka tiltekin stærðfræðilíkön.\n\nHugmyndin með áherslu á ferlið er yfirleitt að raunverulegt samhengi skipti meginmáli, að það sé „raunverulega raunverulegt“ og tekið alvarlega. Þá er gert ráð fyrir að stærðfræðilega inntakið sem ætlast er til að nemendur noti sé þeim mjög vel tamt, til dæmis að þeir hafi þekkt það í að minnsta kosti tvö ár.\nÍ áherslunni á stærðfræðihugtök hefur stærðfræðin forgang. Þá skiptir ekki öllu máli að verkefnið sé algerlega raunverulegt eða að allar flækjur raunveruleikans séu teknar inn í myndina. Tilgangurinn er að byggja upp þekkingu og skilning á stærðfræði.\nMeð áherslu á þekkt líkön er farið nær því sem hefðbundið er: Nemendum er kennt að nota tilteknar, vel skilgreindar gerðir stærðfræðilíkana sem þeir æfa sig að nota. Að sjálfsögðu er hægt að samþætta markmiðin og fara einhvers konar millileið.\n\n1.2.1 Ferlið: áhersla (a)\nEf áherslan er á að kenna nemendum ferlið við að búa til stærðfræðilíkan er mikilvægt að verkefnið sé mjög „raunverulegt“ fyrir nemendum. Þeir gætu sjálfir þurft að finna út hvaða upplýsinga þarf að afla og afla þeirra. Veita má stuðning, til dæmis með því að beina nemendum að áreiðanlegum upplýsingaveitum, en upplýsingarnar ættu ekki að vera á tilbúnu „stærðfræðiformi“.\nEkki er hægt að ætlast til þess að nemendur noti stærðfræðihugtök sem þeir hafa ekki náð góðum tökum á, þar sem verkefnið sjálft og allt ferlið er nógu flókið. Mikil áhersla er þá á að setja skýrt fram allar forsendur, reikniaðferðir, túlkun niðurstaðna og mat á nákvæmni og réttmæti líkansins. Ef unnið er á þennan hátt þarf að gefa góðan tíma.\nStærðfræðikennari verður að vega og meta hvort tíminn sem fer í „annað en stærðfræði“ sé þess virði. Vinsæl dæmi um verkefni af þessu tagi gætu verið að skipuleggja veislu eða hópferðalag eða að spara fyrir einhverju. Stundum verður stærðfræðin sjálf þó nánast að engu eða er allt of einföld. Ef ekki þarf stærðfræði umfram samlagningu og frádrátt á verkefnið til dæmis varla heima í námsefni efri bekkja grunnskóla.\n\n\n1.2.2 Stærðfræðinám gegnum líkanagerð: áhersla (b)\nEf áherslan er á að nemendur læri stærðfræðihugtök má draga úr áherslunni á að verkefnið sé áþreifanlegt og aðkallandi og gefa nemendum allar nauðsynlegar upplýsingar. Verkefnið þarf að vera raunverulegt fyrir nemendum, en sleppa má mörgum þeim flækjum sem koma upp í raunverulegum verkefnum. Einnig má nota þrautir og hálfstærðfræðilegt samhengi og gefa einfaldaðar upplýsingar, hugsanlega að hluta á stærðfræðilegu formi sem nemendum er vel tamt.\nTilgangurinn er að nemendur verði meðvitaðir um stærðfræðileg tengsl sem þeir hafa ekki áður áttað sig á. Þetta eru verkefni sem henta RME-nálgun á stærðfræði, þar sem nemendur enduruppgötva stærðfræðina. Verkefnin eru hönnuð þannig að nemendur neyðist til að átta sig á þessum tengslum. Kennarinn verður því að vita fyrirfram að hvaða stærðfræðihugtökum er stefnt. Þetta er ólíkt áherslu (a), þar sem nemendur eiga þegar að hafa nauðsynleg stærðfræðihugtök á valdi sínu. Verkefnin þurfa ekki endilega að vera jafn viðamikil eða tímafrek og ferlisverkefni. Eftirfarandi er dæmi um líkanaverkefni þar sem stefnt er að því að nemendur auki skilning sinn á stærðfræði.\n\n\n\n\n\n\nAthugasemdSpurning: Hve lengi er hundur að sprengja 100 blöðrur?\n\n\n\n\nSkoðið verkefnið Hve lengi er hundur að sprengja 100 blöðrur?\nHvers konar stærðfræðilíkan myndirðu nota til þess að lýsa, spá fyrir um og skilja aðstæðurnar?\nHvaða möguleikar felast í verkefninu til að kenna stærðfræði?\n\n\n\n\n\n1.2.3 Að kenna tiltekin líkön: áhersla (c)\nEf áherslan er á að nemendur læri tiltekin líkön eða gerðir af líkönum ætti verkefnið að vera raunverulegt fyrir nemendum en þarf þó ekki að vera hluti af þeirra eigin veruleika. Upplýsingar eru yfirleitt gefnar og einfaldaðar og ef til vill eru þægilegar tölur valdar. Forsendur og þær upplýsingar sem nota á hafa verið ákveðnar.\nStundum er ætlast til þess að nemendur átti sig sjálfir á stærðfræðilegum tengslum og aðferðum, en stundum eru þessir hlutir kynntir fyrirfram. Hlutverk nemenda er þá að nota hugtök og aðferðir sem þegar hafa verið útskýrð. Líkönin eru yfirleitt tiltölulega háþróuð og því ekki alltaf raunhæft að nemendur smíði þau sjálfir. Þau eru þó misflókin og misjafnt hve mikinn tíma nemendur þurfa til að ná tökum á þeim. Stundum tekur það margra ára nám.\nAlgeng dæmi í skólanámsefni eru verkefni um línuleg líkön. Þá er jöfnu beinnar línu beitt til að svara spurningum um aðstæður sem augljóslega má lýsa með slíku líkani. Hér er dæmi úr Skala 2A, bls. 75, þar sem línulega líkanið er gefið og nemendur vinna út frá því.\n\n\n\nDæmi um línulegt líkan úr Skala 2A, bls. 75\n\n\n\n\n1.2.4 Verkefni: Flugvél undirbúin fyrir næsta flug\nSkoðið eftirfarandi verkefni úr Burkhardt o.fl. (2024, 11). Leysið verkefnið og setjið síðan fram greiningu út frá líkaninu í 1.1: hvað gerið þið sem fellur undir hvern þátt í líkaninu og hvað teljið þið líklegt að nemendur geri? Hvaða stærðfræðilega þekking er nauðsynleg fyrir nemendur til að takast á við verkefnið? Að hvaða markmiði fellur verkefnið best: (a) að kenna nemendum að smíða stærðfræðilíkan, (b) að nota smíði stærðfræðilíkana til að kenna stærðfræði eða (c) að kenna nemendum að nota eða túlka þekkt stærðfræðilíkön?\nFrá því að flugvélin lendir þar til hún tekur aftur á loft þarf að vinna eftirfarandi verk.\n\n\n\n\n\nVerk\nTími (mínútur)\n\n\n\n\nA\nKoma farþegunum út úr flugvélinni\n10\n\n\nB\nÞrífa farþegarýmið\n20\n\n\nC\nFylla á eldsneyti\n40\n\n\nD\nTaka farangurinn úr farangursrýminu\n25\n\n\nE\nKoma farþegum næsta flugs um borð\n25\n\n\nF\nHlaða farangri næsta flugs í farangursrýmið\n35\n\n\nG\nGera lokaöryggisathugun fyrir flugtak\n5\n\n\n\n\nHver er stysti tíminn sem þarf til að ljúka öllum verkunum?",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Líkön sem leið til náms</span>"
+    ]
+  },
+  {
+    "objectID": "K-Likon-sem-leid.html#sec-likon-rme-pisa",
+    "href": "K-Likon-sem-leid.html#sec-likon-rme-pisa",
+    "title": "1  Líkön sem leið til náms",
+    "section": "1.3 Líkön, RME og PISA",
+    "text": "1.3 Líkön, RME og PISA\nEin nálgun á kennslu og nám í stærðfræði mætti nefna líkön sem leið til stærðfræðináms. Hugmyndirnar sem ræddar eru hér eru meðal annars byggðar á vinnu og rannsóknum hollenskra fræðimanna sem kalla nálgun sína Realistic Mathematics Education (RME).\nGrunnhugmyndin er að nemendur læri stærðfræði með því að enduruppgötva hana með stuðningi. Vinnu nemenda má greina í tvo fasa, sem oft blandast saman:\n\nLárétt stærðfræði (horizontal mathematization): Að finna leiðir til að setja fram aðstæður sem eru nemendum raunverulegar og skiljanlegar. Leiðirnar sem nemendur finna verða nauðsynlega stærðfræðilegar vegna eðlis viðfangsefna og spurninga en ekki vegna þess að textinn fari beinum orðum fram á það.\nLóðrétt stærðfræði (vertical mathematization): Að þróa stærðfræðina sem verður til áfram á stærðfræðilegum forsendum. Fókusinn færist frá tengslum raunveruleikans við stærðfræði yfir á stærðfræðina sjálfa.\n\nHugsunin er að nemendur fáist bæði við að finna upp leiðir til að setja fram og skrásetja, sem er oft uppspretta stærðfræðihugtaka, og finna nauðsynlegar afleiðingar af framsetningum sínum og eiginleikum þeirra. Hlutverk kennara er meðal annars að viðhalda hugsun nemenda, fá nemendur til að tjá hugmyndir sínar og setja sig inn í hugmyndir annarra. Kennari bendir einnig á veikleika, spyr krefjandi spurninga og tengir hugmyndir nemenda við viðtekin hugtök og framsetningar í skólabókum.\n\n1.3.1 Atriði sem þarf að hafa í huga í RME-kennslu\n\nUpphaflegu verkefnin í láréttu stærðfræðinni eiga að vera á tungumáli sem nemendur skilja. Kennarar verða að ganga úr skugga um að allir nemendur skilji þau. Verkefnin eiga ekki að innihalda tæknileg hugtök eða orðalag sem nemendur skilja ekki. Ef slíkt kemur fyrir þarf kennari að gera verkefnið skiljanlegt án þess að gera það einfaldara. Verkefnin geta, og þurfa oft, að innihalda stærðfræðihugtök sem nemendur skilja.\nKennari á ekki að sitja á hliðarlínunni. Hann þarf að vera virkur í að draga fram hugsun nemenda og spyrja spurninga sem reyna á þá. Kennari þarf einnig að draga saman og tengja hugmyndir sem eru að fæðast við aðrar og fyrri hugmyndir, fá nemendur til að vera nákvæmir og að lokum kynna tæknileg heiti og viðteknar framsetningar.\n\nRME-nálgunin hefur haft mikil áhrif á sýn PISA á stærðfræði. PISA-verkefnin eru hugsuð út frá verkefnum í anda RME. Lárétta stærðfræðin samsvarar vel líkanagerð, sérstaklega því sem kallað er setja fram, túlka og meta. Lóðrétta stærðfræðin samsvarar ekki endilega beitingu, því hún leggur meiri áherslu á rökhugsun og sköpun en beiting getur falist í hreinum reikningi.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Líkön sem leið til náms</span>"
+    ]
+  },
+  {
+    "objectID": "K-Likon-sem-leid.html#sec-jafna-bein-lina",
+    "href": "K-Likon-sem-leid.html#sec-jafna-bein-lina",
+    "title": "1  Líkön sem leið til náms",
+    "section": "1.4 Jafna beinnar línu",
+    "text": "1.4 Jafna beinnar línu\nHvernig kennum við „jöfnu beinnar línu“? Hér eru geﬁn mjög einfölduð og gróf dæmi sem ber að taka með viðeigandi fyrirvara.\n\n1.4.1 Hefðbundin leið\nHefðbundin kennsluleið gæti verið á þessa leið:\n\nSýna nemendum dæmi um beinar línur í hnitakerfi og ef til vill dæmi úr raunveruleikanum.\nÚtskýra jöfnu beinnar línu og tengsl hennar við punkta í hnitakerfinu.\nSýna hvernig finna má jöfnu beinnar línu út frá gefinni mynd í hnitakerfi.\nNemendur reikna svipuð dæmi og kennari gengur á milli og aðstoðar.\n\n\n\n1.4.2 Líkön sem leið til náms\nEf kennt er með líkönum sem leið til náms væri lýsingin nær þessari:\n\nNemendur fá verkefni, til dæmis að spá fyrir um eitthvað út frá upplýsingum sem þeir skilja, til dæmis:\n\nHve lengi er hundur að sprengja 100 blöðrur?\nHvenær fyllist vaskurinn?\nHve lengi er farsími að hlaðast?\n\nKennari styður nemendur og fær þá til að finna leiðir til að skrásetja og setja fram upplýsingarnar sem þeir hafa. Ef til vill þekkja þeir hnitakerﬁ að einhverju leyti á þessu stigi og þá kemur til greina að stinga upp á því ef nemendur gera það ekki sjálﬁr.\nNemendur nota þær leiðir sem þeir hafa til að finna svör og reikna það sem þarf.\nKennari eða verkefnið spyr fleiri spurninga sem vekja athygli á mikilvægum atriðum og skapa þörf fyrir að setja upplýsingar fram með jöfnu beinnar línu.\nKennari tekur lærdóminn saman í samvinnu við nemendur.\nFleiri verkefni geta fylgt, bæði æfingar og verkefni um sambærilegar aðstæður.\n\nÞessi lýsing er frekar dæmi um lárétta stærðfræði en lóðrétta. Lóðrétta stærðfræðin felst í að komast að stærðfræðilegum eiginleikum beinna lína, til dæmis „tvær línur eru lóðréttar hvor á aðra ef og aðeins ef margfeldi hallatalna þeirra er −1“, sem svo má líka tjá á stærðfræðilegu táknmáli:\n\\[\n\\text{Tvær línur eru hornréttar} \\iff m_1m_2=-1,\n\\]\nþar sem \\(m_1\\) og \\(m_2\\) eru hallatölur línanna.\nHefðbundna leiðin er að segja nemendum regluna, útskýra hugsanlega hvers vegna hún gildir, sýna dæmi og láta nemendur æfa sig. Ef kennt er með líkönum sem leið til náms rannsaka nemendur málið sjálfir og finna svarið með eigin hugkvæmni út frá spurningum og leiðbeiningum. Slík verkefni má byggja upp þannig að allir nemendur (sem geta haft mismunandi forsendur) fái tækifæri. Samkvæmt hugmyndum RME er stærðfræðin aðalatriðið og markmiðið er aukin hæfni nemenda í stærðfræði. Það er ekki aðalatriði að líkönin séu algerlega „raunveruleg“.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Líkön sem leið til náms</span>"
+    ]
+  },
+  {
+    "objectID": "K-Likon-sem-leid.html#sec-verkefni-keppni",
+    "href": "K-Likon-sem-leid.html#sec-verkefni-keppni",
+    "title": "1  Líkön sem leið til náms",
+    "section": "1.5 Verkefni: Keppni",
+    "text": "1.5 Verkefni: Keppni\nVið eigum að skipuleggja liðakeppni í íþrótt þar sem hvert lið spilar tvisvar við hvert hinna liðanna, heima og heiman.\n\n\n\n\n\n\nAthugasemdSpurningar\n\n\n\n\nHvaða upplýsingar þarf?\nHvaða framsetningar hjálpa?\nHvaða spurningum þarf að geta svarað?",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Líkön sem leið til náms</span>"
+    ]
+  },
+  {
+    "objectID": "K-Likon-sem-leid.html#sec-lausnir-keppni",
+    "href": "K-Likon-sem-leid.html#sec-lausnir-keppni",
+    "title": "1  Líkön sem leið til náms",
+    "section": "1.6 Verkefni: Keppnislausnir",
+    "text": "1.6 Verkefni: Keppnislausnir\nEftir að hafa skoðað spurninguna um skipulagningu keppninnar, skoðum við nemendasvör. Verkefnið núna er að ákveða viðbrögð við þessum lausnum: spurningar til nemenda um lausnir sínar eða annarra til þess að ýta námi þeirra áfram.\n\n\n\nDæmi um lausnir á keppnisverkefni\n\n\n\n\n\n\n\n\nÁbendingAthugasemd\n\n\n\n\n\nLesa má um ýmsar tillögur að spurningum til nemenda í greininni þar sem verkefnið og lausnirnar eru: Can designed student responses support teachers to interact with students in a productive way?.\n\n\n\n\n\n\n\nBurkhardt, Hugh, Daniel Pead, og Kaye Stacey. 2024. Learning and Teaching for Mathematical Literacy: Making Mathematics Useful for Everyone. Routledge.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Líkön sem leið til náms</span>"
+    ]
+  },
+  {
+    "objectID": "K-Graflaesi.html",
+    "href": "K-Graflaesi.html",
+    "title": "2  Læsi á gröf og sambönd breytistærða",
+    "section": "",
+    "text": "2.1 Úlfar og hjartardýr\nÍ þessum kafla skoðum við hluta af því sem má kalla læsi á stærðfræði eða stærðfræðilæsi, nefnilega það sem snýr að gröfum og sambönd breytistærða sem tjáð eru með gröfum.\nGrafið sýnir stofnstærð úlfa og hjartardýra á sama svæði frá 1845 til 1935.\nMynd 2.1: Fjöldi úlfa og hjartardýra 1845-1935",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Læsi á gröf og sambönd breytistærða</span>"
+    ]
+  },
+  {
+    "objectID": "K-Graflaesi.html#sec-ulfar-hjartardyr",
+    "href": "K-Graflaesi.html#sec-ulfar-hjartardyr",
+    "title": "2  Læsi á gröf og sambönd breytistærða",
+    "section": "",
+    "text": "Finnið eitt ár þegar stofnarnir voru jafnstórir.\nHvernig breyttist úlfastofninn eftir breytingar á stofni hjartardýranna? Útskýrið út frá grafinu.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Læsi á gröf og sambönd breytistærða</span>"
+    ]
+  },
+  {
+    "objectID": "K-Graflaesi.html#sec-einkunnir-nam",
+    "href": "K-Graflaesi.html#sec-einkunnir-nam",
+    "title": "2  Læsi á gröf og sambönd breytistærða",
+    "section": "2.2 Einkunnir og nám",
+    "text": "2.2 Einkunnir og nám\n\nSara segir að eftir því sem hún læri lengur, því hærri verði einkunnir hennar.\nRikka segir að það skipti ekki máli hve lengi hún læri, hún fær alltaf sömu einkunn.\nRakel segir hún fái hærri einkunn eftir því sem hún læri lengur en bara þangað til hún hefur lært í þrjá tíma. Eftir það verður hún þreytt og einkunnirnar lækka ef hún lærir lengur.\nLea sagði að fyrir sig virkaði ekkert að læra. Ef hún læri lengur þá lækki einkunnirnar hennar.\n\nRissið gröf til að lýsa samböndum námstíma og einkunna eins og námsfólkið lýsti hér.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Læsi á gröf og sambönd breytistærða</span>"
+    ]
+  },
+  {
+    "objectID": "K-Graflaesi.html#sec-loftslagsbreytingar-samanb",
+    "href": "K-Graflaesi.html#sec-loftslagsbreytingar-samanb",
+    "title": "2  Læsi á gröf og sambönd breytistærða",
+    "section": "2.3 Gröf um loftslagsbreytingar",
+    "text": "2.3 Gröf um loftslagsbreytingar\nÁ eftirfarandi tveimur gröfum (punktaritum) má sjá meðalhitafrávik á jörðinni frá meðalhitastigi yfir árin 1951–1980. Hitafrávik 0° eitthvert ár myndi þýða að meðalhitastig jarðar það ár væri jafnt meðalhitastigi áranna 1951-1980.\n\n\n\n\n\n\n\n\nMynd 2.2: Hitafrávik 1880-2025 og 1940-1960\n\n\n\n\n\nHægra grafið sýnir sömu punkta og eru innan rauða rammans á vinstra grafinu.\nHvort grafið hentar betur til að útskýra loftslagsbreytingar? Útskýrið. Fjallið bæði um tímabilið og það mynstur sem sést.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Læsi á gröf og sambönd breytistærða</span>"
+    ]
+  },
+  {
+    "objectID": "K-Graflaesi.html#sec-co2-lofthjupur",
+    "href": "K-Graflaesi.html#sec-co2-lofthjupur",
+    "title": "2  Læsi á gröf og sambönd breytistærða",
+    "section": "2.4 Koltvísýringur í lofthjúpnum",
+    "text": "2.4 Koltvísýringur í lofthjúpnum\nGrafið sýnir mánaðarlegan styrk koltvísýrings (CO₂) í lofthjúpnum frá 2002 til 2006. Styrkurinn er gefinn í milljónarhlutum (ppm).\n\n\n\n\n\n\n\n\nMynd 2.3: Styrkur CO2 í lofthjúpnum (ppm)\n\n\n\n\n\n\nByggt á grafinu, í hvaða mánuði ársins 2007 mynduð þið spá hæstum styrk CO2?\nStyrkur koltvísýrings hækkar í heild frá 2002 til 2006. Lýsið einni athöfn mannkyns sem gæti hafa orsakað þessa hækkun.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Læsi á gröf og sambönd breytistærða</span>"
+    ]
+  },
+  {
+    "objectID": "K-Graflaesi.html#sec-vinna-verk",
+    "href": "K-Graflaesi.html#sec-vinna-verk",
+    "title": "2  Læsi á gröf og sambönd breytistærða",
+    "section": "2.5 Verkefni um verk",
+    "text": "2.5 Verkefni um verk\nUm sum verk má segja því fleiri sem vinna verkið, því fyrr lýkur því. Til dæmis ef taka á upp kartöflur eða tína jarðarber.\n\nRissið graf til að lýsa þessum aðstæðum, þar sem lóðrétti ásinn mælir tímann sem það tekur að ljúka verkinu og lárétti ásinn mælir hve margir taka þátt í verkinu.\nGerið grein fyrir því hvernig grafið er teiknað:\n\nEr halli grafsins „upp“ eða „niður“? Hvers vegna?\nEr grafið bein lína? Hvers vegna eða hvers vegna ekki?\nSnertir grafið ásana? Ef svo er, hvar? Ef ekki, hvers vegna ekki?\n\n\nVerkefnið er úr bók Swan og félaga (1985).",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Læsi á gröf og sambönd breytistærða</span>"
+    ]
+  },
+  {
+    "objectID": "K-Graflaesi.html#sec-skyn-smidi-ryni",
+    "href": "K-Graflaesi.html#sec-skyn-smidi-ryni",
+    "title": "2  Læsi á gröf og sambönd breytistærða",
+    "section": "2.6 Skyn, smíði og gagnrýni",
+    "text": "2.6 Skyn, smíði og gagnrýni\nLai og félagar (2016) flokka verkefni um gröf í raunverulegu samhengi eftir því hvort þau reyni á\n\nskyn (e. comprehension),\nsmíði (e. construction), eða\ngagnrýni (e. critique).\n\nMeð skyni er átt við:\n\nað þekkja sjónræn atriði sem einkenna tiltekin gröf (e. recognize graph features), til dæmis að finna hnit punkts, sjá hvort það er vaxandi eða minnkandi, eða geta borið saman mismunandi háar súlur í súluriti; að túlka vensl milli breytistærða (e. interpret relationships) út frá sjónrænu atriðunum, til dæmis að geta sagt um (hluta af) fleygboga í grafi sem lýsir vegalengd sem falli af tíma, að jákvæð sveigja ferilsins sýni (jákvæða) hröðun;\nað tengja við samhengi fræðigreinar eða veruleika, til að geta dregið ályktanir um samhengið. Til dæmis að útskýra út frá grafinu í verkefni 2.1 hvernig fjöldi úlfa og hjartardýra á sama landsvæði breytist með tíma.\n\nMeð smíði er átt við að geta búið til gröf til að lýsa venslum í gögnum eða útkomum tilrauna. Við sáum dæmi um erfiðleika við það að ofan í undirkaflanum um forhugmyndir. Slík verkefni geta líka leitt í ljós forhugmyndir nemenda um vísindaleg efni. Til dæmis ef nemandi teiknar beina línu til að lýsa því hvernig heitur hlutur kólnar í kaldara lofti þá er það til marks um að eitthvað vanti upp á vísindalegan skilning á slíkri kólnun. Ég tek undir með Lai og félögum að verkefni sem ganga einfaldlega út á að teikna punkta í hnitakerfi út frá gildistöflu leiða hvorki í ljós, né bæta, hæfni til smíði í þessum skilningi. Betra er að láta nemendur rissa gröf út frá lýsingu á venslum, eins og í verkefni 2.2 um einkunnirnar eða verkefni 2.5.\nMeð gagnrýni er átt við að meta hvort framsetning með grafi gefi góðar og gagnlegar upplýsingar og að leggja mat á það hvaða ályktanir skynsamlegt er að draga út frá grafinu. Dæmi var um slíka spurningu í verkefni 2.3 um loftslagsbreytingar.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Læsi á gröf og sambönd breytistærða</span>"
+    ]
+  },
+  {
+    "objectID": "K-Graflaesi.html#sec-ithrottir",
+    "href": "K-Graflaesi.html#sec-ithrottir",
+    "title": "2  Læsi á gröf og sambönd breytistærða",
+    "section": "2.7 Íþróttir",
+    "text": "2.7 Íþróttir\nSegjum sem svo að þið velduð af handahófi 100 manns og mælduð hve þungir þeir væru. Síðan biðjið þið þau að keppa í hástökki, lyftingum og pílukasti.\nRissið upp graf (punktarit) fyrir hverja keppnisgrein sem sýna hvernig þið haldið að niðurstöðurnar yrðu og útskýrið hvert graf. Segið vel frá öllum forsendum sem þið gefið ykkur.\nRæðið svo að hvaða leyti verkefnið reynir á skyn, smíði og gagnrýni.\nVerkefnið er úr bók Swan og félaga (1985).",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Læsi á gröf og sambönd breytistærða</span>"
+    ]
+  },
+  {
+    "objectID": "K-Graflaesi.html#sec-skal-hiti",
+    "href": "K-Graflaesi.html#sec-skal-hiti",
+    "title": "2  Læsi á gröf og sambönd breytistærða",
+    "section": "2.8 Heit skál á köldu borði",
+    "text": "2.8 Heit skál á köldu borði\nHeit skál er sett á borð. Grafið sýnir hvernig hiti skálarinnar og borðsins undir henni breytist.\n\n\n\n\n\n\n\n\nMynd 2.4: Skál og borð\n\n\n\n\n\n\nHver var hiti skálarinnar í upphafi?\nHver var hiti borðflatarins í upphafi?\nLýsið muninum á lögun ferlanna.\nNotið grafið til að útskýra hvernig hiti skálarinnar og borðflatarins breytast.\nHvaða spurningar hér að ofan reyna á hvaða þátt skyns, samkvæmt þrískiptingu Lai og félaga?\n\nVerkefnið er úr fylgigögnum greinar Lai og félaga (2016).",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Læsi á gröf og sambönd breytistærða</span>"
+    ]
+  },
+  {
+    "objectID": "K-Graflaesi.html#sec-tidnigrof",
+    "href": "K-Graflaesi.html#sec-tidnigrof",
+    "title": "2  Læsi á gröf og sambönd breytistærða",
+    "section": "2.9 Tíðnigröf",
+    "text": "2.9 Tíðnigröf\nÁ eftirfarandi myndum eru nokkrar tíðnidreifingar sýndar með samfelldum tíðniritum. Þá hugsum við um ásana sem samfellda mælikvarða þó að gögnin séu ekki endilega samfelld. Til dæmis gætu dreifingarnar hér lýst einkunnum á prófi þar sem einkunn var gefin með stigum á bilinu 0 til 100 þó að nákvæmast væri að sýna það með súluriti með (allt að) 101 súlu.\n\n\n\n\n\n\nMynd 2.5: Tíðnigröf A–H.\n\n\n\n\nBúið til „sögu“ eða lýsingu um hverja tíðnidreifingu. Við gætum ákveðið tiltekið þema eins og útkomur á tilteknu prófi (eða ekki). Sem dæmi gæti ein dreifingin lýst „útkomu á prófi þar sem allir gátu eitthvað en enginn gat allt og það var mikil dreifing“.\nLýsið hverri dreifingu í tveimur setningum sem myndi gera öðrum mögulegt að skilja hvaða dreifingu þú átt við (bara með því að lesa setningarnar). Hvað er líkt og hvað er ólíkt með þessum dreifingum?\nÍ verkefninu reynir á skyn og gagnrýni. Nefnið að minnsta kosti tvö dæmi um hvorutveggja í mögulegum úrlausnum á a- og b-lið og segið hvernig og hvers vegna.\n\nMyndirnar eru úr grein Swan (2008).",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Læsi á gröf og sambönd breytistærða</span>"
+    ]
+  },
+  {
+    "objectID": "K-Graflaesi.html#sec-frae-spira",
+    "href": "K-Graflaesi.html#sec-frae-spira",
+    "title": "2  Læsi á gröf og sambönd breytistærða",
+    "section": "2.10 Fræ sem spíruðu",
+    "text": "2.10 Fræ sem spíruðu\n\n\n\n\n\n\n\n\nMynd 2.6: Myndrit um fræ\n\n\n\n\n\nBjarni sáði þremur tegundum af fræjum í apríl, júní, ágúst og október. Hann taldi fjölda fræja af hverri tegund sem spíruðu og gerði þessi súlurit. Hann gerði líka kökurit til að sýna hvenær best væri að sá gulrótarfræjum.\n\nBjarni ályktaði að fleiri gulrótarfræ spíruðu í október en í öðrum mánuðum. Eruð þið sammála? Útskýrið með hliðsjón af myndritunum.\nHvernig gætum við bætt framsetninguna hans Bjarna til að hjálpa lesendum að draga réttar ályktanir? Kannski væri hægt að breyta yfirskriftum eða skýringum?\n\nVerkefnið er úr fylgigögnum greinar Lai og félaga (2016).\n\n\n\n\nLai, Kevin, Julio Cabrera, Jonathan M. Vitale, Jacquie Madhok, Robert Tinker, og Marcia C. Linn. 2016. „Measuring Graph Comprehension, Critique, and Construction in Science“. Journal of Science Education and Technology 25 (4): 665–81. https://doi.org/10.1007/s10956-016-9621-9.\n\n\nSwan, Malcolm. 2008. „A Designer Speaks: Designing a Multiple Representation Learning Experience in Secondary Algebra“. Educational Designer 1 (1).\n\n\nSwan, M., J. Pitts, R. Fraser, og H. Burkhardt. 1985. The Language of Functions and Graphs: An Examination Module for Secondary Schools. Joint Matriculation Board and Shell Centre for Mathematical Education.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Læsi á gröf og sambönd breytistærða</span>"
+    ]
+  },
+  {
+    "objectID": "K-Hopar-flokkar-tengsl.html",
+    "href": "K-Hopar-flokkar-tengsl.html",
+    "title": "3  Hópar, flokkar og tengsl",
+    "section": "",
+    "text": "3.1 Samtala hópa\nEfni þessa kafla er einkum eftirfarandi:\nHugsum okkur að stjórnmálamaður segi eftirfarandi:",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Hópar, flokkar og tengsl</span>"
+    ]
+  },
+  {
+    "objectID": "K-Hopar-flokkar-tengsl.html#sec-samtala",
+    "href": "K-Hopar-flokkar-tengsl.html#sec-samtala",
+    "title": "3  Hópar, flokkar og tengsl",
+    "section": "",
+    "text": "Fjöldi atvinnulausra er 12000, en fjöldi fólks undir fátæktarmörkum er 7000. Samtals eru þetta 19000 manns.\n\n\nEr þetta örugglega satt? Ef þetta er ekki nauðsynlega satt – hvað gæti verið satt?\nGreinið lausn ykkar út frá líkaninu Setja fram-Beita-Túlka-Meta. Hvað gerið þið í hverjum fasa?\nÚtskýrið um hvað þetta verkefni er almennt. Hvers konar „raunverulegar aðstæður“ er um að ræða, og hvernig framsetningar varpa ljósi á þær? Hér má nota öll þau stærðfræðihugtök og rithátt sem þið þekkið.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Hópar, flokkar og tengsl</span>"
+    ]
+  },
+  {
+    "objectID": "K-Hopar-flokkar-tengsl.html#sec-epli",
+    "href": "K-Hopar-flokkar-tengsl.html#sec-epli",
+    "title": "3  Hópar, flokkar og tengsl",
+    "section": "3.2 Epli af ýmsum toga",
+    "text": "3.2 Epli af ýmsum toga\nHugsum okkur að í tunnu séu 500 epli. Af þeim eru 25 mygluð og 20 maðkétin, en önnur í lagi.\n\nEf ekkert epli er hvorutveggja myglað og maðkétið, hvað eru þá mörg ónýt epli?\nHvað gætu í mesta lagi verið mörg ónýt epli í tunnunni og hvað gætu í minnsta lagi verið mörg ónýt epli í tunnunni?\nEf 7 epli eru bæði mygluð og maðkétin, hvað eru þá mörg ónýt epli?\nEf upphaflegur fjöldi epla er óþekktur, köllum hann U, fjöldi myglaðra epla er a og fjöldi maðkétinna epla er b, og fjöldi epla sem eru bæði mygluð og maðkétin er c, hver mörg epli eru ónýt? (Svarið með algebrulegri stæðu).",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Hópar, flokkar og tengsl</span>"
+    ]
+  },
+  {
+    "objectID": "K-Hopar-flokkar-tengsl.html#sec-mengi-skala",
+    "href": "K-Hopar-flokkar-tengsl.html#sec-mengi-skala",
+    "title": "3  Hópar, flokkar og tengsl",
+    "section": "3.3 Mengi í kennslubókum",
+    "text": "3.3 Mengi í kennslubókum\nÍ kennslubókum fyrir grunn- og framhaldsskóla eru mengi yfirleitt skilgreind eða útskýrð sem hópur eða safn af hlutum. Lögð er áhersla á að safnið sé vel skilgreint, sem þýðir hér að um hvaða hlut sem er sé hægt að segja hvort hann sé stak í menginu. Þá eru skilgreind hugtök eins og sammengi, sniðmengi, fyllimengi og stundum útkomumengi eða grunnmengi. Þetta efni er oft kynnt bæði í grunnskóla og svo aftur í framhaldsskóla og þá stundum á formlegri hátt með nákvæmari skilgreiningum og meira táknmáli. Forðast ber að leggja of mikla áherslu á notkun táknmáls fyrir nemendur á þessum stigum.\nÍ Skala 2B er kafli um mengi á eftir kafla um talningar og líkur.\n\n\n\nBlaðsíða úr Skala 2B\n\n\nLesið blaðsíður 91-97 í Skala 2B (hægt er að smella á myndina).\nÍ Skala er ekkert tákn kynnt eða notað um fjöldatölu mengis (hve mörg stök eru í menginu). Það fer reyndar eftir því hvaða bók þið skoðið hvernig fjöldatala mengis \\(A\\) er táknuð. Hér eftir notum við táknið \\(|A|\\) en stundum eru notuð tákn eins og \\(\\#A\\) eða \\(n(A)\\).\n\nFinnið verkefni á blaðsíðum 91-97 í Skala 2B þar sem þið getið bætt við spurningu til að fá nemendur til þess að alhæfa og finna almenna reglu um tengsl fjölda staka í sammengi tveggja mengja við fjölda staka í hvoru mengi fyrir sig og sniðmenginu. Með öðrum orðum: búið til jöfnu sem tengir saman\n\\(|A \\cup B|\\), \\(|A|\\), \\(|B|\\), og \\(|A \\cap B|\\).\nVið táknum hér mengjamismun \\(A\\) og \\(B\\) með \\(A-B\\), það eru þau stök sem eru í \\(A\\) en ekki í \\(B\\) (hugsum okkur að við hendum út úr \\(A\\) öllum stökum sem tilheyra \\(B\\).) Athugið og segið hvort eftirfarandi jafna er alltaf sönn, stundum sönn eða aldrei sönn:\n\\(|S-(A\\cup B)|=|S|-|A|-|B|\\).\nRökstyðjið og útskýrið. Finnið svo verkefni í Skala þar sem nemendur myndu fást við þessa jöfnu án þess að táknin fyrir fjöldatölu eða mengjamismun komi neitt við sögu.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Hópar, flokkar og tengsl</span>"
+    ]
+  },
+  {
+    "objectID": "K-Hopar-flokkar-tengsl.html#sec-og-ekki",
+    "href": "K-Hopar-flokkar-tengsl.html#sec-og-ekki",
+    "title": "3  Hópar, flokkar og tengsl",
+    "section": "3.4 Og, ekki, og eða, eða hvorki né og hvorugt",
+    "text": "3.4 Og, ekki, og eða, eða hvorki né og hvorugt\nHugsum okkur tvö einkenni. Til að hafa eitthvað til að hugsa um skulum við taka þessi tvö einkenni fólks:\n\nAð vera dökkhært\nAð vera með brún augu\n\nHér er spurningin: hvaða ólíku afmörkuðu hópa er hægt að aðgreina á grundvelli þessara tveggja einkenna? Einn hópur er til dæmis hópur dökkhærðra og annar hópur er „dökkhærð en ekki með brún augu“ og þriðji hópurinn inniheldur fólk sem fellur undir „dökkhært eða brúneygt en ekki hvorutveggja“. Athugið vel að hóparnir geta skarast þó að þeir séu ekki eins.\nNæsta spurning er: hvaða ólíku afmarkaða hópa væri hægt að aðgreina út frá þremur einkennum (er hægt að sýna hópana einhvern veginn sýnilega) og hve margir eru þeir? Hvað með fjögur, fimm eða sex einkenni, og svo framvegis?\n\n\n\n\n\n\nÁbendingAthugasemd\n\n\n\n\n\nUpphaflegu einkennin eru tvö. Til að einfalda textann nefnum við hóp dökkhærðra \\(A\\) og hóp brúneygra \\(B\\). Hver einstaklingur lendir í nákvæmlega einum af þeim hópum sem fást með að spyrja tveggja spurninga sem hvor hefur tvö svör (já eða nei): „tilheyrir hann \\(A\\)?“ og „tilheyrir hann \\(B\\)?“. Þar með er fjöldi þessara „frummengja“ jafn \\(2 \\cdot 2 = 4\\). Svo getum við sett saman flóknari hópa með því að búa til lista með fjórum hólfum (eitt fyrir hvert frummengi) og sett svo „já“ í hvert hólf fyrir svæði sem á að vera með, en „nei“ annars. Þetta eru þá fjögur hólf með tveimur möguleikum í hverju, alls \\(2\\cdot 2\\cdot 2\\cdot 2 = 16\\) ólíkir listar. Hér kemur hálfur listinn; við notum táknið \\(\\lnot A\\) til að tákna „ekki í \\(A\\)“.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\\(A\\) og \\(B\\)\n\\(\\lnot A\\) og \\(B\\)\n\\(A\\) og \\(\\lnot B\\)\n\\(\\lnot A\\) og \\(\\lnot B\\)\n\n\n\n\nJá\nJá\nJá\nJá\n\n\nJá\nJá\nJá\nNei\n\n\nJá\nJá\nNei\nJá\n\n\nJá\nJá\nNei\nNei\n\n\nJá\nNei\nJá\nJá\n\n\nJá\nNei\nJá\nNei\n\n\nJá\nNei\nNei\nJá\n\n\nJá\nNei\nNei\nNei\n\n\n\n\n\nTafla 3.1: Helmingur möguleika á já-nei röðum í fjórum sætum\n\n\n\n\nVið getum líka skoðað framsetningu með Vennmyndum. Við skyggjum svæðin sem eru með hverju sinni.\n\n\n\n\n\n\nMynd 3.1: Allir hópar á Vennmyndum\n\n\n\nVið sjáum að það eru sextán ólíkar myndir. Á Vennmyndinni eru einmitt fjögur sundurlæg svæði, eins konar frummengi sem við getum svo notað til að setja saman hópa. Það getur verið gott verkefni fyrir nemendur í grunn- eða framhaldsskóla að segja til um hve margar ólíkar Vennmyndir sé hægt að búa til með tveimur mengjum.\nMeð sambærilegum hætti má rökstyðja að fjöldi svæða fyrir þrjú einkenni sé \\(2^8 = 256\\), og almennt sé fjöldinn fyrir \\(n\\) mengi jafn \\(2^{2^n}\\). Þessi tala vex mjög hratt þegar \\(n\\) hækkar, svo ef mengin eru til dæmis orðin sex er fjöldinn, \\(2^{2^6}=2^{64}\\), orðinn meiri en mannfjöldi á jörðinni margfaldaður með milljarði. Ef við athugum sex eiginleika eða einkenni fólks með breytu sem tekur tvö gildi (til dæmis já eða nei) þá munu langflest af þessum mengjum verða tóm!",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Hópar, flokkar og tengsl</span>"
+    ]
+  },
+  {
+    "objectID": "K-Hopar-flokkar-tengsl.html#sec-fyrstanet",
+    "href": "K-Hopar-flokkar-tengsl.html#sec-fyrstanet",
+    "title": "3  Hópar, flokkar og tengsl",
+    "section": "3.5 Tengslanet",
+    "text": "3.5 Tengslanet\nAnna er vinur Bjarna, Dóru og Einars. Bjarni er vinur Clöru. Clara er vinur Dóru og Finns. Finnur er vinur Einars. Dóra er vinur Einars og Finns.\n\nHver á flesta vini?\nHve mörg vináttutengsl eru í þessu tengslaneti? Önnur leið til að orða spurninguna væri: hvað eru mörg vinapör?\nEin forsenda dæmisins er hugsuð þannig: ef \\(A\\) er vinur \\(B\\) þá er \\(B\\) sjálfkrafa vinur \\(A\\). Það er líka hægt að gera ráð fyrir að svo sé ekki, en þá er dæmið bara öðruvísi. Eru fleiri óorðaðar forsendur í dæminu?\nFinnið að minnsta kosti tvær ólíkar leiðir til að setja fram verkefnið (aðstæðurnar).\nKannið hvort eftirfarandi fullyrðing er sönn um þetta tengslanet „Að meðaltali eiga vinir þínir fleiri vini en þú“.\n(Krefjandi áskorun) Sýnið fram á að niðurstaða ykkar í síðasta lið á við um öll tengslanet.\n\n\n\n\n\n\n\nÁbendingAthugasemd\n\n\n\n\n\nHér eru nokkrar framsetningar á tengslanetinu sem nemendur hafa gert.\n\n\n\n\n\n\n\nMynd 3.2: Nokkrar framsetningar á sama tengslaneti\n\n\n\nHægt er að rannsaka áhugaverða spurningu: er líklegt að hver einstaklingur eigi færri vinir en vinir sínir? Það er hægt að reikna út, fyrir hvern einstakling, fjölda vina einstaklingsins, en líka hvað vinir þess einstaklings eiga marga vini að meðaltali. Til dæmis: Í þessu neti á Bjarni 2 vini. Vinir Bjarna eiga samtals 6 vini, svo þeir eiga að meðaltali 6/2 = 3 vini. Svo Bjarni á færri vini en vinir hans eiga að meðaltali. Sama gildir um Einar (hann á 3 vini en meðalfjöldi vina hans er 3 og 1/3) og Finn. Ef ég hef slegið rétt inn í mína reiknivél er meðalfjöldi vina í netinu 3, en meðalfjöldi meðalfjölda vina er um 3,1. Sem leiðir til þeirrar áhugaverðu staðreyndar að um hvern einstakling má segja: það er líklegra en ekki að vinir þínir eigi að meðaltali fleiri vini en þú. Spurningin er þá hvort þetta gildir um öll net.\nÍ raun og veru er tilgangurinn með þessu verkefni ekki að sýna fram á neina reglu heldur að kynna hugtakið net og framsetningar þess til þess að geta gert líkön af tengslum (þar sem um ræðir endanlegan fjölda af hlutum sem geta tengst).\nEin af framsetningum nemenda á neti samsvarar í raun tæknilegu hugtaki: hnútafylki nets. Til að sýna hvað það er, setjum við fram vinanetið með hnútafylki (A stendur fyrir Anna og svo framvegis).\n\\[\n\\begin{array}{c|ccccc}\n  & A & B & C & D & E \\\\\n\\hline\nA & 0 & 1 & 1 & 0 & 0 \\\\\nB & 1 & 0 & 1 & 1 & 0 \\\\\nC & 1 & 1 & 0 & 0 & 1 \\\\\nD & 0 & 1 & 0 & 0 & 0 \\\\\nE & 0 & 0 & 1 & 0 & 0\n\\end{array}\n\\]",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Hópar, flokkar og tengsl</span>"
+    ]
+  },
+  {
+    "objectID": "K-Hopar-flokkar-tengsl.html#sec-einkenni",
+    "href": "K-Hopar-flokkar-tengsl.html#sec-einkenni",
+    "title": "3  Hópar, flokkar og tengsl",
+    "section": "3.6 Einkennaflækja",
+    "text": "3.6 Einkennaflækja\nAnna 18 ára, 170 sm á hæð og með bílpróf. Bjarni og Dóra eru líka með bílpróf, en þau eru 19 ára. Clara og Einar eru ekki með bílpróf, en þau eru 17 ára. Bjarni er 188 sm á hæð, Einar er 173 sm hár, en Dóra og Clara eru báðar 168 sm á hæð. Finnur er 17 ára með bílpróf og 176 sm á hæð. Finnið einhverja heppilega leið til þess að setja fram og skrá þessar upplýsingar, svo að hægt sé að svara spurningum eins og eftirfarandi:\n\nEr eftirfarandi fullyrðing sönn um þennan vinahóp? „Þau sem eru yfir 180 sm á hæð eru öll með bílpróf?“\nHver eru 17 ára eða eldri og ekki með bílpróf?\nEf við veljum einhvern úr hópnum af handahófi, hve líklegt er að viðkomandi verði yngri en 18 ára og hærri en 175 sm?",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Hópar, flokkar og tengsl</span>"
+    ]
+  },
+  {
+    "objectID": "K-Hopar-flokkar-tengsl.html#sec-einkenni-R",
+    "href": "K-Hopar-flokkar-tengsl.html#sec-einkenni-R",
+    "title": "3  Hópar, flokkar og tengsl",
+    "section": "3.7 Einkennaflækja og vinnsla í tölvu í R",
+    "text": "3.7 Einkennaflækja og vinnsla í tölvu í R\nNú skoðum við verkefni 3.6 aftur en lærum í leiðinni aðeins á tölfræðiforritið R. Það eru margar leiðir til þess að keyra R forrit og vefleit mun leiða í ljós einhverja sem hentar. Ein leið er að hala niður R forritinu sjálfu og nota R Studio. Í þessum köflum er reynt að sýna dæmi um notkun R þar sem úttak úr R sést líka og stundum gagnvirkt, þannig að lesendur geta breytt atriðum áður en skipanir eru keyrðar.\n\nPlease enable JavaScript to experience the dynamic code cell content on this page.\nÞessi R-bútur ætti að búa til töflu (sem fær nafnið tafla) þar sem upplýsingar eru skráðar eins og í fyrra verkefni. Eftir að við höfum búið til töfluna getum við beðið um þær línur í töflunni þar sem aldurinn er minni en 18 ár og hæðin er yfir 171 cm:\n\nPlease enable JavaScript to experience the dynamic code cell content on this page.\nÞið ættuð nú að hafa fengið tvær línur sem sýna ykkur þá einstaklinga sem uppfylla skilyrðin „yngri en 18 ára og hærri en 171 cm á hæð“. Athugið að síðasta komman innan hornklofanna er nauðsynleg (táknar að sýna eigi alla dálka). Notið tilbrigði við þessa skipun til að láta tölvuna svara eftirfarandi spurningum en athugið að í R skrifum við tafla$Aldur til að vísa í tiltekin dálk töflunnar (taflan heitir tafla og dálkurinn heitir Aldur), og\n\nA == B til að athuga hvort \\(A = B\\).\nA &lt;= B til að athuga hvort \\(A \\leq B\\).\nA &gt;= B til að athuga hvort \\(A \\geq B\\).\nP & Q til að athuga hvort \\(P\\) og \\(Q\\) séu bæði sönn skilyrði.\nP | Q til að athuga hvort \\(P\\) eða \\(Q\\) (eða bæði) séu sönn skilyrði.\n\n\nEr eftirfarandi fullyrðing sönn um þennan vinahóp? „Þau sem eru yfir 180 sm á hæð eru öll með bílpróf.“\nHver eru 17 ára eða eldri og ekki með bílpróf?\nEf við veljum einhvern úr hópnum af handahófi, hve líklegt er að viðkomandi verði yngri en 18 ára og hærri en 175 sm?",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Hópar, flokkar og tengsl</span>"
+    ]
+  },
+  {
+    "objectID": "K-Hopar-flokkar-tengsl.html#sec-vedurtafla",
+    "href": "K-Hopar-flokkar-tengsl.html#sec-vedurtafla",
+    "title": "3  Hópar, flokkar og tengsl",
+    "section": "3.8 Veðrið að morgni og eftir hádegi",
+    "text": "3.8 Veðrið að morgni og eftir hádegi\nÉg skráði hvort það væri sól (S) eða rigning (R) bæði að morgni (M) og eftir hádegi (E) í 25 daga í júní. Í þessum einfaldaða veruleika var alltaf annaðhvort rigning eða sól. Hér er mín skráning:\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\n24\n25\n\n\n\n\nM\nS\nR\nS\nR\nS\nR\nS\nR\nS\nS\nR\nR\nR\nR\nS\nR\nR\nR\nS\nR\nR\nR\nS\nR\nS\n\n\nE\nR\nS\nS\nS\nS\nR\nS\nS\nR\nS\nS\nS\nS\nR\nS\nR\nR\nS\nS\nR\nR\nS\nR\nR\nR\n\n\n\n\n\nTafla 3.2: Gagnasafn um veðurathuganir að morgni og seinnipartinn\n\n\n\n\nMeð skráningunni hef ég búið til eina mögulega framsetningu á gögnunum. Hvaða aðrar framsetningar koma til greina til þess að fá yfirsýn eða skilning á þessum gögnum? (Ekki leita á netinu, að minnsta kosti ekki fyrr en þið hafið brotið heilann og fundið tvær eða þrjár leiðir).\nHvaða framsetningar eru gagnlegar til að svara spurningu eins og: „hve marga daga var sól að morgni en rigning að kvöldi“ og „hve marga daga var bæði rigning og sól“? Hvaða fleiri spurninga gætum við spurt (og kannski svarað)?\n\nFyrirmynd verkefnisins er í bók Gage og Spiegelhalter (2016, 11–22).\n\n\n\n\n\n\nÁbendingAthugasemd\n\n\n\n\n\nHér koma nokkrar framsetningar á gögnunum. Fyrst dæmi um krosstöflu.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nMorgunn\n\n\n\nEftir hádegi\nSól\nRegn\nSamtals\n\n\n\n\nSól\n6\n9\n9\n\n\nRegn\n4\n6\n16\n\n\nSamtals\n10\n15\n25\n\n\n\n\n\nTafla 3.3: Krosstafla (2x2)\n\n\n\n\nÞá teiknum við dæmi um tíðnitré en það er hægt að teikna þau á fleiri vegu. (Á hve marga vegu?)\n\n\n\n\n\n\n\n\n\n\n\nupphaf\n25\n\n\n\nm10\n10\n\n\n\nupphaf-&gt;m10\n\n\nS\n\n\n\nm15\n15\n\n\n\nupphaf-&gt;m15\n\n\nR\n\n\n\ns6\n6\n\n\n\nm10-&gt;s6\n\n\nS\n\n\n\ns4\n4\n\n\n\nm10-&gt;s4\n\n\nR\n\n\n\ns9\n9\n\n\n\nm15-&gt;s9\n\n\nS\n\n\n\ns6b\n6\n\n\n\nm15-&gt;s6b\n\n\nR\n\n\n\nmorgunn\nMorgunn\n\n\n\n\nsiddegis\nEftir hádegi\n\n\n\n\n\n\n\nMynd 3.3: Tíðnitré\n\n\n\n\n\nAð lokum sýnum við tvö dæmi um Vennmyndir en þær er líka hægt að gera á fleiri vegu.\n\n\n\n\n\n\n\n\n\nMynd 3.4: Tvær mismunandi Vennmyndir með sömu upplýsingum",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Hópar, flokkar og tengsl</span>"
+    ]
+  },
+  {
+    "objectID": "K-Hopar-flokkar-tengsl.html#sec-telja_an",
+    "href": "K-Hopar-flokkar-tengsl.html#sec-telja_an",
+    "title": "3  Hópar, flokkar og tengsl",
+    "section": "3.9 Að telja án þess að telja",
+    "text": "3.9 Að telja án þess að telja\nHve margir bláir hringir eru á eftirfarandi mynd? (Það eru þeir hringir sem eru yst á myndinni, eða með öðrum orðum þeir hringir sem tengjast bara einum öðrum hring.)\n\n\n\n\n\n\nMynd 3.5: Ystu hringir\n\n\n\nFleiri spurningar:\n\nTeikning eins og þessi er til dæmis notuð sem hluti af stærðfræðilíkani þar sem fengist er við mismunandi valmöguleika í röð. Búið til orðað verkefni þar sem þessi teikning ætti við.\nEin leið er að telja hvern einasta hring, önnur leið er að finna eitthvert kerfi í því hvernig myndin er búin til. Finnið einhverja slíka leið.\nAlhæfið aðferðina sem þið funduð í síðasta lið. Finnið reikniaðferð til að leysa öll samskonar verkefni og lýsið henni.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Hópar, flokkar og tengsl</span>"
+    ]
+  },
+  {
+    "objectID": "K-Hopar-flokkar-tengsl.html#sec-netord",
+    "href": "K-Hopar-flokkar-tengsl.html#sec-netord",
+    "title": "3  Hópar, flokkar og tengsl",
+    "section": "3.10 Nokkur orð og ein pæling: net, hnútar og leggir",
+    "text": "3.10 Nokkur orð og ein pæling: net, hnútar og leggir\nVenja er að nefna myndir eins og í verkefni 3.9 net og hringirnir eru þá kallaðir hnútar og strikin leggir. Fjöldi leggja sem tengjast tilteknum hnúti nefnist gráða hnútarins. Ef allar gráður allra hnúta eru lagðar saman fæst heildargráða netsins.\n\nHve margir hnútar eru í netinu og hve margir leggir eru í netinu?\nHver er heildargráða netsins?\nHvernig tengist heildargráðan fjölda leggja? Hér þarf að útskýra vel og vandlega.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Hópar, flokkar og tengsl</span>"
+    ]
+  },
+  {
+    "objectID": "K-Hopar-flokkar-tengsl.html#sec-flokkun_hugtok_net",
+    "href": "K-Hopar-flokkar-tengsl.html#sec-flokkun_hugtok_net",
+    "title": "3  Hópar, flokkar og tengsl",
+    "section": "3.11 Flokkun og hugtök",
+    "text": "3.11 Flokkun og hugtök\nByrjum á flokkunarverkefni: finnið upp aðferð(ir) til þess að flokka eftirfarandi net í flokka: Það vantar betri net á myndina.\n\n\n\n\n\n\nMynd 3.6: Net til flokkunar\n\n\n\nEf þið hafið fundið eina leið, finnið þá aðra leið. Reynið að finna upp hugtök til þess að lýsa netunum. Við reynum að nýta okkar hugrænu hæfileika og þörf fyrir að flokka og skipuleggja (organizing and classifying). Getum við útskýrt flokkun með því að nota mengjahugtök?\n\n\n\n\n\n\nÁbendingAthugasemd\n\n\n\n\n\nMargar leiðir eru til að flokka. Nokkrar sem koma til greina eru:\n\nTeikningar sem í raun tákna sömu netin flokkast saman: teikningarnar tjá nákvæmlega sömu tengsl (staðsetningin sjálf á blaðinu skiptir ekki máli).\nEftir fjölda hnúta, eða fjölda leggja, eða fjölda leggja og hnúta.\nHægt er að skipta í tvo flokka: net þar sem allir eiga sama fjölda af vinum (þ.e. allar gráður eru jafnar) net þar sem ekki allir eiga sama fjölda af vinum.\nSum net eru rásir en önnur ekki.\nSum netin innihalda rás(ir) en önnur ekki. Við fáum því skiptingu í tré og ekki-tré (sjá næsta verkefni.)\nSum net er hægt að teikna þannig að engir leggir skerist en önnur ekki.\nSum net eru þannig að hægt er að ferðast um alla hnúta netsins og fara nákvæmlega einu sinni um hvern legg, önnur ekki.\n\nAllar flokkanir er hægt að tjá með mengjum, hver flokkur fær sitt mengi, og það geta verið undirflokkanir (hlutmengi) og eins geta flokkar skarast (hafa þá ekki tóm sniðmengi) eða ekki skarast (mengin eru þá sundurlæg).",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Hópar, flokkar og tengsl</span>"
+    ]
+  },
+  {
+    "objectID": "K-Hopar-flokkar-tengsl.html#sec-skogar-vegir",
+    "href": "K-Hopar-flokkar-tengsl.html#sec-skogar-vegir",
+    "title": "3  Hópar, flokkar og tengsl",
+    "section": "3.12 Tré og skógar, vegir og rásir",
+    "text": "3.12 Tré og skógar, vegir og rásir\nEin leið til að flokka netin í síðasta verkefni er að skipta þeim í tvo aðskilda flokka: tré og ekki tré. Til að geta skilgreint tré, skilgreinum við fyrst nokkur önnur orð sem hjálpa okkur að tala um net. Vegur er listi af leggjum (til þess að lýsa því hvernig farið er á milli tveggja tiltekinna hnúta). Rás er vegur sem hægt er að nota til að tengja hnút við sjálfan sig. Netið er sagt samhangandi ef til er vegur milli sérhverra tveggja hnúta. Tré má skilgreina þannig að það sé samhangandi net sem inniheldur enga rás.\n\nHvaða net eru tré á myndinni?\nEr einhver regla um fjölda hnúta og fjölda leggja í tré?\nTeiknið öll tré sem uppfylla samtímis bæði skilyrðin:\n\nþað hefur átta hnúta,\nen enga hnúta sem hafa gráðuna 2.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Hópar, flokkar og tengsl</span>"
+    ]
+  },
+  {
+    "objectID": "K-Hopar-flokkar-tengsl.html#sec-afturhopar",
+    "href": "K-Hopar-flokkar-tengsl.html#sec-afturhopar",
+    "title": "3  Hópar, flokkar og tengsl",
+    "section": "3.13 Aftur að hópum",
+    "text": "3.13 Aftur að hópum\nVið höfum líklega flest séð mengjamyndir (Vennmyndir) af tveimur og þremur mengjum, þar sem sjá má allar mögulegar skaranir mengjanna. Spurningin er þá: Er hægt að teikna mynd af fjórum mengjum sem sýnir allar mögulegar skaranir mengjanna, og ef svo er: hvernig? (Hvað með fimm mengi eða sex og svo framvegis?)\n\n\n\n\n\n\nÁbendingAthugasemd\n\n\n\n\n\nHér er ein leið til að sýna mynd af fjórum mengjum með öllum möguleikum.\n\n\n\nVennmynd af fjórum mengjum",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Hópar, flokkar og tengsl</span>"
+    ]
+  },
+  {
+    "objectID": "K-Hopar-flokkar-tengsl.html#sec-tengslanet-til",
+    "href": "K-Hopar-flokkar-tengsl.html#sec-tengslanet-til",
+    "title": "3  Hópar, flokkar og tengsl",
+    "section": "3.14 Möguleg og ómöguleg tengslanet",
+    "text": "3.14 Möguleg og ómöguleg tengslanet\nTeiknið dæmi um tengslanet ef það er hægt, annars ekki:\n\nÞað eru fjórir einstaklingar og allir eru vinir allra.\nÞað eru fimm einstaklingar og allir eiga nákvæmlega tvo vini.\nÞað eru fimm einstaklingar og einn þeirra á fjóra vini en hinir eiga allir bara einn vin.\nNákvæmlega þrír einstaklingar eiga nákvæmlega þrjá vini.\n\nÚtskýrið svo hvað þarf að vera satt um fjölda einstaklinga og vinafjölda þeirra til að hægt sé að teikna net út frá upplýsingum eins og þessum.\n\n\n\n\nGage, Jenny, og D. J. Spiegelhalter. 2016. Teaching Probability. Cambridge Mathematics. Cambridge University Press.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Hópar, flokkar og tengsl</span>"
+    ]
+  },
+  {
+    "objectID": "K-Mengi-val-radir.html",
+    "href": "K-Mengi-val-radir.html",
+    "title": "4  Að velja og raða",
+    "section": "",
+    "text": "4.1 Aftur að hópum\nVið höfum líklega flest séð mengjamyndir (Vennmyndir) af tveimur og þremur mengjum, þar sem sjá má allar mögulegar skaranir mengjanna. Spurningin er þá hvort og hvernig væri hægt að teikna mynd af fjórum mengjum með þeim hætti. Hægt er að sýna að ómögulegt er að teikna slíka mynd ef mengin eru öll táknuð með hringjum - en það er hægt ef þau eru táknuð með sporöskjum. Það er hins vegar ekki víst að slík mynd hjálpi mikið við lausn raunverulegra verkefna.\nEf við viljum staðsetja eitt stak eftir því hvaða mengjum (af A, B, C og D) það tilheyrir (ef nokkru), hve marga möguleika höfum við? (Eitt dæmi er: stakið tilheyrir A, C og B en ekki D). Hvað ef fjöldi mengja væri 5, 6, … ?",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Að velja og raða</span>"
+    ]
+  },
+  {
+    "objectID": "K-Mengi-val-radir.html#sec-hoparaftur",
+    "href": "K-Mengi-val-radir.html#sec-hoparaftur",
+    "title": "4  Að velja og raða",
+    "section": "",
+    "text": "Mynd 4.1: Vennmynd af fjórum mengjum",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Að velja og raða</span>"
+    ]
+  },
+  {
+    "objectID": "K-Mengi-val-radir.html#sec-mengi-distance",
+    "href": "K-Mengi-val-radir.html#sec-mengi-distance",
+    "title": "4  Að velja og raða",
+    "section": "4.2 Fjarlægð milli mengja",
+    "text": "4.2 Fjarlægð milli mengja\nSegjum að \\(A = \\{a,b,c \\}\\) og \\(B = \\{a,b,d \\}\\) og \\(C=\\{d, e, f \\}\\) og \\(A\\), \\(B\\) og \\(C\\) séu öll hlutmengi í einhverju stærra mengi.\n\nHvort er \\(A\\) líkara \\(B\\) eða \\(C\\)? Hvort er \\(B\\) líkara \\(A\\) eða \\(C\\)? Útskýrið ykkar ástæður.\nFinnið upp leið til að meta „fjarlægð“ milli mengja eins og \\(A\\), \\(B\\) og \\(C\\). Leiðin ykkar á að gefa tölu þannig að minni tala merki minni fjarlægð (að mengin séu líkari). Notið regluna til að finna fjarlægðirnar milli \\(A\\) og \\(B\\), milli \\(A\\) og \\(C\\), og milli \\(B\\) og \\(C\\). Lýsið reglunni nógu vel til þess að annar hópur gæti notað hana án þess að þurfa að spyrja ykkur.\nBætum við mengjunum \\(D=\\{a,b,d,e\\}\\) og \\(E=\\{a\\}\\). Hvort er nær \\(A\\) samkvæmt reglunni ykkar? Eruð þið sátt við niðurstöðuna eða mynduð þið breyta ykkar skilgreiningu?\nBúið til nokkur fleiri dæmi um mengi sem reyna á regluna ykkar.\nGeta tvö ólík mengi verið í fjarlægð núll samkvæmt reglunni ykkar? Ætti það að vera hægt?\n\n\n\n\n\n\n\nÁbendingAthugasemd\n\n\n\n\n\nÍ þessu verkefni eru nemendur beðnir að finna upp skilgreiningu. Vel er hægt að hugsa sér að nemendur í grunn- eða framhaldsskólum fáist við slík verkefni, bæði þetta tiltekna verkefni og almennt að skilgreina stærðfræðihugtök.\nEin leið sem nemendur gætu fundið er að telja stök sem eru í öðru hvoru menginu en ekki báðum. Önnur leið væri að telja hve mörgum stökum þarf alls að bæta við eða eyða til að breyta öðru menginu í hitt. Gefa þessar lýsingar kannski alltaf sömu tölu?\nTil eru nokkrar leiðir í til að reikna út fjarlægð milli tveggja mengja, \\(A\\) og \\(B\\), og með þeim er reynt að taka meira tillit til stærða (fjöldatölu) mengjanna. Þetta eru ekki „rétta lausnin“ sem nemendur eiga að finna en það er hægt að skoða þær með nemendum eftir að þeir hafa fundið sínar leiðir, sem gætu mögulega verið líkar eða jafnvel eins og þessar eftirfarandi:\n\nJaccard fjarlægð: \\(1- \\frac{|A \\cap B|}{|A \\cup B|}\\) (nema að bæði \\(A\\) og \\(B\\) séu tóma mengið, en þá segjum við að fjarlægðin sé \\(0\\).)\nSørensen-Dice fjarlægð: \\(1- \\frac{2|A \\cap B|}{|A| + |B|}\\) (nema að bæði \\(A\\) og \\(B\\) séu tóma mengið, en þá segjum við að fjarlægðin sé \\(0\\).)\n\nÍ viðbót við að búa til eigin skilgreiningar er tilvalið að bera þær saman við Jaccard fjarlægðina. Til dæmis: Ef við teljum breytingar þá er \\(E\\) nær A heldur en \\(D\\), en öfugt ef við notum Jaccard.\nHér má líka skoða hvort þríhyrningsójafnan sé alltaf uppfyllt, það er að segja hvort fjarlægð milli \\(X\\) og \\(Z\\) sé aldrei meiri heldur en samanlögð fjarlægð milli \\(X\\) og \\(Y\\), og \\(Y\\) og \\(Z\\). Skoðið til dæmis tilfellin \\(X={a}\\), \\(Y={a,b}\\) og \\(Z={b}\\).",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Að velja og raða</span>"
+    ]
+  },
+  {
+    "objectID": "K-Mengi-val-radir.html#sec-strik",
+    "href": "K-Mengi-val-radir.html#sec-strik",
+    "title": "4  Að velja og raða",
+    "section": "4.3 Pör, hyrningar, klíkur",
+    "text": "4.3 Pör, hyrningar, klíkur\nLítið á eftirfarandi net með 5 hnútum. Allir hnútar tengjast öllum öðrum öðrum hnútum með einum legg. Slíkt net kallast fullkomin.\n\n\n\n\n\n\nMynd 4.2: Fullkomið net með fimm hnútum.\n\n\n\n\nHve margir leggir eru í þessu neti? Með öðrum orðum: ef hver hnútur táknar einstakling, hvað er hægt að mynda mörg pör?\nHve margir þríhyrningar? Eða með öðrum orðum hve margar 3-klíkur í netinu? Almennt er \\(n\\)-klíka mengi af einhverjum \\(n\\) hnútum sem tengjast allir öllum hinum.\nHve margir ferhyrningar (4-klíkur)?\nHve margir fimmhyrningar (5-klíkur)?",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Að velja og raða</span>"
+    ]
+  },
+  {
+    "objectID": "K-Mengi-val-radir.html#sec-fimmur-gefnar",
+    "href": "K-Mengi-val-radir.html#sec-fimmur-gefnar",
+    "title": "4  Að velja og raða",
+    "section": "4.4 Fimmur gefnar",
+    "text": "4.4 Fimmur gefnar\n\nAllir í bekknum gefa öllum öðrum „fimmu” (high-five). Hve margar fimmur eru gefnar alls? (Eða með öðrum orðum: hve margir fimmusmellir munu heyrast?)\nMikilvægt er að skilja síðustu spurningu nógu vel til að geta svarað öllum spurningum af sömu tegund. Búið til almenna reglu um það hvernig svör við slíkum spurningum eru fundin og búið til þrjár spurningar af sömu gerð og svarið þeim.\nSetjið fram fallstæðu \\(f(x)\\), þannig að ef \\(x\\) táknar fjölda í hópi, þá sé \\(f(x)\\) fjöldi high-five sem gefin yrðu ef allir gefa öllum high-five. Lesendur sem hafa aðgengi og þekkingu á tölvuforritum ættu svo að teikna graf fallsins með tölvu.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Að velja og raða</span>"
+    ]
+  },
+  {
+    "objectID": "K-Mengi-val-radir.html#sec-velja3af5",
+    "href": "K-Mengi-val-radir.html#sec-velja3af5",
+    "title": "4  Að velja og raða",
+    "section": "4.5 Veljum þrjá af fimm",
+    "text": "4.5 Veljum þrjá af fimm\nHugsum okkur fimm hluti. Við veljum þrjá af þeim. Einn möguleiki er sýndur á mynd.\n\n\n\n\n\n\nMynd 4.3: Val 3 af 5\n\n\n\n\nNotið myndina og teiknið aðrar myndir til þess að sýna alla möguleika á að velja þrjá hluti af fimm. Hve margir eru þeir?\nTil eru nokkur hefðbundin tákn til þess að tákna fjölda möguleika á að velja \\(k\\) hluti úr safni \\(n\\) hluta. Í stærðfræði er oft notað táknið \\(\\binom{n}{k}\\) (tvíliðustuðull) en önnur tákn eru \\(nCk\\) og \\(C^n_k\\) og á reiknivélum er oft takki merktur (og þá erum við að velja \\(r\\) hluti af \\(k\\)). Finnið fjölda möguleika á að velja\n\n\\(\\binom{7}{3}\\) og \\(\\binom{7}{4}\\)\n\\(\\binom{7}{2}\\) og \\(\\binom{7}{5}\\)\n\\(\\binom{7}{1}\\) og \\(\\binom{7}{6}\\)\n\nEftir hverju tókuð þið? Hvað breytist og hvað er eins? Getið þið orðað einhverja almenna reglu og útskýrt til dæmis með hliðsjón af mynd?\nSigga tók eftir því þegar hún var að leika sér með reiknivél að \\(\\fbox {7C1}=7\\), \\(\\fbox {8C1}=8\\), \\(\\fbox {9C1}=9\\). Hvað er í gangi hér?\nSigga tók líka eftir því að \\(\\fbox {7C6}=7\\), \\(\\fbox {8C7}=8\\), \\(\\fbox {9C8}=9\\). Hvað er í gangi hér?",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Að velja og raða</span>"
+    ]
+  },
+  {
+    "objectID": "K-Mengi-val-radir.html#sec-umradanir-samantektir",
+    "href": "K-Mengi-val-radir.html#sec-umradanir-samantektir",
+    "title": "4  Að velja og raða",
+    "section": "4.6 Umraðanir og samantektir",
+    "text": "4.6 Umraðanir og samantektir\nHugsum okkur þrjá hluti, A, B og C. Við getum valið tvo hluti á þrjá vegu:\n\n\n\n\n\n\n\nA og B\nB og C\nC og A\n\n\n\n\n\nTafla 4.1: Möguleikar að velja tvo hluti af þremur\n\n\n\n\nÞess vegna er \\(\\binom{3}{2}=3\\). Ef við tökum einhverja tvo af þessum valmöguleikum (þær eru líka nefndar samantektir) og röðum hverri samantekt á alla hugsanlega vegu fáum við möguleikana:\n\n\n\n\n\n\n\nAB\nBA\n\n\nBC\nCB\n\n\nCA\nAC\n\n\n\n\n\nTafla 4.2: Möguleikar að velja og raða tveimur hlutum af þremur\n\n\n\n\nÞessir möguleikar heita raðir, eða umraðanir, en það er líka gott að hugsa hvern möguleika sem lista, og skrá hann eins og til dæmis \\((B,C)\\), því þannig er hentugt að halda utan um raðirnar í mörgum tölvukerfum. Við sjáum að við höfum tvöfaldað fjöldann. Sérhver samantekt á sér tvo raðaða „fulltrúa”. Rannsakið fjölda samantekta og fjölda umraðana ef við veljum/röðum\n\n2 hluti af 5\n3 hluti af 5\n4 hluti af 5\n5 hluti af 5\n\nEr eitthvert samband milli fjölda samantekta og fjölda umraðana?",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Að velja og raða</span>"
+    ]
+  },
+  {
+    "objectID": "K-Mengi-val-radir.html#sec-umradanir-samantektir-R",
+    "href": "K-Mengi-val-radir.html#sec-umradanir-samantektir-R",
+    "title": "4  Að velja og raða",
+    "section": "4.7 Umraðanir og samantektir í tölvu, með R",
+    "text": "4.7 Umraðanir og samantektir í tölvu, með R\nÍ forritunarmálinu R er hægt að fá allar samantektir af hlutum, settar í fylki (töflu) þar sem hver samantekt er í einum dálki:\n\nPlease enable JavaScript to experience the dynamic code cell content on this page.\nEngin samsvarandi bein skipun er til fyrir raðir í grunnforritunarmálinu í R, en það er hægt að nota (margar ólíkar) viðbætur (library) sem hafa slíkar skipanir (föll). Þá er reyndar (þegar þetta er skrifað) ekki hægt að hafa skipunina gagnvirka í þessari bók. En það er samt hægt að sjá útkomuna. Fækkum aðeins í hlutamenginu til að fá færri línur á skjáinn. Hver lína sýnir eina mögulega röð:\n\n    library(gtools)\n    hlutir &lt;- c(\"A\", \"B\", \"C\", \"D\")\n    permutations(n = length(hlutir), r = 3, v = hlutir)\n\n      [,1] [,2] [,3]\n [1,] \"A\"  \"B\"  \"C\" \n [2,] \"A\"  \"B\"  \"D\" \n [3,] \"A\"  \"C\"  \"B\" \n [4,] \"A\"  \"C\"  \"D\" \n [5,] \"A\"  \"D\"  \"B\" \n [6,] \"A\"  \"D\"  \"C\" \n [7,] \"B\"  \"A\"  \"C\" \n [8,] \"B\"  \"A\"  \"D\" \n [9,] \"B\"  \"C\"  \"A\" \n[10,] \"B\"  \"C\"  \"D\" \n[11,] \"B\"  \"D\"  \"A\" \n[12,] \"B\"  \"D\"  \"C\" \n[13,] \"C\"  \"A\"  \"B\" \n[14,] \"C\"  \"A\"  \"D\" \n[15,] \"C\"  \"B\"  \"A\" \n[16,] \"C\"  \"B\"  \"D\" \n[17,] \"C\"  \"D\"  \"A\" \n[18,] \"C\"  \"D\"  \"B\" \n[19,] \"D\"  \"A\"  \"B\" \n[20,] \"D\"  \"A\"  \"C\" \n[21,] \"D\"  \"B\"  \"A\" \n[22,] \"D\"  \"B\"  \"C\" \n[23,] \"D\"  \"C\"  \"A\" \n[24,] \"D\"  \"C\"  \"B\" \n\n\nTil þess að telja fjölda raða í töflu er hægt að nota skipunina (fallið) nrow(), og til að telja fjölda dálka má nota ncol().\n\nHægt er að setja saman föll í R: hvað gerir til dæmis ncol(combn(hlutir, 3)) ef því er bætt aftan við forritið sem sýnir samantektirnar?\nLátið R búa til töflu yfir allar mögulegar útkomur úr kasti tveggja teninga. Gerið bæði töflu yfir útkomur þar sem röð skiptir ekki máli og þar sem röð skiptir máli. Hvor taflan er betri til að skilja líkindi á að fá tilteknar summur, til dæmis: hver eru líkindin á að fá samanlagt 3 og hver eru líkindin á að fá samanlagt 7?",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Að velja og raða</span>"
+    ]
+  },
+  {
+    "objectID": "K-Likindi-dreifingar.html",
+    "href": "K-Likindi-dreifingar.html",
+    "title": "5  Líkindadreifingar",
+    "section": "",
+    "text": "5.1 Aftur að veðri\nÍ verkefni 3.8 voru settar fram upplýsingar um gagnasafn. Við notum aftur sama gagnasafn en spyrjum nú um líkur:",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Líkindadreifingar</span>"
+    ]
+  },
+  {
+    "objectID": "K-Likindi-dreifingar.html#sec-veduraftur",
+    "href": "K-Likindi-dreifingar.html#sec-veduraftur",
+    "title": "5  Líkindadreifingar",
+    "section": "",
+    "text": "Ef dagur er valinn af handahófi, hverjar eru líkurnar á því að það hafi rignt eftir hádegi?\nEf það rigndi fyrir hádegi, hve líklegt er að það hafi líka rignt eftir hádegi? Er líklegt út frá gögnunum að það skipti máli fyrir veðrið eftir hádegi hvernig það var fyrir hádegi?",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Líkindadreifingar</span>"
+    ]
+  },
+  {
+    "objectID": "K-Likindi-dreifingar.html#sec-skritnir-teningar",
+    "href": "K-Likindi-dreifingar.html#sec-skritnir-teningar",
+    "title": "5  Líkindadreifingar",
+    "section": "5.2 Skrítnir teningar",
+    "text": "5.2 Skrítnir teningar\nVenjulegur teningur hefur hliðar með gildin \\(1, 2, 3, 4, 5\\) og \\(6\\).\n\nEf ég kasta teningi og þú kastar teningi og sá vinnur sem fær hærri tölu upp, hve líklegt er að þú vinnir? Hve líklegt er að það verði jafntefli?\nÉg prófaði að merkja tening á annan hátt: Hliðarnar eru merktar \\((1, 4, 4, 4, 4, 4)\\). Ef ég kasta mínum teningi og þú kastar venjulegum teningi, hvort er líklegra að ég fái hærri tölu upp en þú eða öfugt? Hve líklegt er að það verði jafntefli?\nÉg merkti tvo teninga svona: \\(A=(6,6,2,2,2,2)\\) og \\(B=(4, 4, 4, 4, 1, 1)\\). Hvort er líklegra að vinni, \\(A\\) eða \\(B\\)?\nNú mátt þú hanna tening fyrir mig, sem ég á að kasta, en þú notar venjulegan tening. Getur þú hannað þennan tening þannig að hann sé verri en venjulegur teningur? (Líklegri til að tapa). Skilyrðið er að tölurnar séu heilar og jákvæðar og að summa allra talna sem geta komið upp sé 21 eins og venjulegum teningi (það má nota sömu tölu oftar en einu sinni). Hvernig er versti hugsanlegi teningurinn?\nGetur þú hannað tening sem er betri en venjulegur teningur?\nBætum einu skilyrði við okkar teningahönnun: geturðu hannað tening sem er betri (og annan sem er verri) en venjulegur teningur, ef allar tölurnar verða að vera á bilinu 1–6, eins og á venjulegum teningi?\nHannaðu einhverja tvo ólíka teninga eftir skilyrðinu í síðasta lið, þannig að annar sé betri en hinn. (Já, það er hægt!)",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Líkindadreifingar</span>"
+    ]
+  },
+  {
+    "objectID": "K-Likindi-dreifingar.html#sec-dreifing-utkomur",
+    "href": "K-Likindi-dreifingar.html#sec-dreifing-utkomur",
+    "title": "5  Líkindadreifingar",
+    "section": "5.3 Líkindadreifing og útkomumengi",
+    "text": "5.3 Líkindadreifing og útkomumengi\nÍ teningarverkefni hér að ofan var hægt að fara nokkrar (eða fleiri) mismunandi leiðir til lausna. Ein leið var að gera töflur yfir alla hugsanlega möguleika, sem voru í öllum tilfellum \\(6 \\cdot 6=36\\). Þegar taflan er tilbúin er hægt að telja útkomurnar sem við höfðum áhuga á, og deila með heildarfjöldanum. Ef báðir teningarnir eru venjulegir teningar merktir \\((1,2,3,4,5,6)\\) þá eru 36 ólíkar útkomur og þær eru allar jafn líklegar. Ef hins vegar teningarnir væru \\(A=(6,6,2,2,2,2)\\) og \\(B=(3,3,3,3,3,3)\\) þá væru útkomurnar næstum allar eins, í raun bara tvær útkomur sem væru ólíkar fyrir okkar spurningar, \\((6,3)\\) og \\((2,3)\\). En þær eru hins vegar ekki jafn líklegar.\n\nHve líklegar eru \\((6,3)\\) og \\((2,3)\\) hvor um sig?\nTafla yfir allar útkomur og öll samsvarandi líkindi nefnist líkindadreifing. Allar útkomurnar í heild mynda mengi sem heitir útkomumengi (annað orð: úrtaksrúm). Í fyrsta lið funduð þið líkindadreifingu fyrir þá tilraun að kasta teningunum \\(A\\) og \\(B\\) (ef við höfum ekki áhuga á því hvaða tiltekna hlið sýndi hverja tölu). Það er líka hægt að skoða sömu tilraun með útkomurúmi sem hefur 36 jafn líklegar útkomur (sem var það sem við gerðum með \\(6 \\times 6\\) töflunni). Finnið útkomumengi og líkindadreifingu fyrir að kasta \\(C=(4, 4, 4, 4, 4, 1)\\) og \\(D=(3, 3, 3, 3, 3, 6)\\).",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Líkindadreifingar</span>"
+    ]
+  },
+  {
+    "objectID": "K-Likindi-dreifingar.html#sec-atburdur-takn",
+    "href": "K-Likindi-dreifingar.html#sec-atburdur-takn",
+    "title": "5  Líkindadreifingar",
+    "section": "5.4 Atburður og tákn fyrir líkindi atburðar",
+    "text": "5.4 Atburður og tákn fyrir líkindi atburðar\nÞegar við spyrjum spurninga eins og „hve líklegt er að \\(A\\) vinni \\(B\\)“ þá þurfum við að átta okkur á því hvaða útkomur í útkomumenginu fullnægja skilyrðinu „\\(A\\) vinnur \\(B\\)“. Þessar útkomur mynda mengi, og í líkindafræði köllum við slíkt hlutmengi í útkomumenginu atburð. Segjum að \\(A=(2, 2, 2, 5, 5, 5)\\) og að \\(B=(1,2,3,4,5,6)\\). Við höfum eingöngu áhuga á tölunum sem koma upp.\n\nHve mörg stök eru í útkomumenginu?\nTáknum atburðinn að hærri tala komi upp á \\(A\\) en \\(B\\) með \\(A&gt;B\\). Hvaða mengi er \\(A&gt;B\\)?\nTáknum líkindi þess að atburður \\(X\\) eigi sér stað með \\(P(X)\\). Finnið \\(P(A&gt;B)\\).",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Líkindadreifingar</span>"
+    ]
+  },
+  {
+    "objectID": "K-Likindi-dreifingar.html#sec-tvikostadreifing",
+    "href": "K-Likindi-dreifingar.html#sec-tvikostadreifing",
+    "title": "5  Líkindadreifingar",
+    "section": "5.5 Tvíkostadreifing",
+    "text": "5.5 Tvíkostadreifing\nTilraun er framkvæmd, og það eru tvær mögulegar útkomur: tókst eða mistókst. Hér er dæmi um hvað getur gerst ef tilraunin er framkvæmd fjórum sinnum: tókst-mistókst-mistókst-tókst.\n\nEf tilraunin er gerð fjórum sinnum, á hve marga mismunandi vegu getur tilraunaröðin komið út? Með öðrum orðum: hver er fjöldi staka í útkomumenginu?\nEf tilraunin er gerð sex sinnum, hve margar mögulegar tilraunaraðir eru þannig að tilraunin tekst tvisvar en mistekst fjórum sinnum? Með öðrum orðum hve mörg stök eru í atburðinum \\(A=\\) „tilraunin tekst tvisvar en mistekst fjórum sinnum“? Ef líkindin á að hver tilraun heppnist eru 0.5, hver eru líkindi þess að þetta gerist, það er að segja, finnið \\(P(A)\\).\nTilraunin er gerð \\(x\\) sinnum. Skrifið fallstæðu fyrir fjölda mismunandi mögulegra tilraunaraða, \\(f(x)= ...?\\)\nTilraunin er gerð \\(x\\) sinnum. Skrifið fallstæðu sem reiknar út hve stórt hlutfall tilraunaraða er þannig að tilraunin heppnast nákvæmlega einu sinni.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Líkindadreifingar</span>"
+    ]
+  },
+  {
+    "objectID": "K-Likindi-dreifingar.html#sec-kastradir",
+    "href": "K-Likindi-dreifingar.html#sec-kastradir",
+    "title": "5  Líkindadreifingar",
+    "section": "5.6 Peningi kastað mörgum sinnum",
+    "text": "5.6 Peningi kastað mörgum sinnum\nDaníel og Díana áttu að kasta peningi 150 sinnum. Eitt þeirra gerði það, en hitt bjó bara til svar án þess að kasta í alvöru. Við táknum hliðarnar á peningnum með 0 og 1.\nDaníel:\n10100110011010100100101110001110010010 10100110111010101100011001010011010011 01001101101000100110010010101101001101 010011101100101001100010001010011100\nDíana:\n11000100001011000110110001101110001000 00010101010000111111011101011011111011 10011101011111111000101111111000001111 001010110110110000001011001110011100\nHvort þeirra bjó til svarið án þess að kasta? Hvað er það við raðirnar sem styður þína tilgátu?\nVerkefnið og athugasemd sem fylgir byggir á grein Batanero og félaga (2013).\n\n\n\n\n\n\nÁbendingAthugasemd\n\n\n\n\n\nMargir nemendur myndu giska á að Díana hafi búið til svarið og Daníel hafi raunverulega kastað. Líklegast er hins vegar að því sé öfugt farið. Ástæðurnar sem nemendur gefa fyrir þeirri tilgátu að Díana hafi búið til svarið án þess að kasta geta meðal annars verið:\n\nMynstrið hjá Díönu er of óreglulegt\nÞað eru of mörg 1 hjá Díönu (ætti að vera mjög nálægt 50%)\nRunur of langar hjá Díönu (sama útkoma kemur of oft í röð)\n\nHér er um að ræða nokkrar hugsunarleiðir sem eru fólki mjög eðlislægar:\n\nVæntingar um jafna dreifingu (e. clustering illusion) Við höfum tilhneigingu til að búast við því að tilviljun dreifi útkomum jafnara en hún gerir í raun. Í peningaköstum birtist þetta í því að okkur finnst langar runur grunsamlegar; á mynd af punktum sem eru valdir af handahófi getur okkur á sama hátt fundist grunsamlegt að sjá þyrpingar og auð svæði.\nDæmigerðisregla (e. representativeness heuristic). „Það eru of mörg 1 hjá Díönu“ getur byggst á þeirri hugmynd að niðurstöðurnar eigi í hverri tilraun (kaströð) að skiptast nær jafnt milli 0 og 1. En 50% eru líkurnar á 1 í hverju kasti (ef peningurinn er venjulegur), ekki hlutfall sem verður að koma fram í hverri kaströð. Stundum er talað um fulltrúavillu þegar fólk dregur ályktanir um þýði út frá litlu úrtaki sem það telur að endurspegli þýðið vel að einhverju leyti. Í eldri útgáfu hét þetta fulltrúavilla en það er of miðað að því að benda á mistök, þó það geti einmitt verið mistök að treysta þessari „reglu“ um of.\nRunuvilla (e. gambler’s fallacy). Eftir nokkra ása í röð gæti manni fundist að nú hljóti hin hliðin að koma upp. En ef peningurinn er venjulegur og köstin óháð hvert öðru eru líkurnar á ás í næsta kasti enn 50%, sama hversu löng runan er orðin. Það er ólíklegra að fá níu ása í röð en átta, áður en byrjað er að kasta. En þegar átta ásar eru þegar komnir þarf aðeins eitt kast í viðbót til að runan verði níu. Og í lengri kastrunu er ekki ólíklegt að stundum komi",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Líkindadreifingar</span>"
+    ]
+  },
+  {
+    "objectID": "K-Likindi-dreifingar.html#sec-hermun-tvikosta",
+    "href": "K-Likindi-dreifingar.html#sec-hermun-tvikosta",
+    "title": "5  Líkindadreifingar",
+    "section": "5.7 Hermun og tvíkostadreifing",
+    "text": "5.7 Hermun og tvíkostadreifing\nMarkmið þessa verkefnis er að kynnast því að nota R til þess að herma eftir því að taka úrtak og líka að skoða eiginleika tvíkostadreifingar. Eftirfarandi forrit hermir eftir því að tíkalli sé kastað upp 10 sinnum með jöfnum líkum á hvorri útkomu.\n\nPlease enable JavaScript to experience the dynamic code cell content on this page.\nFyrsta línan býr til vigur (vector), það er að segja lista af stökum af sömu gerð, sem við gefum nafnið utkomur: \\((\\texttt{Þorskur}, \\texttt{Bergrisi})\\). Ein meginskipunin í R er c() sem skeytir saman stökum eða vigrum í lengri vigur, en c stendur fyrir concatenate sem þýðir að skeyta saman. Önnur línan býr til vigurinn urtak með því að taka úrtak (sample) úr vigrinum utkomur, sem inniheldur 10 útkomur, með endurtekningu. Þriðja línan prentar út úrtaksvigurinn.\n\nR virkar þannig að það er hægt að gera samanburð á öllum stökum vigurs í einu. Þannig er hægt að bæta við forritið að ofan línunni urtak == \"Bergrisi\" og niðurstaðan birtist sem vigur þar sem hvert stak er TRUE eða FALSE. Í reikningi gildir að \\(\\texttt{TRUE} = 1\\) og \\(\\texttt{FALSE} = 0\\). Þetta er haft svona til þess að hægt sé að telja hluti eins og „hve oft kom Bergrisinn upp”, með sum(urtak == \"Bergrisi\") (leggja saman 1 eins oft og Bergrisi kemur fyrir). Svo er hægt að reikna út hlutfall Bergrisa með (sum(urtak == \"Bergrisi\"))/length(urtak). Í eftirfarandi R-kóða höfum við nú bætt við síðasta forrit og búið til vigurinn urtaksBergrisar til að segja hvort það sé Bergrisi í hverju sæti (þá skráist í hvert sæti talan 1 en 0 annars). Svo birtum við vigurinn, leggjum saman tölurnar og deilum með fjöldanum til að fá hlutfall Bergrisa í úrtakinu. Skoðið kóðann og keyrið. Berið saman hlutföll Bergrisa, ef þið takið úrtak af stærðunum 5 og 10. Takið svo út báðar print skipanir áður en þið athugið hvað þið fáið með úrtökum af stærðum 100, 1000 og 10000. Breytið kóðanum á viðeigandi hátt til þess.\n\n\nPlease enable JavaScript to experience the dynamic code cell content on this page.\n\nVið getum gefið útkomum tiltekin líkindi. Segjum til dæmis að við viljum láta líkindi þess að Bergrisi komi upp vera \\(0.7\\). Þá búum við til vigur fyrir líkindin likindi &lt;- c(0.3, 0.7) og biðjum um úrtak með urtak &lt;- sample(utkomur, 10, prob=likindi, replace=TRUE). Metið líkindi þess að við fáum 5 eða færri bergrisa ef við köstum 10 sinnum, með hermun: látið tölvuna kasta 10 sinnum, ítrekað, og athugið hve oft það gerist að það komi upp 5 eða færri Bergrisa.\nÞað er hægt að láta R taka mörg úrtök af sömu stærð. Tökum 100 úrtök af stærð 10 (köstum tíkallinum 10 sinnum, 10 sinnum): urtak &lt;- replicate(100, sample(utkomur, size = 10, prob = likindi, replace = TRUE)) og látum R telja fjölda Bergrisa í hverju úrtaki með fjoldi &lt;- colSums(urtak==\"Bergrisi\"). Að lokum er hægt að telja hve oft fjöldinn er 5 eða minni með sum (fjoldi &lt;= 5). Hvaða hlutfall fáið þið?\nBerið nú saman ykkar svör út frá tilrauninni við fræðilegu líkindin, sem fást beint með skipuninni pbinom(5, size = 10, prob = 0.7). Þetta form á skipuninni reiknar út líkindin á því að fá 5 eða færri „það tókst“ útkomur, í 10 tilraunum, þar sem líkindin á „það tókst“ eru 0.7. (pbinom stendur fyrir probability of the binomial distribution).\nBúið nú til töflu yfir fjölda Bergrisa í tíu tíkallaköstum með skipunum table(fjoldi) og barplot(table(fjoldi)).",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Líkindadreifingar</span>"
+    ]
+  },
+  {
+    "objectID": "K-Likindi-dreifingar.html#sec-dreifingar-stoplarit",
+    "href": "K-Likindi-dreifingar.html#sec-dreifingar-stoplarit",
+    "title": "5  Líkindadreifingar",
+    "section": "5.8 Dreifingar og stöplarit í R",
+    "text": "5.8 Dreifingar og stöplarit í R\nTil er einföld leið til að búa til stöplarit (bar chart) og mörg önnur rit, með R. Í kennslu getur verið gott að geta búið þau til og afritað yfir í önnur skjöl fyrir nemendur. Skoðið eftirfarandi kóða og útkomuna ef hann er keyrður:\n\nPlease enable JavaScript to experience the dynamic code cell content on this page.\nBúið svo til dreifingu í R, eins og á eftirfarandi mynd 5.1:\n\n\n\n\n\n\nMynd 5.1: Tíðnidreifing með stöplariti\n\n\n\nBúið svo til fleiri tíðnidreifingar sem hafa sama meðalgildi en eru ekki samhverfar um það. Finnið svo leið til að birta líkindi í stað tíðni á \\(y\\)-ás.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Líkindadreifingar</span>"
+    ]
+  },
+  {
+    "objectID": "K-Likindi-dreifingar.html#sec-nemenda-spil-eda",
+    "href": "K-Likindi-dreifingar.html#sec-nemenda-spil-eda",
+    "title": "5  Líkindadreifingar",
+    "section": "5.9 Skilningur nemenda: tvistur eða þristur",
+    "text": "5.9 Skilningur nemenda: tvistur eða þristur\nNemendur fengu eftirfarandi spurningu:\n\nSpil er dregið úr venjulegum spilastokki. Hverjar eru líkurnar á því að spilið sé 2 eða 3?\n\nSetjið ykkur í spor nemenda í grunnskóla. Hvaða svör gætu þeir gefið, og hvernig samræmast þau kenningum stærðfræðinnar um líkindi? Hugsum okkur hér að nemendur hafi kynnst spilum og viti hvaða spil eru í venjulegum spilastokki.\n\n\n\n\n\n\nÁbendingAthugasemd\n\n\n\n\n\nHér eru nokkur svör. Hvaða hugsun og hugmyndir gætu legið að baki?\n\n\\(\\frac{8}{104}\\)\n8\n4 af 52\n\\(\\frac{8}{52}\\)",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Líkindadreifingar</span>"
+    ]
+  },
+  {
+    "objectID": "K-Likindi-dreifingar.html#sec-nemenda-tikall67",
+    "href": "K-Likindi-dreifingar.html#sec-nemenda-tikall67",
+    "title": "5  Líkindadreifingar",
+    "section": "5.10 Skilningur nemenda: tíkall",
+    "text": "5.10 Skilningur nemenda: tíkall\nNemendur fengu eftirfarandi spurningu:\n\nÞú spilar leik við félaga þinn þar sem þið kastið peningi til að ákveða hver fær að gera. Félagi þinn hefur unnið kastið í 6 af 7 síðustu skiptum. Er tíkallinn sanngjarn? Hvernig veistu?\n\nSvör fjögurra nemenda eru gefin í eftirfarandi töflu:\n\n\n\n\n\n\n\n\n\n\n\n\nNemandi\nSvar\nRökstuðningur nemanda\n\n\n\n\nNadira\nNei\nEf ég snerti peninginn myndi ég finna að hann væri þyngri öðrum megin, því að fá sömu hlið í 6 af 7 köstum er mjög mikið.\n\n\nLea\nNei\nEf við köstum peningi ættu báðar hliðar að koma jafn oft upp, en 6 af 7 köstum þýðir að það er ekki jafn oft. Við gætum kastað peningnum sjö sinnum í viðbót og séð hvað gerist.\n\n\nÓðinn\nJá\nStundum gerist þetta bara út af óheppni.\n\n\nAlex\nJá\nÞetta hefur komið fyrir mig áður í leikjum án þess að ég svindlaði. Þetta gerðist bara svona.\n\n\n\n\n\nTafla 5.1: Rök nemenda um tíkallaköst\n\n\n\n\n\nHvað í rökstuðningi hvers nemanda finnst ykkur réttmætt? Hvað þyrfti að kanna nánar? Skrifið eina framhaldsspurningu sem þið mynduð leggja fyrir hvern nemanda og segið hvað þið vonist til að svarið leiði í ljós.\nHvar sjáið þið tengsl við væntingu um jafna dreifingu, dæmigerðisregluna eða runuvillu (sjá verkefni 5.6). Ef einhver þeirra kemur ekki skýrt fram að ykkar mati, semjið framhaldsspurningu sem gæti leitt í ljós hvort einhver nemandi beitir þeirri hugsun.\n\nVerkefnið er byggt á verkefni úr grein um kennslu í líkindareikningi (Gerstenschlager og Strayer 2019).\n\n\n\n\nBatanero, Carmen, Ernesto Sanchez, og Graham A. Jones. 2013. „What Is the Nature of High School Students’ Conceptions and Misconceptions About Probability?“ Í Exploring Probability in School: Challenges for Teaching and Learning. Kluwer Academic Publishers.\n\n\nGerstenschlager, Natasha E, og Jeremy F Strayer. 2019. „Number Talks for Statistics and Probability“. Mathematics Teaching in the Middle School 24 (6): 362–68.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Líkindadreifingar</span>"
+    ]
+  },
+  {
+    "objectID": "K-Talningareglur.html",
+    "href": "K-Talningareglur.html",
+    "title": "6  Tvíliðuregla og talningareglur",
+    "section": "",
+    "text": "6.1 Kúlur í skálum",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Tvíliðuregla og talningareglur</span>"
+    ]
+  },
+  {
+    "objectID": "K-Talningareglur.html#sec-kulur-skalar",
+    "href": "K-Talningareglur.html#sec-kulur-skalar",
+    "title": "6  Tvíliðuregla og talningareglur",
+    "section": "",
+    "text": "Við höfum tvær skálar. Í hvorri skál eru tvær kúlur, ein rauð og ein gul. Við drögum nú eina kúlu úr hvorri skál.\n\nArna segir að aðeins þrjár útkomur séu mögulegar: Tvær rauðar, ein rauð og ein gul, og tvær gular, sem við getum táknað með \\(\\{RR,RG,GG\\}\\).\nBjarni segir að útkomurnar séu fjórar: \\(\\{RR,RG,GR,GG\\}\\).\n\nUm hvað snýst ágreiningurinn? Hvernig mun hvort þeirra svara eftirfarandi spurningum?\n\nÁ hve marga vegu getum við fengið atburðinn „ein rauð og ein gul“?\nHve líklegt er að við fáum eina rauða og eina gula kúlu?\nHvort þeirra hefur rétt fyrir sér?\n\nVið höfum þrjár skálar. Í hverri skál eru tvær kúlur, ein rauð og ein gul. Á hve marga vegu getum við dregið:\n\nþrjár rauðar kúlur?\ntvær rauðar kúlur og eina gula?\neina rauða kúlu og tvær gular?\nþrjár gular kúlur?",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Tvíliðuregla og talningareglur</span>"
+    ]
+  },
+  {
+    "objectID": "K-Talningareglur.html#sec-kulur-skalar-alhaeft",
+    "href": "K-Talningareglur.html#sec-kulur-skalar-alhaeft",
+    "title": "6  Tvíliðuregla og talningareglur",
+    "section": "6.2 Alhæft um kúlur í skálum",
+    "text": "6.2 Alhæft um kúlur í skálum\n\nVið höfum \\(n\\) merktar skálar. Í hverri skál eru tvær kúlur, ein rauð og ein gul. Við drögum nú eina kúlu úr hverri skál. Ef við drögum \\(k\\) rauðar kúlur, hve margar verða gulu kúlurnar? Á hve marga vegu er hægt að draga \\(k\\) rauðar kúlur?\nVið bætum við einni skál, og höfum þá \\(n+1\\) merktar skálar og drögum eina kúlu úr hverri.\n\nÁ hve marga vegu getum við dregið nákvæmlega \\(k+1\\) rauða kúlu ef þær koma allar úr upphaflegu \\(n\\) skálunum?\nÁ hve marga vegu getum við dregið nákvæmlega \\(k+1\\) rauða kúlu ein þeirra kemur úr síðustu skálinni?\nÚtskýrið hvernig þessir liðir sýna fram á jöfnu Pascals: \\(\\binom{n}{k}+\\binom{n}{k+1}=\\binom{n+1}{k+1}\\).",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Tvíliðuregla og talningareglur</span>"
+    ]
+  },
+  {
+    "objectID": "K-Talningareglur.html#sec-studlar-kulur",
+    "href": "K-Talningareglur.html#sec-studlar-kulur",
+    "title": "6  Tvíliðuregla og talningareglur",
+    "section": "6.3 Stuðlar og kúlur",
+    "text": "6.3 Stuðlar og kúlur\n\nVið margföldum svigana og liðum:\n\n\\((x+y)^2\\)\n\\((x+y)^3\\)\n\nÍ útkomunni þegar við reiknuðum \\((x+y)^3\\) var einn liðurinn \\(3x^2y\\). Útskýrið hvers vegna stuðullinn er \\(3\\). Hvaða þrjár útkomur úr margfölduninni eru settar saman í þessum lið?\nSkoðið verkefni 6.1. Hvað er sameiginlegt með þessu verkefni og því?\nFinnið \\((x+y)^4\\) án þess að margfalda neina sviga.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Tvíliðuregla og talningareglur</span>"
+    ]
+  },
+  {
+    "objectID": "K-Talningareglur.html#sec-tviliduregla",
+    "href": "K-Talningareglur.html#sec-tviliduregla",
+    "title": "6  Tvíliðuregla og talningareglur",
+    "section": "6.4 Tvíliðureglan",
+    "text": "6.4 Tvíliðureglan\n\nSkrifið\n\\[\n(x+y)^n\n=\n\\underbrace{(x+y)(x+y)\\cdots(x+y)}_{n\\text{ svigar}}.\n\\]\nHvernig verður hver liður í margfeldinu til?\nTil þess að fá liðinn\n\\[\nx^{k}y^{n-k}\n\\]\núr hve mörgum svigum þarf að velja \\(x\\)? Úr hve mörgum þarf að velja \\(y\\)? Hver er þá stuðullinn við \\(x^{k}y^{n-k}\\).\nRökstyðjið nú tvíliðuregluna: \\[(x + y)^n = \\sum_{k=0}^{n} \\binom{n}{k} x^{n-k} y^k\\]\n\nTil dæmis er þá \\[(x+y)^3=\\binom{3}{0}x^3y^0+\\binom{3}{1}x^2y^1+\\binom{3}{2}x^1y^2+\\binom{3}{3}x^0y^3=x^3+3x^2y+3xy^2+y^3\\]",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Tvíliðuregla og talningareglur</span>"
+    ]
+  },
+  {
+    "objectID": "K-Talningareglur.html#sec-samantektir-eins",
+    "href": "K-Talningareglur.html#sec-samantektir-eins",
+    "title": "6  Tvíliðuregla og talningareglur",
+    "section": "6.5 Samantektir þar sem sumir hlutir eru eins",
+    "text": "6.5 Samantektir þar sem sumir hlutir eru eins\n\nEf við höfum 3 tegundir af sælgæti (t.d. lakkrís, súkkulaði og brjóstsykur) á hve marga vegu getum við valið 4 sælgætismola og sett í skál? Hér er hægt að skrifa upp alla möguleika (þeir eru 15) en hvernig er hægt að hugsa þetta þannig að hægt sé að leysa verkefni með stærri tölum?\nÍ bakaríi fást 4 gerðir af smákökum. Á hve marga vegu er hægt að velja 6 smákökur? Hér skiptir röðin ekki máli og við gerum ráð fyrir að allar smákökur af tiltekinni gerð séu eins.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Tvíliðuregla og talningareglur</span>"
+    ]
+  },
+  {
+    "objectID": "K-Talningareglur.html#sec-rasir",
+    "href": "K-Talningareglur.html#sec-rasir",
+    "title": "6  Tvíliðuregla og talningareglur",
+    "section": "6.6 Rásir",
+    "text": "6.6 Rásir\nÁ hve marga vegu er hægt að umraða bókstöfunum A, B, C, D, E í rás, eins og þeim væri raðað í hring, eins og á armband.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Tvíliðuregla og talningareglur</span>"
+    ]
+  },
+  {
+    "objectID": "K-Talningareglur.html#sec-radir-eins",
+    "href": "K-Talningareglur.html#sec-radir-eins",
+    "title": "6  Tvíliðuregla og talningareglur",
+    "section": "6.7 Umraðanir hluta sem sumir eru eins",
+    "text": "6.7 Umraðanir hluta sem sumir eru eins\nHvað er hægt að búa til mörg mismunandi 5 stafa orð með stöfunum í orðinu KASSI? Hvað með orðið DIMMALIMM? Hvað er hægt að búa til mörg mismunandi 9 stafa orð úr því?",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Tvíliðuregla og talningareglur</span>"
+    ]
+  },
+  {
+    "objectID": "K-Talningareglur.html#sec-skipting-hopar",
+    "href": "K-Talningareglur.html#sec-skipting-hopar",
+    "title": "6  Tvíliðuregla og talningareglur",
+    "section": "6.8 Skipting í hópa",
+    "text": "6.8 Skipting í hópa\nÍ hópi eru átta nemendur.\n\nÁ hve marga vegu má skipta þeim í merktu hópana \\(A\\) og \\(B\\) þannig að fjórir séu í hvorum hópi?\nÁ hve marga vegu má skipta þeim í tvo ómerkta fjögurra manna hópa?\nHvers vegna eru svörin við a- og b-lið ekki þau sömu?\nAlhæfið niðurstöðuna yfir á skiptingu \\(n\\) staka mengis í merkta hópa af stærðunum \\(k_1,k_2,\\ldots,k_r\\).",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Tvíliðuregla og talningareglur</span>"
+    ]
+  },
+  {
+    "objectID": "K-Talningareglur.html#sec-samantekid-flettur",
+    "href": "K-Talningareglur.html#sec-samantekid-flettur",
+    "title": "6  Tvíliðuregla og talningareglur",
+    "section": "6.9 Samantekið",
+    "text": "6.9 Samantekið\nÍ þessu verkefni tökum við saman þær reglur sem hafa komið í ljós í verkefnum um lista, samantektir og fjölda hópa. Í svigum er bent er á verkefni þar sem viðeigandi hugmyndir koma fram í einhverri mynd.\n\n6.9.1 Margföldunarreglan\nHver er fjöldi lista með \\(n\\) sætum ef velja má um \\(k_i\\) möguleika í sæti númer \\(i\\)?\n(3.9, 4.7, 5.3.)\n\n\n\n\n\n\nÁbendingMargföldunarreglan\n\n\n\n\n\nFjöldi lista með \\(n\\) sætum, þar sem velja má um \\(k_i\\) möguleika í sæti númer \\(i\\), er\n\\[\nk_1\\cdot k_2\\cdot k_3\\cdots k_n.\n\\]\nÞetta er stundum nefnt margföldunarreglan.\n\n\n\n\n\n6.9.2 Talningarreglur fyrir endanlegt mengi\nLátum \\(A\\) vera endanlegt mengi með \\(n\\) stök. Finnið eftirfarandi fjölda og notið og tengið við fyrri svör.\n\nFjöldi hlutmengja \\(A\\). (3.4, 3.13, 4.1, 5.5. )\nFjöldi lista þar sem hvert stak \\(A\\) kemur fyrir nákvæmlega einu sinni. Slíkur listi er einnig nefndur umröðun mengisins \\(A\\). (4.6, 4.7 ).\nFjölda lista með \\(k\\) hólfum, þar sem í hverju hólfi er stak úr \\(A\\) og sama stak getur komið fyrir í ólíkum hólfum. (3.9, 4.7, 5.5.)\nFjöldi lista af lengd \\(k\\) með ólíkum stökum úr \\(A\\). (4.6, 4.7).\nFjöldi \\(k\\)-staka samantekta úr \\(A\\), það er hlutmengja með \\(k\\) stökum. (4.3, 4.4, 4.5, 4.6, 6.2, 6.4).\nFjöldi \\(k\\)-staka samantekta úr \\(A\\) þegar velja má sömu stök endurtekið (6.5). Athugið að hér táknar „samantekt“ ekki hlutmengi í venjulegum skilningi, því stök mengis eru ekki endurtekin.\nFjöldi lista yfir \\(n\\) hluti þegar \\(k_1\\) hlutir eru eins af gerð 1, \\(k_2\\) hlutir eins af gerð 2 og svo framvegis, upp í \\(k_r\\) eins hluti af gerð \\(r\\) (6.7).\nFjöldi skiptinga mengisins \\(A\\) í \\(r\\) merkt hlutmengi með fjöldatölurnar \\(k_1,k_2,\\ldots,k_r\\) (6.8).\n\n\n\n\n\n\n\nÁbendingAthugasemd\n\n\n\n\n\nFjöldi (raðaðra) lista með \\(n\\) hlutum, þar sem velja má um \\(k_i\\) hluti til að setja í sæti númer \\(i\\) á listanum, er\n\\[\nk_1 \\cdot k_2 \\cdot k_3 \\cdots k_n.\n\\] Þetta er stundum nefnt margföldunarreglan.\nLátum \\(A\\) vera endanlegt mengi með \\(n\\) stök. Þá vitum við eftirfarandi:\n\nFjöldi hlutmengja \\(A\\) er jafn \\(2^n\\).\nFjöldi umraðana \\(A\\) er jafn \\(n!\\).\nFjöldi lista með \\(k\\) hólfum, þar sem í hverju hólfi er stak úr \\(A\\) og sama stak getur komið fyrir í ólíkum hólfum, er jafn \\(n^k\\).\nFjöldi lista með \\(k\\) ólíkum stökum úr \\(A\\) er jafn\n\\[\n\\underbrace{n \\cdot (n-1) \\cdots (n-k+1).}_{k\\text{ þættir}}\n\\]\nFjöldi \\(k\\)-staka samantekta, það er hlutmengja með \\(k\\) stökum, úr \\(A\\) er jafn\n\\[\n\\binom{n}{k}\n=\n\\frac{n!}{k!(n-k)!}.\n\\]\nFjöldi \\(k\\)-staka samantekta úr \\(A\\), ef velja má sömu stök endurtekið, er\n\\[\n\\binom{n+k-1}{k}\n=\n\\binom{n+k-1}{n-1}.\n\\]\nAthugið að hér táknar „samantekt“ í raun ekki hlutmengi, því í mengjum eru stök ekki endurtekin.\nFjöldi umraðana á \\(n\\) hlutum, þegar það eru \\(k_1\\) eins hlutir af gerð 1, \\(k_2\\) eins hlutir af gerð 2 og svo framvegis, upp í \\(k_r\\) eins hluti af gerð \\(r\\), er\n\\[\n\\frac{n!}{k_1!k_2!\\cdots k_r!}.\n\\]\nReglan hér beint að ofan er í raun útgáfa af eftirfarandi reglu:\nFjöldi skiptinga mengisins \\(A\\) í \\(r\\) merkt hlutmengi með fjöldatölurnar \\(k_1,k_2,\\ldots,k_r\\).\n\\[\n\\frac{n!}{k_1!k_2!\\cdots k_r!}.\n\\]",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Tvíliðuregla og talningareglur</span>"
+    ]
+  },
+  {
+    "objectID": "K-Talningareglur.html#sec-talningar-forhugmyndir",
+    "href": "K-Talningareglur.html#sec-talningar-forhugmyndir",
+    "title": "6  Tvíliðuregla og talningareglur",
+    "section": "6.10 Hugsun nemenda um talningar",
+    "text": "6.10 Hugsun nemenda um talningar\nSkoðið fyrst þrjú verkefni. Leysið þau og veltið því upp hvernig ungir nemendur gætu leyst þau. Hvaða atriði geta vafist fyrir þeim? Hugsið um breytileikann: hvað er líkt og hvað er ólíkt með spurningunum þremur?\n\nÍ krukku eru fjórar kúlur, hver merkt með sínum tölustaf: 2, 4, 7 og 9. Við drögum eina kúlu og skráum tölustafinn á henni. Síðan setjum við kúluna aftur í kassann. Endurtökum þangað til við fáum þriggja stafa tölu. Hversu margar mismunandi þriggja stafa tölur er hægt að fá? Til dæmis er mögulegt að fá töluna 727.\nVið höfum þrjú eins bréf og viljum setja þau í fjögur mismunandi umslög: gult, blátt, rautt og grænt. Það er bara hægt að setja eitt bréf í hvert umslag. Hversu margar mismunandi leiðir eru til að setja bréfin þrjú í þessi fjögur ólíku umslög? Til dæmis gætum við sett eitt bréf í gula umslagið, annað í það bláa og það síðasta í það græna.\nMaría og Cindy eiga fjórar myndir sem eru merktar með tölunum frá 1 upp í 4. Þær ákveða að skipta þeim á milli sín. Á hve marga ólíka vegu geta þær gert það? Til dæmis gæti María fengið myndir númer 1 og 3, en Cindy myndir númer 2 og 4.\n\nÞessi verkefni eru úr grein Batanero o.fl. (2013).\n\n\n\n\n\n\nÁbendingAthugasemd\n\n\n\n\n\nBatanero og félagar (2013) nefna eftirfarandi „þröskulda“ fyrir nemendur í sambandi við verkefnið.\n\nRöðunarvilla felst í að átta sig ekki á því hvenær röð skiptir máli og hvenær hún skiptir ekki máli. Til dæmis að telja röð myndanna skipta máli í verkefni c. [Til dæmis að reikna 4x3x2x1: „fyrst vel ég fyrstu myndina fyrir Maríu, svo næstu mynd fyrir Maríu, svo fyrstu mynd fyrir Cindy og að lokum síðustu mynd Cindy.]\nEndurtektarvilla felst í að átta sig ekki á því hvort hægt er að endurtaka val þegar það er hægt og öfugt.\nRuglast á tegund (óaðgreinanleika) hluta felst í að átta sig ekki á því hvaða hlutir eru óaðgreinanlegir og hvaða hlutir eru aðgreinanlegir. Til dæmis eru bréfin í verkefni 2 óaðgreinanleg og því væri rangt að telja möguleika út frá bréfi 1, bréfi 2, bréfi 3.\n\n\n\n\n\n\n\n\nBatanero, Carmen, Ernesto Sanchez, og Graham A. Jones. 2013. „What Is the Nature of High School Students’ Conceptions and Misconceptions About Probability?“ Í Exploring Probability in School: Challenges for Teaching and Learning. Kluwer Academic Publishers.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Tvíliðuregla og talningareglur</span>"
+    ]
+  },
+  {
+    "objectID": "K-Likindi-skilyrt.html",
+    "href": "K-Likindi-skilyrt.html",
+    "title": "7  Líkindi og kúlur",
+    "section": "",
+    "text": "7.1 Líkindadreifing - bólusetning\nManneskja sem hefur verið bólusett, hefur líkindin 85% á að fá ekki tiltekin sjúkdóm á næstu 5 árum. Þrjár manneskjur eru bólusettar. Látum \\(X\\) tákna fjölda þeirra sem fá ekki sjúkdóminn á næstu 5 árum. Finnið líkindadreifingu \\(X\\): gerið töflu þar sem líkindi þess að \\(X=0\\), \\(X=1\\), \\(X=2\\), \\(X=3\\) koma fram. Gerið einnig súlurit (t.d. með R).",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Líkindi og kúlur</span>"
+    ]
+  },
+  {
+    "objectID": "K-Likindi-skilyrt.html#sec-tvohlid",
+    "href": "K-Likindi-skilyrt.html#sec-tvohlid",
+    "title": "7  Líkindi og kúlur",
+    "section": "7.2 Tvö hlið",
+    "text": "7.2 Tvö hlið\nMaður kemur að tveimur hliðum. Hann þarf að komast í gegnum hlið til að ná takmarki sínu (★). Hvort hliðið um sig er stundum lokað, en stundum opið. Líkindin á því að hvort um sig sé opið á hverjum tíma eru 0.4 og 0.6 (hliðin eru óháð hvert öðru).\n\n\n\n\n\n\n\nflowchart LR\n  A{\"Þú ert hér\"} --&gt; B(\"0.4\")\n  A --&gt; C(\"0.6\")\n  B --&gt; D(\"★\")\n  C --&gt; D\n\n\n\n\nMynd 7.1: Tvö óháð hlið\n\n\n\n\n\nHér eru spurningar um þessar aðstæður:\n\nHver eru líkindi þess að bæði hliðin séu opin?\nHver eru líkindi þess að bæði hliðin séu lokuð?\nHver eru líkindi þess að maðurinn komist að markinu?\nBúið til annað svona verkefni, þannig að líkindi þess að bæði hliðin séu lokuð (í einu) séu \\(0.56\\).\nHvað gerist ef það eru þrjú hlið? Búið til dæmi og reiknið líkindi þess að maðurinn komist að markinu?\nAlhæfið og búið til reglur um hvaða fjölda af hliðum sem er.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Líkindi og kúlur</span>"
+    ]
+  },
+  {
+    "objectID": "K-Likindi-skilyrt.html#sec-simpson",
+    "href": "K-Likindi-skilyrt.html#sec-simpson",
+    "title": "7  Líkindi og kúlur",
+    "section": "7.3 Þversögn Simpsons",
+    "text": "7.3 Þversögn Simpsons\nÍ eftirfarandi dæmi eru gögn úr raunverulegri rannsókn, sjá (Grimmett og Welsh 2014), bls. 19.\nTilraun var gerð með tvær mismunandi meðferðir við nýrnasteinum. Meðferð A var prófuð á 350 sjúklingum, þar sem 263 þeirra voru með stóra nýrnasteina, en 87 voru með smáa nýrnasteina. Meðferð B var einnig prófuð á 350 sjúklingum, en af þeim voru 80 með stóra nýrnasteina en 270 með smáa.\nÁrangur meðferðanna má sjá í þessari töflu, þar sem talan í hverjum reit táknar fjöldann sem náði fullum bata.\n\n\n\n\n\n\n\n\nA\nB\n\n\n\n\nStórir\n192\n55\n\n\nLitlir\n81\n234\n\n\n\n\n\nTafla 7.1: Bati við meðferð A og B við nýrnasteinum\n\n\n\n\n\nEf við veljum einn sjúkling af handahófi, hvaða líkindi eru á því að hann hafi náð fullum bata?\nEf við veljum sjúkling af handahófi, hvaða líkindi eru á því að hann hafi náð fullum bata, gefið að hann fékk meðferð A.\nEf við veljum sjúkling af handahófi, hvaða líkindi eru á því að hann hafi náð fullum bata, gefið að hann fékk meðferð B.\nEf við veljum sjúkling með stóran nýrnastein af handahófi, hvaða líkindi eru á því að hann hafi náð fullum bata, gefið að hann fékk meðferð A.\nEf við veljum sjúkling með stóran nýrnastein af handahófi, hvaða líkindi eru á því að hann hafi náð fullum bata, gefið að hann fékk meðferð B.\nEf við veljum sjúkling með lítinn nýrnastein af handahófi, hvaða líkindi eru á því að hann hafi náð fullum bata, gefið að hann fékk meðferð A.\nEf við veljum sjúkling með lítinn nýrnastein af handahófi, hvaða líkindi eru á því að hann hafi náð fullum bata, gefið að hann fékk meðferð B.\nHvor meðferðin er betri, A eða B?\nLeitið að þversögn Simpsons á netinu (e. Simpson’s paradox) ef þið viljið kynna ykkur fleiri sambærileg dæmi.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Líkindi og kúlur</span>"
+    ]
+  },
+  {
+    "objectID": "K-Likindi-skilyrt.html#reykingar",
+    "href": "K-Likindi-skilyrt.html#reykingar",
+    "title": "7  Líkindi og kúlur",
+    "section": "7.4 Reykingar",
+    "text": "7.4 Reykingar\nÁ heilbrigðisstofnun voru 250 einstaklingar skoðaðir til að athuga hvort reykingar tengdust tilteknum lungnasjúkdóm. Eftirfarandi niðurstöður fengust (ekki raunveruleg gögn):\n\n\n\n\n\n\n\n\nLungnasjúkdómur\nEkki lungnasjúkdómur\nSamtals\n\n\n\n\nReykja\n90\n60\n150\n\n\nReykja ekki\n60\n40\n100\n\n\nSamtals\n150\n100\n250\n\n\n\n\n\nTafla 7.2: Reykingar og lungnasjúkdómar.\n\n\n\n\n\nÚt frá þessum upplýsingum, myndirðu halda, að fyrir þennan hóp af fólki tengdust reykingar og lungnasjúkdómurinn? Rökstyðjið.\nBúið til aðra hliðstæða töflu þar sem tengsl tveggja atriða eru könnuð (annað en reykingar við lungnasjúkdóminn) þar sem það væru sterk rök fyrir mjög sterkri tengingu og aðra töflu þar sem það væru mjög lítil eða jafnvel engin tengsl.\nHér eru nokkrar fullyrðingar. Segið hvort þið séuð sammála eða ósammála og útskýrið vel.\n\n\n„Reykingar tengjast lungnasjúkdómnum af því að stór meirihluti þeirra sem reykja eru með hann.“\n„Við vitum að reykingar eru óhollar fyrir lungun svo reykingar tengjast líklega lungnasjúkdómnum.“\n„Reykingar tengjast örugglega ekki lungnasjúkdómnum því það eru margir einstaklingar sem reykja sem eru ekki með sjúkdóminn.“\n„Reykingar tengjast ekki lungnasjúkdómnum því það er svo lítill hópur sem reykir ekki og er ekki með sjúkdóminn.“\n\nÚtskýrið stuttlega að minnsta kosti fjórar villur eða forhugmyndir í tengslum við verkefnið (sjá grein Batanero, C., Sanchez, E., & Jones, G. A. (2013). )",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Líkindi og kúlur</span>"
+    ]
+  },
+  {
+    "objectID": "K-Likindi-skilyrt.html#sec-sigilda-draga-kulur",
+    "href": "K-Likindi-skilyrt.html#sec-sigilda-draga-kulur",
+    "title": "7  Líkindi og kúlur",
+    "section": "7.5 Hið sígilda að draga kúlur",
+    "text": "7.5 Hið sígilda að draga kúlur\nÍ krukku eru 100 kúlur. Af þeim eru 34 rauðar og 66 bláar.\n\nEf dregin er ein kúla af handahófi, hver eru líkindi þess að við drögum rauða kúlu?\nEf dregnar eru tvær kúlur af handahófi, hver eru líkindi þess að við drögum tvær rauðar kúlur?\nEf dregnar eru þrjár kúlur af handahófi, hver eru líkindi þess að við drögum tvær rauðar kúlur og eina bláa kúlu? (Röðin skiptir ekki máli.)\nRannsakið þetta nógu vel til að geta svarað öllum spurningum af þessu tagi. Til dæmis: ef dregnar eru 45 kúlur, hver eru líkindi þess að 23 þeirra séu rauðar og hinar bláar?",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Líkindi og kúlur</span>"
+    ]
+  },
+  {
+    "objectID": "K-Likindi-skilyrt.html#sec-sigilda-draga-endurt",
+    "href": "K-Likindi-skilyrt.html#sec-sigilda-draga-endurt",
+    "title": "7  Líkindi og kúlur",
+    "section": "7.6 Hið sígilda að draga kúlur með endurtekningu",
+    "text": "7.6 Hið sígilda að draga kúlur með endurtekningu\nÍ krukku eru 100 kúlur. Af þeim eru 34 rauðar og 66 bláar.\n\nEf dregin er ein kúla, hún sett aftur ofan í krukkuna, og svo aftur dregin ein kúla, hver eru líkindi þess að við drögum rauða kúlu í hvert skipti?\nEf dregnar eru þrjár kúlur í röð upp úr krukkunni, en þannig að kúla sem er dregin er alltaf sett aftur ofan í fyrir næsta drátt, hver eru líkindi þess að við drögum tvisvar rauða kúlu og einu sinni bláa kúlu? (Röðin skiptir ekki máli.)\nRannsakið þetta nógu vel til að geta svarað öllum spurningum af þessu tagi. Til dæmis: ef dregið er 45 sinnum (dregin kúla alltaf sett aftur ofan í), hver eru líkindi þess að í 23 skipti hafi verið dregin rauð kúla (og í hin skiptin blá)?",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Líkindi og kúlur</span>"
+    ]
+  },
+  {
+    "objectID": "K-Likindi-skilyrt.html#sec-hanna-kuluverkefni",
+    "href": "K-Likindi-skilyrt.html#sec-hanna-kuluverkefni",
+    "title": "7  Líkindi og kúlur",
+    "section": "7.7 Að hanna kúluverkefni",
+    "text": "7.7 Að hanna kúluverkefni\nÞú færð 100 kúlur. Af þeim eru 50 rauðar og 50 bláar. Það eru tvær krukkur. Ein kúla verður dregin af handahófi og þú átt að ákveða hvernig á að skipta kúlunum í krukkurnar þannig að hámarks líkindi séu á því að valin verði blá kúla.\nTil dæmis: ef þú myndir velja að setja allar bláu kúlurnar í aðra krukkuna og allar rauðu kúlurnar í hina krukkuna, þá væru líkindin 50%\nEr hægt að gera betur? Hvernig?\n(*Ef nemendur nota töflureikni eða forritun er hægt að gera tæmandi töflu. Þeir gætu þá líka búið til önnur dæmi með fleiri kúlum, krukkum, …)",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Líkindi og kúlur</span>"
+    ]
+  },
+  {
+    "objectID": "K-Likindi-skilyrt.html#sec-konfektleikur",
+    "href": "K-Likindi-skilyrt.html#sec-konfektleikur",
+    "title": "7  Líkindi og kúlur",
+    "section": "7.8 Konfektleikur",
+    "text": "7.8 Konfektleikur\nLeikurinn er fyrir tvo.\nÍ poka eru tvær gerðir af konfekti. Fyrri spilari dregur einn mola af handahófi úr pokanum. Síðan dregur seinni spilarinn annan mola.\nEf molarnir eru eins fær fyrri spilarinn báða. Ef þeir eru ólíkir fær seinni spilarinn þau.\nHversu margir molar af hvorri gerð þurfa að vera í pokanum til þess að leikurinn verði sanngjarn?\nHvaða heildarfjöldi mola getur komið til greina? Hvernig breytist svarið ef fyrri spilarinn á að hafa 60% líkur á að vinna? Hvað með aðrar vinningslíkur?\nVerkefnið er úr (Francome og Hewitt 2017).",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Líkindi og kúlur</span>"
+    ]
+  },
+  {
+    "objectID": "K-Likindi-skilyrt.html#sec-vedur",
+    "href": "K-Likindi-skilyrt.html#sec-vedur",
+    "title": "7  Líkindi og kúlur",
+    "section": "7.9 Veðurspá I",
+    "text": "7.9 Veðurspá I\nSetjum upp ofureinfalt líkan af veðri. Í því höfum við einungis áhuga á tvenns konar veðri: rigningu og þurrki. Við stillum líkanið þannig: Ef það rignir í dag eru líkurnar á því að það rigni aftur á morgun \\(0.5\\). Ef það er þurrt í dag eru líkurnar á því að það verði aftur þurrt á morgun \\(0.75\\). Við táknum þetta með eftirfarandi mynd af neti, þar sem \\(A\\) táknar rigningu og \\(B\\) táknar þurrk. Sem net er þetta þá vegið net (af því leggirnir hafa fengið talnagildi) og ekki einfalt net (af því hnútur getur tengst sjálfum sér).\n\n\n\n\n\n\nMynd 7.2: Veðurkerfi\n\n\n\nSetjum sem svo að í dag sé þurrt.\n\nHve líklegt er að það rigni á morgun?\nHve líklegt er að það rigni hinn daginn (næsta dag eftir morgundaginn)?\nHve líklegt er að það rigni eftir viku?\n(Áskorun) Hvað getum við búist við mörgum rigningardögum á ári?\n\n\n\n\n\nFrancome, Tom, og Dave Hewitt. 2017. Practising Mathematics: Developing the Mathematician as Well as the Mathematics. Association of Teachers of Mathematics.\n\n\nGrimmett, Geoffrey, og D. J. A. Welsh. 2014. Probability: An Introduction. Second edition. Oxford University.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Líkindi og kúlur</span>"
+    ]
+  },
+  {
+    "objectID": "K-Trje-prof.html",
+    "href": "K-Trje-prof.html",
+    "title": "8  Tré og próf",
+    "section": "",
+    "text": "8.1 Líkindatré: sama tilraun endurtekin\nMörg verkefni fyrir grunn- og framhaldsskóla og víðar má setja fram með líkindatré eða tíðnitré og leysa svo út frá því. Fyrst er hér eitt dæmi þar sem valið er úr tveimur kostum, A og B, tvisvar, og alltaf með sömu líkindum. Þetta er því framsetning á tvíkostadreifingu.\nVið getum, með því að horfa á tréð og margfalda líkindi, spurt spurninga eins og:\nLíkindi á að \\(A\\) gerist ef við vitum að \\(B\\) gerist eru kölluð skilyrt líkindi, og eru táknuð með \\(P(A|B)\\) sem er lesið „líkurnar á \\(A\\) gefið \\(B\\)“.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Tré og próf</span>"
+    ]
+  },
+  {
+    "objectID": "K-Trje-prof.html#sec-likindatre-1",
+    "href": "K-Trje-prof.html#sec-likindatre-1",
+    "title": "8  Tré og próf",
+    "section": "",
+    "text": "Mynd 8.1: Líkindatré 1\n\n\n\n\n\nHve líklegt er að við fáum fyrst A og svo B?\nHve líklegt er að við fáum bæði A og B (í hvaða röð sem er)?\nHve líklegt er að við fáum aldrei B?\nHve líklegt er að við fengum fyrst A, ef við vitum að við fengum B í seinna skiptið? (Eða: hverjar eru líkurnar á því að fá fyrst A, gefið að við fáum B í seinna skiptið?)\nHve líklegt er að við fáum að minnsta kosti eitt B, ef við vitum að við fáum að minnsta kosti eitt A? (Eða: hverjar eru líkurnar á því að fá að minnsta kosti eitt B, gefið að við fáum að minnsta kosti eitt A?)",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Tré og próf</span>"
+    ]
+  },
+  {
+    "objectID": "K-Trje-prof.html#sec-sundfimleikar",
+    "href": "K-Trje-prof.html#sec-sundfimleikar",
+    "title": "8  Tré og próf",
+    "section": "8.2 Æfing íþrótta",
+    "text": "8.2 Æfing íþrótta\nSkoðið þetta dæmi og ímyndið ykkur að þið séuð grunnskólanemendur, til dæmis í 7. bekk.\n\nÍ einum 1. bekk eru 25 nemendur. Öll æfa þau sund eða fimleika, en sum æfa hvort tveggja. Alls æfa 14 sund og 20 fimleika. Hve mörg æfa bæði sund og fimleika?\nBreytið sjálf tveimur tölum í dæminu þannig að bara einn nemandi æfi bæði sund og fimleika.\nVið viljum finna reglu sem virkar fyrir öll svona dæmi.Ef þið vitið hve mörg eru í heildarhópnum og hve mörg eru í hópi \\(A\\) og hve mörg eru í hópi \\(B\\), hvernig reiknum við út hve mörg tilheyra bæði \\(A\\) og \\(B\\)?",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Tré og próf</span>"
+    ]
+  },
+  {
+    "objectID": "K-Trje-prof.html#sec-skilyrt-likindi",
+    "href": "K-Trje-prof.html#sec-skilyrt-likindi",
+    "title": "8  Tré og próf",
+    "section": "8.3 Skilyrt líkindi, formlega",
+    "text": "8.3 Skilyrt líkindi, formlega\nÍ stærðfræði er hægt að skilgreina skilyrt líkindi formlega með eftirfarandi hætti: Ef \\(U\\) er úrtaksrúm og \\(A\\) og \\(B\\) eru atburðir (hlutmengi í \\(U\\)) og \\(P(B) &gt; 0\\) þá eru skilyrtu líkindi \\(A\\) gefinn \\(B\\), táknuð með \\(P(A \\mid B)\\) reiknuð með jöfnunni\n\\[P(A \\mid B) = \\frac{P(A \\cap B)}{P(B)}\\]\nÞví er stundum haldið fram (eins og um margt í stærðfræði) að hugtakið sé í raun og veru einfalt þó að skilgreiningin geti virkað flókin.\nÍ verkefni 8.2 áttu nemendur að „uppgötva“ reglu um fjöldatölu sniðmengis. Búið til hliðstætt verkefni við hæfi grunnskólanemenda (8.-10. bekk) þar sem nemendur geta „uppgötvað“ skilyrt líkindi. Með því er ekki átt við að þeir setji fram almennu regluna, heldur útgáfu af henni í einföldu samhengi og alls ekki á formlegu táknmáli. Til dæmis að\n\nþeir leysa verkefni þar sem þeir finna skilyrtu líkindin með því að nota regluna án þess að þekkja hana;\nmeð því að breyta vissum atriðum í verkefninu hafi þeir tækifæri til að taka eftir formgerðinni á því sem þeir eru að gera;\nþeir hafi tækifæri til þess að orða regluna sjálfir\n\n\n\n\n\n\n\nÁbendingAthugasemd\n\n\n\n\n\nEinfalt verkefni felur í sér sömu upplýsingar og verkefni 8.2 en spurningar gætu verið\n\nEf ég vel nemanda af handahófi úr bekknum, hver eru líkindi þess að hann æfi sund?\nEf ég vel nemanda af handahófi úr bekknum og ég veit að hann æfir fimleika, hver eru líkindi þess að hann æfi sund?\nEf ég vel nemanda af handahófi úr bekknum og ég veit að hann æfir sund, hver eru líkindi þess að hann æfi fimleika?\nVið viljum finna reglu sem virkar fyrir öll svona dæmi: Segjum að við höfum hóp og svo minni hópa, \\(A\\) og \\(B\\) sem tilheyra stóra hópnum. Hvernig getum við þá reiknað líkurnar á því að einhver valinn af handahófi úr stóra hópnum tilheyri \\(A\\) ef við vitum að hann tilheyrir \\(B\\)?\n\nÍ þessu verkefni myndu nemendur reikna skilyrtar líkur með því að afmarka fyrst þær útkomur sem tilheyra \\(B\\) og finna síðan hlutfall þeirra sem tilheyra einnig \\(A\\), eða á táknmáli:\n\\[\nP(A\\mid B)=\\frac{|A\\cap B|}{|B|}.\n\\]",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Tré og próf</span>"
+    ]
+  },
+  {
+    "objectID": "K-Trje-prof.html#sec-skilyrt-vixl",
+    "href": "K-Trje-prof.html#sec-skilyrt-vixl",
+    "title": "8  Tré og próf",
+    "section": "8.4 Skilyrt líkindi víxlast?",
+    "text": "8.4 Skilyrt líkindi víxlast?\nAlltaf, stundum eða aldrei satt:\n\n\\(P(A|B) = P(B|A)\\).\n\\(P(A|B) = \\dfrac{P(A)}{P(B)}\\).\n\\(P(A|B) = \\dfrac{|A|}{P(|B \\cap A|)}\\)\n\nEins og alltaf gildir um þessa tegund verkefnis: ef þetta er alltaf eða aldrei satt þarf að reyna að finna rök, en ef þetta er stundum satt þarf að gefa dæmi um hvorutveggja og helst að finna einhverja reglu um það hvenær fullyrðingin er sönn og hvenær ósönn.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Tré og próf</span>"
+    ]
+  },
+  {
+    "objectID": "K-Trje-prof.html#sec-likindatre-2",
+    "href": "K-Trje-prof.html#sec-likindatre-2",
+    "title": "8  Tré og próf",
+    "section": "8.5 Líkindatré: tvær ólíkar tilraunir",
+    "text": "8.5 Líkindatré: tvær ólíkar tilraunir\nVið getum notað sömu framsetningu og reikniaðferðir fyrir verkefni þar sem valið er úr fleiri kostum, til dæmis fyrst á milli A og B, og svo á milli C og D (sama hvort A eða B gerðist í fyrsta skrefi). Þá er þetta ekki framsetning á tvíkostadreifingu en margar áhugaverðar aðstæður gefa tilefni til líkans þar sem gerðar eru tvær óháðar tilraunir. Athugið að þó að tréð sé teiknað í „skrefum” og við tölum stundum um að eitthvað gerist fyrst, þá er það ekki endilega raunin um aðstæðurnar – það er ekkert víst að tilraunirnar séu gerðar í þessari tímaröð.\n\n\n\n\n\n\nMynd 8.2: Líkindatré 2\n\n\n\nVið getum, eftir sem áður, með því að horfa á tréð og margfalda líkindi, spurt spurninga eins og:\n\nHve líklegt er að við fáum C?\nHve líklegt er að við fáum bæði A og C (í hvaða röð sem er)?\nHve líklegt er að við fengum C, ef við vitum að við fengum A?\nHve líklegt er að við fengum A, gefið að við fengum C?\nHvers vegna eru svörin við (a) og (c) eins? Breyttu trénu svo þau verði ólík.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Tré og próf</span>"
+    ]
+  },
+  {
+    "objectID": "K-Trje-prof.html#sec-tidnitre",
+    "href": "K-Trje-prof.html#sec-tidnitre",
+    "title": "8  Tré og próf",
+    "section": "8.6 Tíðnitré",
+    "text": "8.6 Tíðnitré\nVið getum notað svipað tré en gert þá breytingu að nota tíðnitölur í stað líkinda. Það hefur sýnt sig að auðvelda mörgum að hugsa um skilyrt líkindi eins og voru reiknuð í síðustu liðum í fyrri dæmum (Sedlmeier og Gigerenzer 2001). Segjum til dæmis að við viljum finna út hve líklegt það sé að tiltekinn moli af nammi sé gallaður (súr) ef vitað er:\n\ní framleiðslu voru 70% í gulum pokum en 30% í grænum pokum\ní grænum pokum eru 10% gallaðir,\ní gulum pokum eru 20% gallaðir.\n\nVið getum sett þetta fram með tíðnitré þar sem við hugsum okkur að byrja með 1000 mola, sem við svo flokkum nákvæmlega í hlutföllum eins og líkindin segja.\n\n\n\n\n\n\nMynd 8.3: Tíðnitré\n\n\n\nVið getum nú spurt spurninga og svarað þeim með því að leggja saman og reikna hlutföll, ef við veljum mola af handahófi úr framleiðslunni.\n\nHve líklegt er að molinn sé gallaður?\nHve líklegt er að molinn komi úr gulum poka og sé gallaður?\nHve líklegt er að molinn hafi komið úr gulum poka, gefið að hann reynist gallaður?",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Tré og próf</span>"
+    ]
+  },
+  {
+    "objectID": "K-Trje-prof.html#sec-sjukdomsprof",
+    "href": "K-Trje-prof.html#sec-sjukdomsprof",
+    "title": "8  Tré og próf",
+    "section": "8.7 Sjúkdómspróf I",
+    "text": "8.7 Sjúkdómspróf I\nSegjum að 1000 manns búi í bæ og af þeim þjáist 5% af tilteknum sjúkdómi. Þá er sagt að algengi (e. prevalence) hans í bænum sé 5%. Til er aðferð til að kanna hvort manneskja er með sjúkdóminn. Prófið er þannig að ef einhver hefur sjúkdóminn gefur það jákvæða niðurstöðu í 80% tilfella. Hins vegar, ef manneskja er ekki með sjúkdóminn, þá gefur prófið ranglega jákvæða niðurstöðu í 10% tilfella. Nú eru 200 íbúar valdir af handahófi í rannsókn þar sem þessi aðferð er notuð.\n\nHvað má búast við að margir muni fá þá sönnu niðurstöðu að þeir séu haldnir sjúkdómnum og hve margir þá ósönnu niðurstöðu að þeir séu veikir en eru það ekki í raun? Með öðrum orðum: hve margir fá jákvæða niðurstöðu í heild?\nHve mörg prósent af þeim sem fá (sanna eða ósanna) jákvæða niðurstöðu að þeir séu veikir eru það ekki í raun og veru?\nHvernig breytist svarið við (b) ef 50% eru veik? En 1%? Við hvaða algengi gefur jákvæð niðurstaða 50% líkur á veikindum?",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Tré og próf</span>"
+    ]
+  },
+  {
+    "objectID": "K-Trje-prof.html#sec-naemi-sertaeki",
+    "href": "K-Trje-prof.html#sec-naemi-sertaeki",
+    "title": "8  Tré og próf",
+    "section": "8.8 Sjúkdómspróf II: næmi og sértæki",
+    "text": "8.8 Sjúkdómspróf II: næmi og sértæki\nLífsýni er rannsakað til að fá úr því skorið hvort einstaklingur er með tiltekinn sjúkdóm. Næmi (e. sensitivity) prófs er geta þess til að finna þá einstaklinga sem raunverulega hafa sjúkdóminn. Næmi er því hlutfall einstaklinga með sjúkdóminn sem fær jákvæða prófniðurstöðu. Sértæki (e. specificity) er hins vegar geta prófsins til að greina rétt þá einstaklinga sem ekki hafa sjúkdóminn. Sértæki er því hlutfall einstaklinga sem ekki hafa sjúkdóminn sem fær réttilega neikvæða prófniðurstöðu. Við athugun á tilteknu prófi við ákveðnum sjúkdómi kom eftirfarandi í ljós:\n\n\n\n\n\n\n\n\nSjúkir\nEkki sjúkir\n\n\n\n\n\nJákvæð niðurstaða\n8\n19\n\n\n\nNeikvæð niðurstaða\n2\n171\n\n\n\n\n\n\nTafla 8.1: Niðurstöður úr lífsýni\n\n\n\n\n\nHvert er næmi prófsins og hver er sértæki þess?\nHver eru líkindi þess að maður fái jákvæða niðurstöðu úr prófinu ef maður er ekki sjúkur?\nHver eru líkindi þess að maður valinn af handahófi fái jákvæða niðurstöðu?\nHver eru líkindi þess að maður valinn af handahófi sé sjúkur ef hann fékk jákvæða niðurstöðu?",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Tré og próf</span>"
+    ]
+  },
+  {
+    "objectID": "K-Trje-prof.html#sec-hugsun-skilyrt",
+    "href": "K-Trje-prof.html#sec-hugsun-skilyrt",
+    "title": "8  Tré og próf",
+    "section": "8.9 Hugsun nemenda um skilyrt líkindi og háða/óháða atburði",
+    "text": "8.9 Hugsun nemenda um skilyrt líkindi og háða/óháða atburði\nSkilyrt líkindi og háðir/óháðir atburðir eru erfið hugtök. Þau eru oft kynnt í efsta bekk grunnskóla en eru líka erfið fyrir nemendur í framhalds- og háskólum.\nSkoðið fyrst dæmigert dæmi, og leysið það:\n\nDæmi: Í krukku eru tvær hvítar kúlur og tvær rauðar kúlur. Við drögum tvær kúlur af handahófi, eina í einu, án þess að setja þær aftur í krukkuna.\n\nHver er líkindin fyrir því að seinni kúlan sé rauð, gefið að sú fyrsta hafi líka verið rauð?\nHver eru líkindin fyrir því að fyrsta kúlan hafi verið rauð, gefið að sú seinni var rauð?\n\n\nHugleiðið hvaða atriði vefjast helst fyrir fólki – hvað er til dæmis öðruvísi heldur en fólki er tamt að hugsa?\n\n\n\n\n\n\nÁbendingAthugasemd\n\n\n\n\n\nForhugmyndir sem nefndar eru í samhengi við verkefnið eru að nemendur rugli saman rökum (og líkindum) út frá skilyrðum við rök út frá orsökum. Líkindahugtök eru ekki um orsakir en skilyrt líkindi eru reiknuð út frá skilyrðum (við gefum okkur tiltekinn atburð). Fólki finnst einkennilegt að fyrri atburður geti verið skilyrtur af seinni atburði. Batanero og félagar (2013) greina þrjár hugmyndir sem valda fólki erfiðleikum að nota skilyrt líkindi samkvæmt kenningu líkindafræðinnar:\n\nTímahugmynd (e. chronological conception): nemendur telja að líkurnar á A gefið B, P(A|B), feli í sér að B hafi gerst á undan A.\nOrsakahugmynd (e. causal conception): nemendur telja að líkurnar á A gefið B, P(A|B), feli í sér að B sé orsökin fyrir A.\nFjöldahugmynd (e. cardinal conception): nemendur telja að það sé hægt að reikna P(A|B) með því að deila fjöldanum í sniðmengi A og B með fjöldanum í B. Þetta er rétt í endanlegu úrtökumengi þar sem líkur á hverri útkomu eru jafnar en annars ekki. Þetta er gott dæmi um góða hugmynd sem virkar í tileknu samhengi og nemendur geta uppgötvað í því samhengi, en svo þarf að þróa hugmyndina áfram og skoða aðstæður þar sem líkur á hverri útkomu eru ekki jafnar. Sjá athugasemd við verkefni 8.3.\nSumir nemendur reyna að reikna P(A|B) með því að deila fjöldanum í A með fjöldanum í B en það er aldrei rétt, sjá verkefni 8.4.\nÞað tengist líka tímahugmyndinni að nemendum finnst eins og það sé munur á því að til dæmis kasta tveimur teningum í einu eða kasta einum teningi tvisvar.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Tré og próf</span>"
+    ]
+  },
+  {
+    "objectID": "K-Trje-prof.html#sec-lyf",
+    "href": "K-Trje-prof.html#sec-lyf",
+    "title": "8  Tré og próf",
+    "section": "8.10 Er nýja lyfið betra?",
+    "text": "8.10 Er nýja lyfið betra?\nRannsakendur eru að þróa nýtt lyf. Gamla lyfið læknaði 60% þeirra sem tóku það. Tilraun er gerð með 100 manns. Þá læknuðust 70% þeirra sem tóku lyfið. Hve líklegt er að nýja lyfið sé betra en hið gamla? Gerum ráð fyrir einungus tveimur möguleikum: manneskja læknast eða læknast ekki.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Tré og próf</span>"
+    ]
+  },
+  {
+    "objectID": "K-Trje-prof.html#um-verkefnið-um-nýja-lyfið",
+    "href": "K-Trje-prof.html#um-verkefnið-um-nýja-lyfið",
+    "title": "8  Tré og próf",
+    "section": "Um verkefnið um nýja lyfið",
+    "text": "Um verkefnið um nýja lyfið\nVið spurningunni í síðasta verkefni er ekki til beint svar. Í fyrsta lagi geta ótal atriði greint á milli hópsins sem tók nýja lyfið og þeirra sem hafa tekið gamla lyfið hingað til. En við horfum fram hjá öllum slíkum þáttum og gerum ráð fyrir að um eins hópa sé að ræða og sömu aðstæður. Það sem þá er hægt að gera í staðinn, er að spyrja um eitthvað eins og: Ef nýja lyfið er ekki betra, hve líklegt er að útkoma tilraunarinnar komi út eins og hún kom raunverulega út? En þetta er líka ekki nógu góð spurning alveg eins og hún stendur, vegna þess að hver tiltekin útkoma (að tilraunin heppnaðist í nákvæmlega 70 skipti) er ekki sérlega líkleg. Ein leið sem notuð er í svonefndri tilgátuprófun með núlltilgátu er að skoða líkindin á því að útkoman sé þessi sem kom út eða ólíklegri í þá átt sem við „viljum”, og ákveða fyrirfram „svæði” (höfnunarsvæði) með lágum líkindum (oft miðað við 5%). Ef raunverulega útkoman lendir á þessu svæði, höfnum við því að nýja lyfið sé ekki betra. Þetta er dálítið flókin setning (af því rökin eru dálítið flókin) en við getum líka orðað þetta svona: Ef ekkert hefur breyst (og líkindin eru ennþá 0.6) þá eru ekki nema 5% líkindi á að fá útkomu (fjölda tilrauna sem heppnast) sem er hærri en einhver tiltekin tala (sem við eigum eftir að reikna út). Til að reikna út þá tölu gæti þurft að leggja saman nokkuð margar tölur, en ef við notum R og prófum okkur áfram er hægt að sjá að líkindin á að fleiri en 68 tilraunir sem heppnast (ef líkindin á því að hún heppnist einu sinni eru 0.6) eru 0.04. Líkindin á að fá fleiri en 67 tilraunir eru hins vegar 0.06. Svo við ákveðum að ef 69 eða fleiri tilraunir heppnast þá sé ólíklegt að líkindin í hvert skipti séu í raun 0.6 – þau ættu að vera hærri.\nTil þess að reikna út líkindi á því að 69 eða fleiri tilraunir heppnist er hægt að nota skipun í R:\n\nPlease enable JavaScript to experience the dynamic code cell content on this page.\nÞað sem þessi skipun gerir er að reikna líkindi þess að fá minna en eða jafnt 68 jákvæðum útkomum í 100 tilraunum og draga þau frá 1. Eins og við vitum eru líkindin á því að fá nákvæmlega 68 jákvæðar útkomur jöfn \\(\\binom{100}{68}0.6^{68} \\cdot 0.4^{33}\\), svo pbinom leggur í þessu tilviki saman öll svona líkindi frá 0 jákvæðum útkomum upp í 68.\nSkoðum þetta nú með súluriti og notum eftirfarandi R-kóða, sem lesendur geta fiktað í, til dæmis ef þeir vilja breyta líkindum á að stök tilraun heppnist. Á súluritinu má þá sjá tvíkostadreifingu.\n\nPlease enable JavaScript to experience the dynamic code cell content on this page.\n\n\n\n\nBatanero, Carmen, Ernesto Sanchez, og Graham A. Jones. 2013. „What Is the Nature of High School Students’ Conceptions and Misconceptions About Probability?“ Í Exploring Probability in School: Challenges for Teaching and Learning. Kluwer Academic Publishers.\n\n\nSedlmeier, Peter, og Gerd Gigerenzer. 2001. „Teaching Bayesian Reasoning in Less Than Two Hours“. Journal of Experimental Psychology: General 130 (3): 380–400.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Tré og próf</span>"
+    ]
+  },
+  {
+    "objectID": "K-Foll-likon.html",
+    "href": "K-Foll-likon.html",
+    "title": "9  Föll og nokkrar gerðir af líkönum",
+    "section": "",
+    "text": "9.1 Föll\nVið höfum þegar fjallað um og notað framsetningar með mengjum, netum og líkindadreifingum og höfum einnig notað föll og jöfnur. Nú lítum við aðeins nánar á notkun falla með formlegri hætti.\nFall er gefið upp með því að skilgreina (óháða) breytu (önnur orð eru ílag og inntak, enska orðið er independent variable, eða input) og það hvernig hægt er að finna útkomuna (annað orð er úttak eða frálag, enska orðið er output) út frá óháðu breytunni. Hér hef ég notað orðalag sem er nálægt því hvernig við hugsum um raunverulegar aðstæður, en eins og svo oft í stærðfræði eru líka notaðar aðrar leiðir í öðru samhengi. Í líkinda- og tölfræði myndum við oftast kalla tala um óháða breytu eða óháða breytistærð eða frumbreytu (enska orðið er independent variable). Í því samhengi myndum við þá tala um útkomuna sem háða breytu, eða fylgibreytu (enska orðið er dependent variable). Í hreinni stærðfræði er venja að tala meira um mengið sem óháða breytan tilheyrir, formengið (annað orð er skilgreiningarmengi, enskt orð er domain), og oft er talað meira um gildi (fallgildi) heldur en háða breytu (en þetta er sami hlutur), og við tölum um mengið sem fallgildin tilheyra, myndmengi (annað orð er varpmengi, enskt orð er range eða image). Við gefum stundum upp stærra mengi sem inniheldur fallgildin en gæti innihaldið meira (og við vitum ekki endilega fyrirfram hvert myndmengið er). Það nefnist bakmengi eða ráðstöfunarmengi (enskt orð er co-domain).\nSkólabókarskilgreining á falli í Skala 2A (bls. 68) er\nÞá eru á sömu síðu hugtökin fallgildi og fallstæða kynnt á eftirfarandi hátt:\nÖnnur skilgreining á falli er svo sett fram í Skala 3B (bls. 7):\nÞá er tekið fram í þessum bókum að fall megi gefa upp með orðum, formúlu, lista með hnitum punkta (gildistöflu) eða grafi.\nÍ framhaldinu í Skala 3B er sagt að nemendur hafi fram að þessu séð línuleg föll og empírísk föll byggð á reynslu. Með línulegum föllum er átt við samband breytistærða (oftast \\(x\\) og \\(y\\)) sem hægt er að lýsa með jöfnu af gerðinni \\(y = ax + b\\). Graf þeirra er bein lína. Með empírískum föllum er átt við samband breytistærða út frá mælingum, og þá eru upplýsingarnar sem til eru um sambandið settar í töflu (sem skoða má sem lista af hnitum).\nÍ mörgum bókum er sett sérstök áhersla á að fyrir hvert inntaksgildi (það er, tölu í formenginu) sé aðeins nákvæmlega eitt fallgildi (úttaksgildi, tala í myndmenginu).\nTil að æfa fallarithátt skoðum við fallstæðuna \\(f(x,y)=\\frac{x+y}{2}\\).",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Föll og nokkrar gerðir af líkönum</span>"
+    ]
+  },
+  {
+    "objectID": "K-Foll-likon.html#sec-foll",
+    "href": "K-Foll-likon.html#sec-foll",
+    "title": "9  Föll og nokkrar gerðir af líkönum",
+    "section": "",
+    "text": "Fall er reikniregla sem sýnir tengsl milli stærða sem geta haft mismunandi gildi og eru innbyrðis háðar.\n\n\n\nFallgildi er svarið sem þú færð þegar þú setur inn gildi á breytunni \\(x\\).\n\n\nFallstæða er stæðan hægra megin við jöfnumerkið í formúlu fyrir falli. Dæmi: Í fallinu \\(f(x)=3x-1\\) er fallstæðan \\(3x-1\\).\n\n\n\nFall er regla sem reiknar fallgildi fyrir hverja tölu í formenginu.\n\n\n\n\n\n\nSatt eða ósatt: „Skilgreiningarmengi \\(f\\) er allar rauntölur.” (Verið nákvæm - er óháða breytan rauntala?)\nSatt eða ósatt: „Myndmengi \\(f\\) er mengi ræðra talna, \\(\\mathbb{Q}\\).\nAlltaf satt, stundum satt eða aldrei satt: \\(f(a,b)=f(b,a)\\).\nAlltaf satt, stundum satt eða aldrei satt: \\(f(a,a)=a\\).\nFinnið tvær tölur \\(x\\) og \\(y\\) þannig að \\(f(x,y)=5\\). Finnið svo annað slíkt par af tölum, og enn annað.\nHvað reiknar fallið \\(f\\) út?\nLátum \\(g(x,y)=f(|x-f(x,y)|,|y-f(x,y)|)\\). Reiknið \\(g(0,5)\\), \\(g(5,5)\\), og \\(g(2,3)\\). Athugið að \\(|x|\\) táknar algildi (e. absolute value) \\(x\\), sem er fjarlægð \\(x\\) frá 0. Til hvers gæti fallið \\(g\\) verið?",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Föll og nokkrar gerðir af líkönum</span>"
+    ]
+  },
+  {
+    "objectID": "K-Foll-likon.html#sec-midsaekni",
+    "href": "K-Foll-likon.html#sec-midsaekni",
+    "title": "9  Föll og nokkrar gerðir af líkönum",
+    "section": "9.2 Miðsækni",
+    "text": "9.2 Miðsækni\n\n\n\n\n\n\nMynd 9.1: Mynd fyrir verkefni 9.2.\n\n\n\nFinna á upp aðferð (með því að finna upp fall) til að meta það hve nálægt punktar í hnitakerfi eru við hver annan. Það er hægt að hugsa sér að verið sé að meta tæki sem skýtur ögnum, eða finna leið til að ákveða sigurvegara í leik sem gengur út á að kasta kúlum og reyna að láta kúlurnar enda sem næst hver annarri. Raðið eftirfarandi myndum í röð eftir því hve nálægt punktarnir eru hver öðrum. Finnið svo upp aðferð (fall þar sem inn koma hnit fjögurra punkta) og útkoman er tala sem hægt er að nota til að bera saman myndir. Best er að finna nokkrar aðferðir og meta kosti og galla hverrar. (Það þarf ekki endilega að skrifa formúlur, það er nóg að lýsa því hvað ætti að reikna út).",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Föll og nokkrar gerðir af líkönum</span>"
+    ]
+  },
+  {
+    "objectID": "K-Foll-likon.html#sec-bakteriur",
+    "href": "K-Foll-likon.html#sec-bakteriur",
+    "title": "9  Föll og nokkrar gerðir af líkönum",
+    "section": "9.3 Bakteríur",
+    "text": "9.3 Bakteríur\nBakteríur fjölga sér með skiptingu. Það þýðir að hver og ein baktería skiptir sér í tvennt og þá verða til tvær bakteríur úr einni. Segjum að tiltekin gerð sé einn klukkutíma að skipta sér og við byrjum með eina slíka bakteríu, og hún heldur áfram að fjölga sér óhindrað.\n\nHve margar bakteríur verða eftir 1, 2, 3, og 4 klukkutíma?\nHve margar bakteríur verða eftir 1 sólarhring og hve margar eftir eina viku, samkvæmt þessu líkani? Eru svörin raunhæf? Hvers vegna eða hvers vegna ekki?\nFinnið fallstæðu \\(f(x)\\) sem lýsir fjöldanum eftir \\(x\\) klukkutíma. Takið fram formengi og myndmengi.\nTeiknið graf fallsins í Desmos eða GeoGebru. Stillið \\(x\\)-ásinn þannig að \\(0 \\leq x \\leq 22\\). Stillið \\(y\\)-ásinn þannig að \\(0 \\leq y \\leq 200000\\).\nEftir um það bil hve marga klukkutíma eru bakteríurnar orðnar 700.000? Hér gæti þurft að laga sýnilega gluggann úr síðasta lið ef þið viljið sjá þetta á myndinni.",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Föll og nokkrar gerðir af líkönum</span>"
+    ]
+  },
+  {
+    "objectID": "K-Foll-likon.html#sec-skiptagulli",
+    "href": "K-Foll-likon.html#sec-skiptagulli",
+    "title": "9  Föll og nokkrar gerðir af líkönum",
+    "section": "9.4 Að skipta gulli",
+    "text": "9.4 Að skipta gulli\nSegjum að við höfum 1 lítra af fljótandi gulli. Ef búnir eru til skartgripir úr gullinu og í hvern grip fara \\(\\frac{1}{1000}=0.001\\) lítrar, er hægt að búa til 1000 gripi.\n\nHve marga gripi má búa til úr 1 lítra af gulli, ef \\(0.004\\) lítrar fara í einn grip?\nFinnið fallstæðu \\(f(x)\\) sem lýsir því hve marga gripi má búa til úr 1 lítra af gulli, ef \\(x\\) lítrar fara í hvern grip.\nTeiknið graf fallsins í GeoGebru eða Desmos. Stillið \\(x\\)-ásinn þannig að \\(0 \\leq x \\leq 1\\). Stillið \\(y\\)-ásinn þannig að \\(0 \\leq y \\leq 25\\).\nHvað er raunhæft að segja um fjölda skartgripa þegar \\(x\\) nálgast 0? Hvað er raunhæft að segja um fjölda skartgripa þegar \\(x\\) nálgast 1? Heldur fallstæðan ykkar áfram að gilda?",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Föll og nokkrar gerðir af líkönum</span>"
+    ]
+  },
+  {
+    "objectID": "K-Foll-likon.html#sec-tekjur",
+    "href": "K-Foll-likon.html#sec-tekjur",
+    "title": "9  Föll og nokkrar gerðir af líkönum",
+    "section": "9.5 Tekjur af sölu á skyrtum",
+    "text": "9.5 Tekjur af sölu á skyrtum\nVerslun telur að ef hún selji skyrtu á 4000 kr muni neytendur kaupa 55 skyrtur á mánuði. Hún telur einnig að fyrir hverjar 100 krónur sem skyrtan lækkar í verði muni 5 fleiri skyrtur seljast í hverjum mánuði. (Hvernig gæti verslunin metið þetta?) Hvaða söluverð mun hámarka tekjur búðarinnar? Af hvaða gerð er líkanið? Vísbendingar: Hafið á hreinu hver óháða breytan er og hver háða breytan er. Hafið í huga hvernig hægt er að reikna tekjur út frá fjölda seldra eininga og verði hverrar einingar.",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Föll og nokkrar gerðir af líkönum</span>"
+    ]
+  },
+  {
+    "objectID": "K-Foll-likon.html#sec-framleidsla-voxtur",
+    "href": "K-Foll-likon.html#sec-framleidsla-voxtur",
+    "title": "9  Föll og nokkrar gerðir af líkönum",
+    "section": "9.6 Vöxtur þjóðarframleiðslu",
+    "text": "9.6 Vöxtur þjóðarframleiðslu\nGefum okkur hér að landsframleiðsla sé áhugaverð stærð. Spyrjum eftirfarandi spurninga:\n\nEf árlegur vöxtur er 3%, hve lengi er landsframleiðsla að tvöfaldast?\nSetjið fram fallstæðu til að reikna út frá prósentutölu \\(p\\%\\) hve lengi landsframleiðsla er að \\(n\\)-faldast? Teiknið í hnitakerfi (með tölvu), fyrir einhver gildi á \\(n\\).\nEr 3% árlegur vöxtur til langs tíma raunhæf forsenda?",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Föll og nokkrar gerðir af líkönum</span>"
+    ]
+  },
+  {
+    "objectID": "K-Foll-likon.html#sec-hljod-1",
+    "href": "K-Foll-likon.html#sec-hljod-1",
+    "title": "9  Föll og nokkrar gerðir af líkönum",
+    "section": "9.7 Hljóðstyrkur I",
+    "text": "9.7 Hljóðstyrkur I\nHljóðbylgjur breiðast út frá hljóðgjafa, eins í allar áttir í þrívíðu rúmi. Aflið dreifist því eftir því sem hljóðið fjarlægist hljóðgjafann á sífellt stærra kúluyfirborð. (Sjá mynd). Styrkur hljóðs (I) er skilgreindur sem afl eða afköst (P) á flatareiningu (A) (yfirleitt vött á fermetra).\n\n\n\n\n\n\nMynd 9.2: Mynd fyrir verkefni 9.7. Afl dreifist frá uppsprettu. Mynd af Wikipediu.\n\n\n\nSegjum að aflið frá hljóðgjafa sé 100 vött.\n\nHver er styrkur hljóðsins þegar það skellur á eyrum 4 metra í burtu frá hljóðgjafanum?\nHver er styrkur hljóðsins þegar það skellur á eyrum okkar \\(x\\) metra í burtu frá hljóðgjafanum?",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Föll og nokkrar gerðir af líkönum</span>"
+    ]
+  },
+  {
+    "objectID": "K-Foll-likon.html#sec-hljod-2",
+    "href": "K-Foll-likon.html#sec-hljod-2",
+    "title": "9  Föll og nokkrar gerðir af líkönum",
+    "section": "9.8 Hljóðstyrkur II",
+    "text": "9.8 Hljóðstyrkur II\nUpplifun fólks af hljóðstyrk er ekki í réttu hlutfalli við hann. Tilraunir hafa leitt í ljós að til að eyrun skynji tvöföldun í hljóðstyrk, þarf að tífalda eiginlega styrkinn I. Þetta leiddi svo til skilgreiningar á annarri mælieiningu, desibeli (dB), \\(D = 10 \\log_{10} (\\frac{I}{I_0})\\) þar sem \\(I_0=10^{-12}\\) er viðmiðunargildi, mörk þess sem mannseyrað nemur.\n\nHve mörg desibel gefur bíll frá sér ef hljóðstyrkurinn sem hann gefur frá sér er \\(6.5 \\cdot 10^{-6}\\) vött á fermetra í 1 metra fjarlægð?\nHve mörg desibel er hljóðið frá bílnum í 20 metra fjarlægð? (Skoðið verkefnið á undan.)\nSkrifum fallstæðu og teiknum línurit sem sýnir hljóð í desibelum á bílnum í \\(x\\) metra fjarlægð.",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Föll og nokkrar gerðir af líkönum</span>"
+    ]
+  },
+  {
+    "objectID": "K-Foll-likon.html#sec-gerdir-likana",
+    "href": "K-Foll-likon.html#sec-gerdir-likana",
+    "title": "9  Föll og nokkrar gerðir af líkönum",
+    "section": "9.9 Gerðir af líkönum",
+    "text": "9.9 Gerðir af líkönum\nMörg stærðfræðilíkön sem eru á færi nemenda í efstu bekkjum grunnskóla og nemenda í framhaldsskóla fela í sér einhverja af eftirfarandi „grunngerðum”. Í líkani getur samt verið um að ræða fleiri hluti en þessa eða til dæmis summu af fleiri en einni af þessum gerðum. Í Skala kennslubókunum er fjallað sérstaklega um fyrstu þrjár tegundir sambanda, en aðrar koma stundum fyrir í einhverjum verkefnum, auk þess sem hlutverk þeirra verður stærra í framhaldsskólum þó það sé ekki endilega fjallað um þær undir formerkjum líkanagerðar.\n\nSkoðið verkefni 9.3 - 9.8. Fyrir hvert þeirra, flokkið eftir gerðunum sem lýst er hér að neðan. Athugið að flokkarnir eru ekki sundurlægir svo sum líkön geta fallið í fleiri en einn flokk.\nBúið til, eða aðlagið út frá einhverju sem þið finnið, eitt nýtt verkefni fyrir hverja gerð, og gerið það tilbúið til afhendingar nemendum á einhverju tilteknu stigi.\n\n\nLínulegt samband\nLínuleg líkön einkennast af því að sambönd breytistærða eru „línuleg”. Breyta \\(y\\) er háð breytu \\(x\\) með jöfnu af gerðinni \\(y=ax+b\\). [Einnig geta verið fleiri jöfnur og fleiri víddir í línulegu líkani, \\(y=a_0x_0+a_1x_1+\\cdots+a_nx_n\\) osfr.]\n\n\nAnnars stigs samband (og hærra stigs sambönd)\nAnnars stigs líkön einkennast af því að sambandi óháðu stærðarinnar \\(x\\) og háðu stærðarinnar \\(y\\) má lýsa með annars stigs jöfnu \\(y=ax^2+bx+c\\), \\(a \\neq 0\\). Við getum svo útvíkkað hugmyndina og gert þriðja stigs, fjórða stigs og almennt \\(n\\)-ta stigs líkön.\n\n\nÖfugt hlutfall\nBreyturnar \\(x\\) og \\(y\\) eru í öfugu hlutfalli við hvor aðra ef margfeldi þeirra er fasti. Þessu má líka lýsa þannig að ef önnur þeirra er margfölduð með tölunni \\(k\\) þá margfaldast hin með \\(\\frac{1}{k}\\), eða með jöfnu eins og \\(y=\\frac{k}{x}\\).\n\n\nVeldisfall\nBreytan \\(y\\) er veldisfall af \\(x\\) ef hægt er að lýsa sambandinu með jöfnu af gerðinni \\(y=ax^p\\), þar sem \\(a\\) og \\(p\\) eru fastar tölur.\n\n\nVeldisvísisvöxtur\nVeldisvísislíkön einkennast af því að ein breytistærð (\\(y\\)) er háð annarri (\\(x\\)) með jöfnu á borð við \\(y=a^x\\). Það er að segja \\(y\\) vex eða minnkar sem margfeldi fyrir hverja „viðbótareiningu” af \\(x\\). Við þetta má bæta föstum margfeldisþætti \\(k\\), svo sambandið má rita með jöfnu á forminu \\(y=ka^x\\). Af tæknilegum og góðum ástæðum sem fjallað er um í stærðfræðigreiningu (á háskólastigi) er slíkt samband oftast sett fram á forminu \\(y=ae^{kx}\\). (Hér er \\(e^x\\) veldisvísisfallið með grunntölu \\(e\\).)\n\n\nLograföll\nLograföll eru andhverfur veldisvísisfalla. Við getum til dæmis ritað \\(y=\\log_4(x)\\) til að segja að \\(y\\) sé fundið með því að finna í hvaða veldi þarf að setja \\(4\\) til að fá út \\(x\\). Talan 4 var hér grunntala lografallsins. Víða er venja í framhaldsskólum að tákna lografall með grunntölu \\(e\\) með \\(y=\\ln(x)\\), en lografall með grunntölu 10 með \\(y=\\log(x)\\).\n\n\nTvíveldislögmál\nBreytan \\(y\\) er háð \\(x\\) samkvæmt tvíveldislögmáli ef \\(y\\) er í öfugu hlutfalli við annað veldi \\(x\\). Jafna sem lýsir því er á forminu \\(y=\\frac{k}{x^2}\\). Í eðlisfræði er \\(k\\) oft sett saman úr öðrum stærðum með einhverjum hætti, til dæmis þyngdarlögmál og lögmál um rafkrafta og segulkrafta.",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Föll og nokkrar gerðir af líkönum</span>"
+    ]
+  },
+  {
+    "objectID": "K-Foll-likon.html#sec-hornafoll",
+    "href": "K-Foll-likon.html#sec-hornafoll",
+    "title": "9  Föll og nokkrar gerðir af líkönum",
+    "section": "9.10 Hornaföll",
+    "text": "9.10 Hornaföll\nHornaföll (e. trigonometric functions) lýsa lotubundnum samböndum. Þau eru til dæmis notuð til að lýsa hreyfingu á sveiflu, eða hreyfingu á hringlaga braut. Þau eru einnig notuð til að lýsa bylgjum, svo sem hljóðbylgjum og ljóseindabylgjum og fleiri hlutum. Hornaföll sem fjallað er um í íslenskum framhaldsskólum eru \\(y=\\sin(x)\\), \\(y=\\cos(x)\\), og \\(y=\\tan(x)\\). Erlendis er víða minnst á hornaföll í grunnskólum í samhengi við rétthyrnda þríhyrninga en það hefur ekki verið á Íslandi.",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Föll og nokkrar gerðir af líkönum</span>"
+    ]
+  },
+  {
+    "objectID": "K-Foll-likon.html#sec-empirisk-teoretisk",
+    "href": "K-Foll-likon.html#sec-empirisk-teoretisk",
+    "title": "9  Föll og nokkrar gerðir af líkönum",
+    "section": "9.11 Empírísk líkön og fræðileg líkön",
+    "text": "9.11 Empírísk líkön og fræðileg líkön\nStundum eru líkön (eða öllu heldur einhverjir hlutar líkansins) smíðuð út frá eðli málsins, út frá orsakatengslum milli efnislegra þátta, eins og þegar við vitum að stærð vex um 3% á ári og skrifum fall sem tjáir þetta. En oft er orsakatengsl óþekkt að hluta eða öllu leyti. Það eina sem við höfum þá í höndum eru mælingar, hráar tölur. Þá er reynt að finna fallstæður sem passa við tölurnar, í ferilaðlögun (e. curve-fitting). Stundum er eitthvað vitað um eðli sambandsins en leitað að réttu föstunum (stikum, e. parameters). Til dæmis gætum við vitað að samband tveggja stærða væri línulegt en það sem við finnum út frá gögnunum væri hallatalan. Venjulega eru notaðar tölvur til að framkvæma ferilaðlögun, því útreikningarnir verða fljótt mjög viðamiklir. Hægt er að nota R í þessu skyni en forrit á borð við Desmos og GeoGebra henta betur nemendum í grunn- og framhaldsskólum. Þau bjóða upp á þann möguleika að gefa lista af punktum og finna svo „besta” fallið af tiltekinni gerð fyrir gögnin. Hægt er að velja línulega, annars stigs og \\(n\\)-ta stigs (upp að vissu hámarki) margliður, veldisföll, veldisvísisföll, lograföll, og fleiri gerðir svo sem hornaföll. Í GeoGebru er til dæmis notað inntakið Aðhvarf( &lt;Listi af Punktum&gt;,&lt;Fall&gt; ) eða önnur eins og AðhvarfMargliðu( &lt;Listi af punktum&gt;, &lt;Stig margliðu&gt; ). Skoðið og búið til mynd í stærðfræðiforriti af nokkrum punktum í hnitakerfi (sjá mynd).\n\n\n\n\n\n\nMynd 9.3: Mynd fyrir verkefni: Nokkrir punktar\n\n\n\nGefum okkur að punktarnir á grafinu hafi hnit sem öll eru heilar tölur eða mitt á milli tveggja heilla talna, eins og sýnist á myndinni.\n\nÁn þess að reikna, setjið fram jöfnu línunnar sem þið teljið vera „bestu” línuna. (Hvaða lína lítur út fyrir að vera „nálægt” flestum punktunum?)\nFinnið jöfnu bestu línu gegnum punktana með því að nota stærðfræðiforrit.\nFinnið jöfnu 6. stigs margliðu gegnum punktana.\nHvort fallið teljið þið henta betur fyrir líkan af því ímyndaða fyrirbæri sem gæti verið um að ræða hér?\nEr einhver önnur gerð af falli sem þið teljið henta betur?",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Föll og nokkrar gerðir af líkönum</span>"
+    ]
+  },
+  {
+    "objectID": "K-Foll-likon.html#sec-feriladlogun",
+    "href": "K-Foll-likon.html#sec-feriladlogun",
+    "title": "9  Föll og nokkrar gerðir af líkönum",
+    "section": "9.12 Ferilaðlögun - prinsipp",
+    "text": "9.12 Ferilaðlögun - prinsipp\nÞað er of langt mál að skoða ferilaðlögun af dýpt í þessu námsefni. En það er hægt að nefna nokkur grundvallaratriði. Í verkefni 9.1 var meðal annars skoðað fall sem finnur út meðalfrávik tveggja talna, það er: meðalfjarlægð þeirra frá meðaltali þeirra. Í verkefni 9.2 var líka fjallað um fjarlægð frá einhvers konar meðaltali eða miðju. Ferilaðlögunaraðferðir ganga út á að finna út fallstæðu sem lágmarkar fjarlægð ferils fallsins frá mæligildunum (gögnunum). Byrjum á að hugsa okkur að við höfum fall \\(f(x)\\) sem við viljum athuga hvort passi vel við gögnin. Tökum gagnapunkt \\((a,b)\\) og reiknum mismuninn milli fallgildis fyrir sama \\(x\\)-hnit, og \\(y\\)-hnits gagnapunktsins, \\(|f(a)-b|\\). Reiknum þennan mismun fyrir alla gagnapunktana og leggjum saman. Þá fáum við mælikvarða á það hve vel fallið passar við gögnin. Ef annað fall gefur minni summu, væri það „betra” í þessum skilningi. Af tæknilegum ástæðum er ekki venja að nota þennan mælikvarða. Í staðinn fyrir frávik eru ferningar frávika notaðir, það er að segja frávik í öðru veldi. Með aðferðum stærðfræðigreiningar er svo hægt að reikna út „bestu” fallstæðuna út frá tiltekinni gerð: jöfnu bestu línu, jöfnu bestu annars stigs margliðu, og svo framvegis. Til þess að fá einhverja tilfinningu fyrir þessu er lagt til að skoða Desmos verkefni hér: Þrír punktar. Í verkefninu eru þrír punktar í hnitakerfi, \\((2,3), (5,8), (7,5)\\). Við reynum fyrst að velja góða línu út frá því sem okkur sýnist en svo látum við tölvuna reikna út bestu línuna, sem er sú lína sem lágmarkar ferninga allra frávikanna. Það gæti verið fróðlegt að bera saman frammistöðu línuna sem okkur sýnist best og þeirrar sem tölvan reiknar út.",
+    "crumbs": [
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Föll og nokkrar gerðir af líkönum</span>"
+    ]
+  },
+  {
+    "objectID": "K-Likon-skolar.html",
+    "href": "K-Likon-skolar.html",
+    "title": "10  Líkön í skólum",
+    "section": "",
+    "text": "10.1 Hermilíkön\nTil að greina og hugsa um gerð stærðfræðilíkana höfum við notað okkur myndina um stærðfræðilæsi eins og það var skilgreint í PISA-rammanum 2015 á mynd 1.1.\nEins og þar segir eru til aðrar útfærslur á þessari hringrás, og hér skoðum við eina úr ritinu GAIMME: guidelines for assessment & instruction in mathematical modeling education (Garfunkel og Montgomery 2016).\nÍ grein Elliott og félaga (2022) er byggt á þessu líkani, en áherslan lögð á hringina í miðjudálknum auk greiningarinnar (niðri hægra megin).\nÍ Skala 3B kemur orðið stærðfræðilíkan fyrst fyrir á bls. 24 þar sem segir:\nVið getum velt því fyrir okkur hvort það sé rétt að annars stigs föll komi oft fyrir sem stærðfræðilíkan af margs konar verkefnum úr daglegu lífi og umhverfi. Það er að minnsta kosti satt að það er mögulegt að búa til annars stigs líkan fyrir margs konar hluti, þó að fæstir geri það í daglegu lífi.\nÍ Skala 3B er hvergi skilgreint hvað líkan sé, en það er ein tegund af líkönum tekin sérstaklega fyrir, hermanir, eða hermilíkön. Með því er í þeirri bók átt við að gera áþreifanlegar tilraunir eða tilraunir í tölvu út frá einhverjum aðstæðum til að meta líkur. Hér er dæmi um slíkt áþreifanlegt hermilíkan (bls. 55):\nMælst er til þess að lesendur leysi verkefnið utan tölvu, en síðan má skoða kóða í R sem hermir eftir þessari áþreifanlegu hermun. Hér eru framkvæmdar 10 hermitilraunir en því má breyta og reyna 50 eða miklu fleiri. Þá má athuga hve mikinn fjölda hermitilrauna þarf til þess að útkoman fari að nálgast fræðilegu líkurnar eins og reiknaðar eru í c-lið verkefnisins.",
+    "crumbs": [
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Líkön í skólum</span>"
+    ]
+  },
+  {
+    "objectID": "K-Likon-skolar.html#sec-hermilikon",
+    "href": "K-Likon-skolar.html#sec-hermilikon",
+    "title": "10  Líkön í skólum",
+    "section": "",
+    "text": "Mynd 10.2: Verkefni 5.12 í Skala 3b\n\n\n\n\n\nPlease enable JavaScript to experience the dynamic code cell content on this page.",
+    "crumbs": [
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Líkön í skólum</span>"
+    ]
+  },
+  {
+    "objectID": "K-Likon-skolar.html#sec-skolahopur-atak",
+    "href": "K-Likon-skolar.html#sec-skolahopur-atak",
+    "title": "10  Líkön í skólum",
+    "section": "10.2 Verkefni skólahóps",
+    "text": "10.2 Verkefni skólahóps\nÍ Skala 3B er nemendaverkefni sem hér fer á eftir. Verkefnið er í lok kafla um öfugt hlutfall, þar sem útskýrt er hvað rétt hlutfall og öfugt hlutfall er, með formúlum og sýnidæmum.\nYkkar verkefni er að gera grein fyrir því á hvaða þætti stærðfræðilíkanagerðar nemendaverkefnið reynir og fjalla um möguleika þess í stærðfræðikennslu með áherslu á líkanagerð. Notið hugtökin setja fram – beita – túlka – meta, lárétt stærðfræði og lóðrétt stærðfræði. Ræðið hvort verkefnið henti til að kenna ferlið að búa til stærðfræðilíkan, að nemendur læri tiltekin stærðfræðihugtök, eða að þeir læri að búa til tiltekna gerð af stærðfræðilíkani. Ræðið líka hvaða hlutir skipta máli í því samhengi og hverju væri hægt að breyta ef tilgangurinn væri annar. Til samanburðar má skoða verkefni 2.5.\n\n\n\n\n\n\nSkólahópur aflar sér tekna með átaksverkefnum. Sveitarfélagið hefur fengið þeim verkefni við að tína upp rusl meðfram ánum í landi þess. Verkefnið telst taka 300 klst.\n\nSettu fram fallstæðu sem sýnir fjölda vinnustunda á þátttakanda sem fall af fjölda þátttakenda.\nÚtskýrðu hvers vegna hópstjórinn telur að fjöldi vinnustunda standi í öfugu hlutfalli við fjölda þátttakenda eingöngu á bilinu 10 til 30 þátttakendur.\nTeiknaðu graf fallsins fyrir 10 ≤ x ≤ 30.\nHópstjórinn vill drífa verkefnið af á tólf klukkustundum. Finndu með aflestri af grafinu hve marga þátttakendur hann þarf að útvega.\n\n\n\n\n\n\n\n\nElliott, Rebekah, Megan Brunner, Elyssa Stoddard, og Jenny White. 2022. „Routines for Learning Modeling Practices and Content“. Mathematics Teacher: Learning and Teaching PK-12 115 (1): 36–44. https://doi.org/10.5951/MTLT.2020.0306.\n\n\nGarfunkel, Solomon, og Michelle Montgomery, ritstj. 2016. GAIMME: Guidelines for Assessment & Instruction in Mathematical Modeling Education. SIAM Society for Industrial and Applied Mathematics.",
+    "crumbs": [
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Líkön í skólum</span>"
+    ]
+  },
+  {
+    "objectID": "K-Likon-veruleiki.html",
+    "href": "K-Likon-veruleiki.html",
+    "title": "11  Stærðfræði mótar veruleikann",
+    "section": "",
+    "text": "11.1 Hvernig mótar stærðfræði veruleikann\nStærðfræðilegar skilgreiningar á fyrirbærum hafa úrslitaáhrif á skilning og skynjun okkar á veruleikanum og þær geta líka haft bein áhrif á efnislegan veruleika okkar. Stærðfræði er þannig mótandi afl (e. formatting power of mathematics).\nHugleiðið og ræðið dæmi um fyrirbæri þar sem stærðfræðin mótar skilning eða skynjun okkar á veruleikanum. Veruleikinn getur verið efnislegur, félagslegur, menningarlegur. Reynið að finna dæmi um allt þetta.\nStærðfræði getur líka falið það hvernig heimurinn virkar. Stærðfræðin er stundum falin í skilgreiningum en líka í tækjum okkar, kerfum og ferlum. Stærðfræðin hefur þannig líka lykilhlutverk í framleiðslu sem færir okkur þægindi og bjargræði, en sú framleiðsla hefur einnig slæmar aﬂeiðingar, svo sem loftslagsáhrif. Það má líka líta svo á að stærðfræði feli áhrif loftslagsbreytinga í töﬂur, gröf, reikninga og þar sem þjáning, glötun vistkerfa og ﬂótti fólks frá illbyggilegum svæðum verða ósýnileg eða ekki vel tilfinnanleg.",
+    "crumbs": [
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Stærðfræði mótar veruleikann</span>"
+    ]
+  },
+  {
+    "objectID": "K-Likon-veruleiki.html#sec-stae-motar-spurning",
+    "href": "K-Likon-veruleiki.html#sec-stae-motar-spurning",
+    "title": "11  Stærðfræði mótar veruleikann",
+    "section": "",
+    "text": "ÁbendingAthugasemd\n\n\n\n\n\nMeðalhitastig jarðar, eða öllu heldur, hitafrávik á yfirborði jarðar er stærðfræðilega skilgreind stærð sem fundin er með því að reikna ársmeðaltal hitamælinga á veðurstöðvum yfir alla jörðina:\n\nFyrir hverja veðurstöð er reiknað meðalhitastig yfir valið 30 ára tímabil.\nFyrir hverja stöð er fundið meðalhitastig hvers tiltekins árs.\nÞá er reiknaður mismunur meðalhitastig ársins og langtíma meðalhitastigs (30 ára tímabilsins). Þessi mismunur nefnist hitafrávik (anomaly).\nFrávik hitastigs jarðar hvert tiltekið ár er meðaltal hitafrávika allra veðurstöðvanna.\n\nHitafrávikið er í fréttamiðlum daglega og hefur áhrif á framtíðarsýn okkar og tilfinningar og er aflvaki pólitískra aðgerða.\nVísitala neysluverðs er líka skilgreind sem eins konar meðaltal, vegið meðaltal (út frá vægi útgjaldaliða) af verði á vörum og þjónustu. Hún er notuð daglega í fréttamiðlum og hefur áhrif á hugmyndir fólks um það hvernig „hagkerfið“ gangi auk þess sem afborganir verðtryggðra lána breytast í hlutfalli við breytingu á vísitölu neysluverðs. Deilt er um það hvort breyta eigi skilgreiningu og/eða notkun þessarar útreiknuðu tölu.\nSem dæmi um áhrif á efnislegan veruleika mætti nefna vinnumatskerfi ýmiskonar og kosningareglur.",
+    "crumbs": [
+      "<span class='chapter-number'>11</span>  <span class='chapter-title'>Stærðfræði mótar veruleikann</span>"
+    ]
+  },
+  {
+    "objectID": "K-Staerri-verkefni.html",
+    "href": "K-Staerri-verkefni.html",
+    "title": "12  Líkön um loftslagsbreytingar",
+    "section": "",
+    "text": "12.1 Hitastig á jörðinni\nÍ þessum kafla eru verkefni út frá raunverulegum gögnum.\nÁ eftirfarandi grafi (punktariti) má sjá meðalhitafrávik á jörðinni frá meðalhitastigi yfir árin 1951–1980. Hitafrávik 0° eitthvert ár myndi þýða að meðalhitastig jarðar það ár væri jafnt meðalhitastigi áranna 1951-1980.",
+    "crumbs": [
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Líkön um loftslagsbreytingar</span>"
+    ]
+  },
+  {
+    "objectID": "K-Staerri-verkefni.html#sec-hitastig",
+    "href": "K-Staerri-verkefni.html#sec-hitastig",
+    "title": "12  Líkön um loftslagsbreytingar",
+    "section": "",
+    "text": "Please enable JavaScript to experience the dynamic code cell content on this page.\n\nVeldu tvö tímabil á punktaritinu sem þú myndir lýsa á ólíkan hátt. Útskýrðu út frá því sem þú sér. Ef mögulegt er: berið saman við val og skýringar annarra nemenda.\nHvernig lýsum við þessu punktariti? Hvað ef við notum hugtak eins og breytingarhraði?",
+    "crumbs": [
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Líkön um loftslagsbreytingar</span>"
+    ]
+  },
+  {
+    "objectID": "K-Staerri-verkefni.html#sec-hitastiglinnulegt",
+    "href": "K-Staerri-verkefni.html#sec-hitastiglinnulegt",
+    "title": "12  Líkön um loftslagsbreytingar",
+    "section": "12.2 Línulegt",
+    "text": "12.2 Línulegt\nVið getum beðið forrit eins og GeoGebru, Desmos, Excel og fleiri að reikna út jöfnu bestu línu gegnum punktana út frá þeirri leið að lágmarka ferninga allra frávika, sjá kafla 9.12. Hér sjáum við jöfnuna og línuna sem R bjó til út frá gögnunum:\n\nPlease enable JavaScript to experience the dynamic code cell content on this page.\nHér eru sömu hrágögn sýnd sem punktarit í Desmos. Lesendur geta smellt í neðra hægra hornið á „edit graph on desmos“. Í Desmos er svo hægt að framkalla jöfnu bestu línu með því að smella á táknið vinstra megin við listann (í 4. línu).\n\n\n\nHver er breytingarhraði línulega líkansins? Það er að segja um hve mikið breytist hitastigið á ári?\nEr þetta gott líkan? Gefur það gagnlegar upplýsingar og spár? Útskýrið.\nFinndu tímabil þar sem línan er ofan við flesta mælipunktana og annað þar sem hún er neðan við flesta þeirra. Hvað segir þetta okkur um líkanið?\nTeiknið líkan úr tveimur beinum línustrikum, sem skiptast út frá tímabilum. Rökstyðjið valið út frá gögnunum og nefndu eitthvað sem nýja líkanið lýsir betur og eitthvað sem það nær enn ekki að lýsa nógu vel.",
+    "crumbs": [
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Líkön um loftslagsbreytingar</span>"
+    ]
+  },
+  {
+    "objectID": "K-Staerri-verkefni.html#sec-annarsstigs-hita",
+    "href": "K-Staerri-verkefni.html#sec-annarsstigs-hita",
+    "title": "12  Líkön um loftslagsbreytingar",
+    "section": "12.3 Annars stigs aðhvarf",
+    "text": "12.3 Annars stigs aðhvarf\n\nPlease enable JavaScript to experience the dynamic code cell content on this page.\n\nHvar er hitafrávikið lægst í hitastigum samkvæmt annars stigs líkaninu? Styðja punktarnir í grennd við lágmarkið þá túlkun að langtímaþróunin hafi snúist þar við?\nTeiknið annan feril sem er nær láréttur í upphafi og hækkar síðan án þess að lækka fyrst. Berðu ferlana saman: Hvaða hluta gagnanna lýsir hvor ferill betur?",
+    "crumbs": [
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Líkön um loftslagsbreytingar</span>"
+    ]
+  },
+  {
+    "objectID": "K-Staerri-verkefni.html#sec-hitastig-visis",
+    "href": "K-Staerri-verkefni.html#sec-hitastig-visis",
+    "title": "12  Líkön um loftslagsbreytingar",
+    "section": "12.4 Vísisfall",
+    "text": "12.4 Vísisfall\nVið getum einnig beðið forritin að reikna út jöfnu bestu aðhæfingar vísisfalls að gögnunum, það er fall af gerðinni \\(f(t)=c + a \\exp(bt)\\). Hér sjáum við jöfnuna og grafið sem R bjó til út frá gögnunum:\n\nPlease enable JavaScript to experience the dynamic code cell content on this page.\n\nNotaðu líkönin þrjú til að reikna spáð hitafrávik 25 árum eftir síðasta mæliár. Hversu ólíkar eru spárnar? Hvaða líkani (ef nokkru) treystirðu best? Hvað vantar í líkönin eða gögnin til að þú treystir þeim?\nTaktu síðustu 15 mæliárin burt og gerðu sambærileg líkön án þeirra ára.\nÁður en þið prófið líkönin ákveðið þið hvernig þið munið bera spárnar saman. Skiptir meira máli að spáin sé yfirleitt nálægt mælingunum eða að hún sé aldrei langt frá mælingum? Veljið viðmið og notið sama viðmið fyrir öll þrjú líkönin. Hvaða líkan spáir betur fyrir þróun síðustu 15 ára? Berðu niðurstöðuna saman við það sem þú hefðir valið með því einu að horfa á gröfin.\nMyndir þú velja sama líkan til að lýsa því sem hefur þegar gerst og til að spá fyrir um það sem gæti gerst? Veldu líkan fyrir hvort verk, rökstyddu valið og nefndu einn fyrirvara sem ætti að fylgja því.\nSegjum að við viljum kanna hvaða áhrif minni losun gæti haft á hitastig eftir 25 ár. Duga okkar líkön til þess? Útskýrið.\n\nNú höfum við lagað nokkrar tegundir ferla að sömu gögnum. Við notuðum aðeins ártöl og hitafrávik til að ákvarða stuðla ferlanna. Við notuðum engar kenningar eða eðlisfræðilögmál um orsakir hitabreytinganna. Okkar ferlar lýsa mynstri í gögnunum án þess að skýra hvers vegna mynstrið er eins og það er. Þegar IPCC útbýr líkön sín og spár er byggt á eðlisfræðilegum loftslagslíkönum auk ferilaðlögunar, en auk þess er spáð fyrir um ólíkar sviðsmyndir eftir því hvernig útblástur gróðurhúsalofttegunda kann að þróast.",
+    "crumbs": [
+      "<span class='chapter-number'>12</span>  <span class='chapter-title'>Líkön um loftslagsbreytingar</span>"
+    ]
+  },
+  {
+    "objectID": "K-Aukaverkefni.html",
+    "href": "K-Aukaverkefni.html",
+    "title": "13  Aukaverkefni",
+    "section": "",
+    "text": "13.1 Sveinn ekur bíl á jöfnum hraða\nÍ Skala 2A er nemendaverkefni sem hér fer á eftir. Ykkar verkefni er að gera grein fyrir því á hvaða þætti stærðfræðilíkanagerðar nemendaverkefnið reynir og fjalla um möguleika þess í stærðfræðikennslu með áherslu á líkanagerð. Óskað er eftir því að þið notið hugtökin setja fram – beita – túlka – meta, lárétt stærðfræði og lóðrétt stærðfræði og að þið ræðið hvort verkefnið geti nýst til að kenna ferlið að búa til stærðfræðilíkan, að nemendur læri tiltekin stærðfræðihugtök, eða að þeir læri að búa til tiltekna gerð af stærðfræðilíkani.",
+    "crumbs": [
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Aukaverkefni</span>"
+    ]
+  },
+  {
+    "objectID": "K-Aukaverkefni.html#sec-sveinn-ekur",
+    "href": "K-Aukaverkefni.html#sec-sveinn-ekur",
+    "title": "13  Aukaverkefni",
+    "section": "",
+    "text": "Sveinn ekur bíl á jöfnum hraða, 60 km/klst. Láttu \\(v\\) tákna vegalengdina sem hann hefur ekið á \\(k\\) klukkustundum.\n\nGerðu töflu sem sýnir hve langt Sveinn hefur ekið eftir 2, 4 og 6 klukkustundir.\nÚtskýrðu hvers vegna \\(v\\) og \\(k\\) eru hlutfallsstærðir.\nSkrifaðu fallið \\(v\\) sem fall af \\(k\\).\nDag nokkurn ók Sveinn \\(k\\) klukkustundir á hraðanum \\(h\\) km/klst. Daginn eftir ók hann tvöfalt lengur með sama hraða. Hversu miklu lengra kemst hann á öðrum degi?",
+    "crumbs": [
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Aukaverkefni</span>"
+    ]
+  },
+  {
+    "objectID": "K-Aukaverkefni.html#sec-enn-skritnari",
+    "href": "K-Aukaverkefni.html#sec-enn-skritnari",
+    "title": "13  Aukaverkefni",
+    "section": "13.2 Enn skrítnari teningar",
+    "text": "13.2 Enn skrítnari teningar\nVið ætlum að búa til þrjá ólíka teninga sem við köllum \\(A, B\\) og \\(C\\). Þeir eiga að hafa eftirfarandi eiginleika:\n\nTölurnar á hliðunum eiga að vera heilar tölur á bilinu 1–6.\nÞað má sleppa sumum tölum og endurtaka tölur.\n\\(A\\) er líklegra til að vinna \\(B\\) í sérhverju kasti.\n\\(B\\) er líklegra til að vinna \\(C\\) í sérhverju kasti.\n\\(C\\) er líklegra til að vinna \\(A\\) í sérhverju kasti.\n\nFinnið upp svona teninga. Finnið út líkindi þess að einn teningur vinni annan, um allar viðureignir. Er hægt að búa til sett af þremur svona teningum þannig að líkindin séu öll jöfn á eftirfarandi: \\(A\\) vinnur \\(B\\), \\(B\\) vinnur \\(C\\), og \\(C\\) vinnur \\(A\\).",
+    "crumbs": [
+      "<span class='chapter-number'>13</span>  <span class='chapter-title'>Aukaverkefni</span>"
+    ]
+  },
+  {
+    "objectID": "references.html",
+    "href": "references.html",
+    "title": "Heimildir",
+    "section": "",
+    "text": "Batanero, Carmen, Ernesto Sanchez, and Graham A. Jones. 2013.\n“What Is the Nature of High School\nStudents’ Conceptions and Misconceptions About\nProbability?” In Exploring Probability in School:\nChallenges for Teaching and Learning. Kluwer Academic\nPublishers.\n\n\nBurkhardt, Hugh, Daniel Pead, and Kaye Stacey. 2024. Learning and\nTeaching for Mathematical Literacy: Making Mathematics\nUseful for Everyone. Routledge.\n\n\nElliott, Rebekah, Megan Brunner, Elyssa Stoddard, and Jenny White. 2022.\n“Routines for Learning Modeling Practices and\nContent.” Mathematics Teacher: Learning and\nTeaching PK-12 115 (1): 36–44. https://doi.org/10.5951/MTLT.2020.0306.\n\n\nFrancome, Tom, and Dave Hewitt. 2017. Practising\nMathematics: Developing the Mathematician as\nWell as the Mathematics. Association of Teachers of Mathematics.\n\n\nGage, Jenny, and D. J. Spiegelhalter. 2016. Teaching\nProbability. Cambridge Mathematics. Cambridge University Press.\n\n\nGarfunkel, Solomon, and Michelle Montgomery, eds. 2016.\nGAIMME: Guidelines for Assessment & Instruction in\nMathematical Modeling Education. SIAM Society for Industrial\nand Applied Mathematics.\n\n\nGerstenschlager, Natasha E, and Jeremy F Strayer. 2019. “Number\nTalks for Statistics and\nProbability.” Mathematics Teaching in the Middle\nSchool 24 (6): 362–68.\n\n\nGrimmett, Geoffrey, and D. J. A. Welsh. 2014. Probability: An\nIntroduction. Second edition. Oxford University.\n\n\nLai, Kevin, Julio Cabrera, Jonathan M. Vitale, Jacquie Madhok, Robert\nTinker, and Marcia C. Linn. 2016. “Measuring Graph\nComprehension, Critique, and\nConstruction in Science.” Journal\nof Science Education and Technology 25 (4): 665–81. https://doi.org/10.1007/s10956-016-9621-9.\n\n\nSedlmeier, Peter, and Gerd Gigerenzer. 2001. “Teaching\nBayesian Reasoning in Less Than Two\nHours.” Journal of Experimental Psychology:\nGeneral 130 (3): 380–400.\n\n\nSigurður Pálsson. 2016. Ljóð muna rödd. JPV\nútgáfa.\n\n\nSwan, Malcolm. 2008. “A Designer Speaks:\nDesigning a Multiple Representation Learning\nExperience in Secondary Algebra.”\nEducational Designer 1 (1).\n\n\nSwan, M., J. Pitts, R. Fraser, and H. Burkhardt. 1985. The Language\nof Functions and Graphs: An Examination Module for Secondary\nSchools. Joint Matriculation Board and Shell Centre for\nMathematical Education.",
+    "crumbs": [
+      "Heimildir"
+    ]
+  }
+]
