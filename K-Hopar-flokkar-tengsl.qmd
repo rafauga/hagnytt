@@ -1,0 +1,448 @@
+# Hópar, flokkar og tengsl {#hopar-flokkar-tengsl}
+
+Efni þessa kafla er einkum eftirfarandi: 
+
+* Hvernig við höldum utan um og setjum fram gögn þar sem einhver strúktúr er í gögnunum: yfir- og undirflokkar, flokkar sem skarast og einindi (gagnaeiningar ) sem tengjast (eða tengjast ekki) innbyrðis. Þetta tilheyrir þá örinni *setja fram* í hringrás stærðfræðilæsis (sjá [-@fig-PISA-hringur]).
+
+* Hvernig við reiknum út og drögum ályktanir um gögnin og um fjölda í ýmsum undir- og yfiflokkum. Þetta tilheyrir þá örvunum *beita* og *túlka* í hringrás stærðfræðilæsis, og stundum er mögulegt að koma inn á að *meta* líka. 
+
+* Möguleikar í kennslu út frá ofangreindum atriðum og í ljósi líkanagerðar. 
+
+## Samtala hópa {#sec-samtala}
+
+Hugsum okkur að stjórnmálamaður segi eftirfarandi:
+
+> Fjöldi atvinnulausra er 12000, en fjöldi fólks undir fátæktarmörkum er 7000. Samtals eru þetta 19000 manns.
+
+(a) Er þetta örugglega satt? Ef þetta er ekki nauðsynlega satt -- hvað gæti verið satt?
+
+(b) Greinið lausn ykkar út frá líkaninu *Setja fram-Beita-Túlka-Meta*. Hvað gerið þið í hverjum fasa?
+
+(c) Útskýrið um hvað þetta verkefni er almennt. Hvers konar „raunverulegar aðstæður“ er um að ræða, og hvernig framsetningar varpa ljósi á þær? Hér má nota öll þau stærðfræðihugtök og rithátt sem þið þekkið.
+
+## Epli af ýmsum toga {#sec-epli}
+
+Hugsum okkur að í tunnu séu 500 epli. Af þeim eru 25 mygluð og 20 maðkétin, en önnur í lagi.
+
+(a) Ef ekkert epli er hvorutveggja myglað og maðkétið, hvað eru þá mörg ónýt epli?
+
+(b) Hvað gætu í mesta lagi verið mörg ónýt epli í tunnunni og hvað gætu í minnsta lagi verið mörg ónýt epli í tunnunni?
+
+(c) Ef 7 epli eru bæði mygluð og maðkétin, hvað eru þá mörg ónýt epli?
+
+(d) Ef upphaflegur fjöldi epla er óþekktur, köllum hann U, fjöldi myglaðra epla er a og fjöldi maðkétinna epla er b, og fjöldi epla sem eru bæði mygluð og maðkétin er c, hver mörg epli eru ónýt? (Svarið með algebrulegri stæðu).
+
+## Mengi í kennslubókum {#sec-mengi-skala}
+
+Í kennslubókum fyrir grunn- og framhaldsskóla eru mengi yfirleitt skilgreind eða útskýrð sem hópur eða safn af hlutum. Lögð er áhersla á að safnið sé *vel skilgreint*, sem þýðir hér að um hvaða hlut sem er sé hægt að segja hvort hann sé stak í menginu. Þá eru skilgreind hugtök eins og **sammengi**, **sniðmengi**, **fyllimengi** og stundum **útkomumengi** eða **grunnmengi**. Þetta efni er oft kynnt bæði í grunnskóla og svo aftur í framhaldsskóla og þá stundum á formlegri hátt með nákvæmari skilgreiningum og meira táknmáli. Forðast ber að leggja of mikla áherslu á notkun táknmáls fyrir nemendur á þessum stigum.
+
+Í Skala 2B er kafli um mengi á eftir kafla um talningar og líkur. 
+
+[![Blaðsíða úr Skala 2B](images/Skali_2b_bls.94.png)](https://vefir.mms.is/flettibaekur/namsefni/skali2bnem/?p=96){fig-align="center" width="30%"}
+
+Lesið blaðsíður 91-97 í Skala 2B (hægt er að smella á myndina). 
+
+Í Skala er ekkert tákn kynnt eða notað um fjöldatölu mengis (hve mörg stök eru í menginu). Það fer reyndar eftir því hvaða bók þið skoðið hvernig fjöldatala mengis $A$ er táknuð. Hér eftir notum við táknið $|A|$ en stundum eru notuð tákn eins og $\#A$ eða $n(A)$. 
+
+(a) Finnið verkefni á blaðsíðum 91-97 í Skala 2B þar sem þið getið bætt við spurningu til að fá nemendur til þess að alhæfa og finna almenna reglu um tengsl fjölda staka í sammengi tveggja mengja við fjölda staka í hvoru mengi fyrir sig og sniðmenginu. Með öðrum orðum: búið til jöfnu sem tengir saman 
+
+    $|A \cup B|$, $|A|$, $|B|$, og $|A \cap B|$. 
+
+(b) Við táknum hér mengjamismun $A$ og $B$ með $A-B$, það eru þau stök sem eru í $A$ en ekki í $B$ (hugsum okkur að við hendum út úr $A$ öllum stökum sem tilheyra $B$.) Athugið og segið hvort eftirfarandi jafna er alltaf sönn, stundum sönn eða aldrei sönn: 
+
+    $|S-(A\cup B)|=|S|-|A|-|B|$.
+
+    Rökstyðjið og útskýrið. Finnið svo verkefni í Skala þar sem nemendur myndu fást við þessa jöfnu án þess að táknin fyrir fjöldatölu eða mengjamismun komi neitt við sögu.
+
+## Og, ekki, og eða, eða hvorki né og hvorugt {#sec-og-ekki}
+
+Hugsum okkur tvö einkenni. Til að hafa eitthvað til að hugsa um skulum við taka þessi tvö einkenni fólks:
+
+1.  Að vera dökkhært
+
+2.  Að vera með brún augu
+
+Hér er spurningin: hvaða ólíku afmörkuðu hópa er hægt að aðgreina á grundvelli þessara tveggja einkenna? Einn hópur er til dæmis hópur dökkhærðra og annar hópur er „dökkhærð en ekki með brún augu“ og þriðji hópurinn inniheldur fólk sem fellur undir „dökkhært eða brúneygt en ekki hvorutveggja“. Athugið vel að hóparnir geta skarast þó að þeir séu ekki eins. 
+
+Næsta spurning er: hvaða ólíku afmarkaða hópa væri hægt að aðgreina út frá *þremur* einkennum (er hægt að sýna hópana einhvern veginn sýnilega) og hve margir eru þeir? Hvað með fjögur, fimm eða sex einkenni, og svo framvegis?
+
+::: {.callout-tip title="Athugasemd" collapse="true"}
+
+Upphaflegu einkennin eru tvö. Til að einfalda textann nefnum við hóp dökkhærðra $A$ og hóp brúneygra $B$. Hver einstaklingur lendir í nákvæmlega einum af þeim hópum sem fást með að spyrja tveggja spurninga sem hvor hefur tvö svör (já eða nei): „tilheyrir hann $A$?“ og „tilheyrir hann $B$?“. Þar með er fjöldi þessara „frummengja“ jafn $2 \cdot 2 = 4$. Svo getum við sett saman flóknari hópa með því að búa til lista með fjórum hólfum (eitt fyrir hvert frummengi) og sett svo „já“ í hvert hólf fyrir svæði sem á að vera með, en „nei“ annars. Þetta eru þá fjögur hólf með tveimur möguleikum í hverju, alls $2\cdot 2\cdot 2\cdot 2 = 16$ ólíkir listar. Hér kemur hálfur listinn; við notum táknið $\lnot A$ til að tákna „ekki í $A$“.
+
+::: {.center-table-70}
+
++------------+------------------+-------------------------+------------------------+
+| $A$ og $B$ | $\lnot A$ og $B$ |    $A$ og $\lnot B$     | $\lnot A$ og $\lnot B$ |
++============+==================+=========================+========================+
+| Já         | Já               | Já                      | Já                     |
++------------+------------------+-------------------------+------------------------+
+| Já         | Já               | Já                      | Nei                    |
++------------+------------------+-------------------------+------------------------+
+| Já         | Já               | Nei                     | Já                     |
++------------+------------------+-------------------------+------------------------+
+| Já         | Já               | Nei                     | Nei                    |
++------------+------------------+-------------------------+------------------------+
+| Já         | Nei              | Já                      | Já                     |
++------------+------------------+-------------------------+------------------------+
+| Já         | Nei              | Já                      | Nei                    |
++------------+------------------+-------------------------+------------------------+
+| Já         | Nei              | Nei                     | Já                     |
++------------+------------------+-------------------------+------------------------+
+| Já         | Nei              | Nei                     | Nei                    |
++------------+------------------+-------------------------+------------------------+
+
+: Helmingur möguleika á já-nei röðum í fjórum sætum {#tbl-ab-mengjamyndun}
+
+:::
+
+Við getum líka skoðað framsetningu með Vennmyndum. Við skyggjum svæðin sem eru með hverju sinni. 
+
+![Allir hópar á Vennmyndum](images/VennmyndirAB){#fig-allarvenn width="90%"}
+
+Við sjáum að það eru sextán ólíkar myndir. Á Vennmyndinni eru einmitt fjögur sundurlæg svæði, eins konar frummengi sem við getum svo notað til að setja saman hópa. Það getur verið gott verkefni fyrir nemendur í grunn- eða framhaldsskóla að segja til um hve margar ólíkar Vennmyndir sé hægt að búa til með tveimur mengjum. 
+
+Með sambærilegum hætti má rökstyðja að fjöldi svæða fyrir þrjú einkenni sé $2^8 = 256$, og almennt sé fjöldinn fyrir $n$ mengi jafn $2^{2^n}$. Þessi tala vex mjög hratt þegar $n$ hækkar, svo ef mengin eru til dæmis orðin sex er fjöldinn, $2^{2^6}=2^{64}$, orðinn meiri en mannfjöldi á jörðinni margfaldaður með milljarði. Ef við athugum sex eiginleika eða einkenni fólks með breytu sem tekur tvö gildi (til dæmis já eða nei) þá munu langflest af þessum mengjum verða tóm!
+
+:::
+
+## Tengslanet {#sec-fyrstanet}
+
+Anna er vinur Bjarna, Dóru og Einars. Bjarni er vinur Clöru. Clara er vinur Dóru og Finns. Finnur er vinur Einars. Dóra er vinur Einars og Finns.
+
+(a) Hver á flesta vini?
+
+(b) Hve mörg vináttutengsl eru í þessu tengslaneti? Önnur leið til að orða spurninguna væri: hvað eru mörg vinapör?
+
+(c) Ein forsenda dæmisins er hugsuð þannig: ef $A$ er vinur $B$ þá er $B$ sjálfkrafa vinur $A$. Það er líka hægt að gera ráð fyrir að svo sé ekki, en þá er dæmið bara öðruvísi. Eru fleiri óorðaðar forsendur í dæminu?
+
+(d) Finnið að minnsta kosti tvær ólíkar leiðir til að **setja fram** verkefnið (aðstæðurnar).
+
+(e) Kannið hvort eftirfarandi fullyrðing er sönn um þetta tengslanet „Að meðaltali eiga vinir þínir fleiri vini en þú“.
+
+(f) (Krefjandi áskorun) Sýnið fram á að niðurstaða ykkar í síðasta lið á við um öll tengslanet.
+
+::: {.callout-tip title="Athugasemd" collapse="true"}
+
+Hér eru nokkrar framsetningar á tengslanetinu sem nemendur hafa gert.
+
+<style>
+#fig-tengslanet-1 figcaption {
+  text-align: center;
+}
+</style>
+
+![Nokkrar framsetningar á sama tengslaneti](images/tengslanet.png){fig-align="center" width="80%" #fig-tengslanet-1}
+
+Hægt er að rannsaka áhugaverða spurningu: er líklegt að hver einstaklingur eigi færri vinir en vinir sínir? Það er hægt að reikna út, fyrir hvern einstakling, fjölda vina einstaklingsins, en líka hvað vinir þess einstaklings eiga marga vini að meðaltali. Til dæmis: Í þessu neti á Bjarni 2 vini. Vinir Bjarna eiga samtals 6 vini, svo þeir eiga að meðaltali 6/2 = 3 vini. Svo Bjarni á færri vini en vinir hans eiga að meðaltali. Sama gildir um Einar (hann á 3 vini en meðalfjöldi vina hans er 3 og 1/3) og Finn. Ef ég hef slegið rétt inn í mína reiknivél er meðalfjöldi vina í netinu 3, en meðalfjöldi meðalfjölda vina er um 3,1. Sem leiðir til þeirrar áhugaverðu staðreyndar að um hvern einstakling má segja: það er líklegra en ekki að vinir þínir eigi að meðaltali fleiri vini en þú. Spurningin er þá hvort þetta gildir um öll net. 
+
+Í raun og veru er tilgangurinn með þessu verkefni ekki að sýna fram á neina reglu heldur að kynna hugtakið net og framsetningar þess til þess að geta gert líkön af tengslum (þar sem um ræðir endanlegan fjölda af hlutum sem geta tengst). 
+
+Ein af framsetningum nemenda á neti samsvarar í raun tæknilegu hugtaki: *hnútafylki* nets. Til að sýna hvað það er, setjum við fram vinanetið með hnútafylki (A stendur fyrir Anna og svo framvegis).
+
+$$
+\begin{array}{c|ccccc}
+  & A & B & C & D & E \\
+\hline
+A & 0 & 1 & 1 & 0 & 0 \\
+B & 1 & 0 & 1 & 1 & 0 \\
+C & 1 & 1 & 0 & 0 & 1 \\
+D & 0 & 1 & 0 & 0 & 0 \\
+E & 0 & 0 & 1 & 0 & 0
+\end{array}
+$$
+
+:::
+
+## Einkennaflækja {#sec-einkenni}
+
+Anna 18 ára, 170 sm á hæð og með bílpróf. Bjarni og Dóra eru líka með bílpróf, en þau eru 19 ára. Clara og Einar eru ekki með bílpróf, en þau eru 17 ára. Bjarni er 188 sm á hæð, Einar er 173 sm hár, en Dóra og Clara eru báðar 168 sm á hæð. Finnur er 17 ára með bílpróf og 176 sm á hæð. Finnið einhverja heppilega leið til þess að setja fram og skrá þessar upplýsingar, svo að hægt sé að svara spurningum eins og eftirfarandi:
+
+- Er eftirfarandi fullyrðing sönn um þennan vinahóp? „Þau sem eru yfir 180 sm á hæð eru öll með bílpróf?“
+
+- Hver eru 17 ára eða eldri og ekki með bílpróf?
+
+- Ef við veljum einhvern úr hópnum af handahófi, hve líklegt er að viðkomandi verði yngri en 18 ára og hærri en 175 sm?
+
+## Einkennaflækja og vinnsla í tölvu í R {#sec-einkenni-R}
+
+Nú skoðum við verkefni [-@sec-einkenni] aftur en lærum í leiðinni aðeins á tölfræðiforritið R. Það eru margar leiðir til þess að keyra R forrit og vefleit mun leiða í ljós einhverja sem hentar. Ein leið er að hala niður R forritinu sjálfu og nota *R Studio*. Í þessum köflum er reynt að sýna dæmi um notkun R þar sem úttak úr R sést líka og stundum gagnvirkt, þannig að lesendur geta breytt atriðum áður en skipanir eru keyrðar.
+
+```{webr-r}
+#| autorun: false
+    tafla <- data.frame(
+Nafn = c("Anna", "Bjarni", "Dora", "Clara", "Einar", "Finnur"),
+Aldur = c(18, 19, 19, 17, 17, 17),
+Haed_cm = c(170, 188, 168, 168, 173, 176),
+Bilprof = c(TRUE, TRUE, TRUE, FALSE, FALSE, TRUE)
+) 
+print(tafla)
+```
+
+Þessi R-bútur ætti að búa til töflu (sem fær nafnið *tafla*) þar sem upplýsingar eru skráðar eins og í fyrra verkefni. Eftir að við höfum búið til töfluna getum við beðið um þær línur í töflunni þar sem aldurinn er minni en 18 ár og hæðin er yfir 171 cm:
+
+```{webr-r}
+#| autorun: false
+tafla[tafla$Aldur < 18 & tafla$Haed_cm > 171, ]
+```
+
+Þið ættuð nú að hafa fengið tvær línur sem sýna ykkur þá einstaklinga sem uppfylla skilyrðin „yngri en 18 ára og hærri en 171 cm á hæð“. Athugið að síðasta komman innan hornklofanna er nauðsynleg (táknar að sýna eigi alla dálka). Notið tilbrigði við þessa skipun til að láta tölvuna svara eftirfarandi spurningum en athugið að í R skrifum við `tafla$Aldur` til að vísa í tiltekin dálk töflunnar (taflan heitir *tafla* og dálkurinn heitir *Aldur*), og 
+
+* `A == B` til að athuga hvort $A = B$.
+* `A <= B` til að athuga hvort $A \leq B$.
+* `A >= B` til að athuga hvort $A \geq B$.
+* `P & Q` til að athuga hvort $P$ og $Q$ séu bæði sönn skilyrði.
+* `P | Q` til að athuga hvort $P$ eða $Q$ (eða bæði) séu sönn skilyrði.
+
+(a) Er eftirfarandi fullyrðing sönn um þennan vinahóp? „Þau sem eru yfir 180 sm á hæð eru öll með bílpróf.“
+
+(b) Hver eru 17 ára eða eldri og ekki með bílpróf?
+
+(c) Ef við veljum einhvern úr hópnum af handahófi, hve líklegt er að viðkomandi verði yngri en 18 ára og hærri en 175 sm?
+
+## Veðrið að morgni og eftir hádegi {#sec-vedurtafla}
+
+Ég skráði hvort það væri sól (S) eða rigning (R) bæði að morgni (M) og eftir hádegi (E) í 25 daga í júní. Í þessum einfaldaða veruleika var alltaf annaðhvort rigning eða sól. Hér er mín skráning:
+
+|   | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 |
+|----|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+| **M** | S | R | S | R | S | R | S | R | S | S | R | R | R | R | S | R | R | R | S | R | R | R | S | R | S |
+| **E** | R | S | S | S | S | R | S | S | R | S | S | S | S | R | S | R | R | S | S | R | R | S | R | R | R |
+
+: Gagnasafn um veðurathuganir að morgni og seinnipartinn {#tbl-vedur-me}
+
+(a) Með skráningunni hef ég búið til eina mögulega framsetningu á gögnunum. Hvaða aðrar framsetningar koma til greina til þess að fá yfirsýn eða skilning á þessum gögnum? (Ekki leita á netinu, að minnsta kosti ekki fyrr en þið hafið brotið heilann og fundið tvær eða þrjár leiðir).
+
+(b) Hvaða framsetningar eru gagnlegar til að svara spurningu eins og: „hve marga daga var sól að morgni en rigning að kvöldi“ og „hve marga daga var bæði rigning og sól“? Hvaða fleiri spurninga gætum við spurt (og kannski svarað)?
+
+Fyrirmynd verkefnisins er í bók @gage2016 [bls. 11-22].
+
+::: {.callout-tip title="Athugasemd" collapse="true"}
+
+Hér koma nokkrar framsetningar á gögnunum. Fyrst dæmi um krosstöflu. 
+
+::: {.center-table}
+
++--------------+-----------+-----------+-----------+
+|              | Morgunn               |           |
++--------------+-----------+-----------+-----------+
+| Eftir hádegi | Sól       | Regn      |**Samtals**|
++==============+===========+===========+===========+
+| Sól          | 6         | 9         | **9**     |
++--------------+-----------+-----------+-----------+
+| Regn         | 4         | 6         | **16**    |
++--------------+-----------+-----------+-----------+
+| **Samtals**  | **10**    | **15**    | **25**    |
++--------------+-----------+-----------+-----------+
+
+: Krosstafla (2x2) {#tbl-taflasolregn}
+:::
+
+Þá teiknum við dæmi um tíðnitré en það er hægt að teikna þau á fleiri vegu. (Á hve marga vegu?) 
+
+<style>
+#fig-vedur figcaption {
+  text-align: center;
+}
+</style>
+
+```{dot}
+//| fig-cap: "Tíðnitré"
+//| fig-align: center
+//| label: fig-vedur
+//| fig-width: 4
+//| fig-height: 3.5
+
+digraph {
+  graph [
+    rankdir = LR,
+    bgcolor = "transparent",
+    nodesep = 0.15,
+    ranksep = 0.5
+  ]
+
+  node [
+    shape = plaintext,
+    fontname = "Arial",
+    fontsize = 9
+  ]
+
+  edge [
+    fontname = "Arial",
+    fontsize = 7,
+    color = "#355C8A",
+    fontcolor = "#355C8A",
+    arrowsize = 0.4
+  ]
+
+  upphaf [label = "25"]
+  m10 [label = "10"]
+  m15 [label = "15"]
+  s6  [label = "6"]
+  s4  [label = "4"]
+  s9  [label = "9"]
+  s6b [label = "6"]
+
+  upphaf -> m10 [label = "S"]
+  upphaf -> m15 [label = "R"]
+
+  m10 -> s6 [label = "S"]
+  m10 -> s4 [label = "R"]
+
+  m15 -> s9  [label = "S"]
+  m15 -> s6b [label = "R"]
+
+  morgunn  [label = "Morgunn", fontcolor = "#355C8A"]
+  siddegis [label = "Eftir hádegi", fontcolor = "#355C8A"]
+
+  {rank = same; morgunn; m10; m15}
+  {rank = same; siddegis; s6; s4; s9; s6b}
+
+  morgunn -> m10  [style = invis]
+  siddegis -> s6  [style = invis]
+}
+```
+
+Að lokum sýnum við tvö dæmi um Vennmyndir en þær er líka hægt að gera á fleiri vegu.  
+
+<style>
+#fig-vennsolregn figcaption {
+  text-align: center;
+}
+</style>
+
+```{r}
+#| echo: false
+#| label: fig-vennsolregn
+#| fig-width: 9
+#| fig-height: 3.2
+#| fig-cap: "Tvær mismunandi Vennmyndir með sömu upplýsingum"
+#| fig-align: center
+
+venn <- function(vinstri, haegri, tolur) {
+  plot.new()
+  plot.window(xlim = c(0, 6), ylim = c(0, 4), asp = 1)
+
+  rect(0.1, 0.1, 5.9, 3.9, border = "grey50")
+
+  symbols(
+    x = c(2.1, 3.9), y = c(2, 2),
+    circles = c(1.45, 1.45),
+    inches = FALSE, add = TRUE,
+    fg = "#355C8A"
+  )
+
+  text(c(1.65, 4.35), c(2.65, 2.65),
+       labels = c(vinstri, haegri), cex = 0.9)
+
+  # Röð: aðeins vinstra, sniðmengi, aðeins hægra, utan beggja
+  text(c(1.35, 3, 4.65, 5.55),
+       c(1.65, 1.65, 1.65, 0.55),
+       labels = tolur)
+}
+
+par(mfrow = c(1, 2), mar = c(0, 0, 0, 0))
+
+venn("Rigning\num morgun", "Sól\neftir hádegi",
+     c(6, 9, 6, 4))
+
+venn("Sól\neftir hádegi", "Sól\num morgun",
+     c(9, 6, 4, 6))
+```
+
+:::
+
+## Að telja án þess að telja {#sec-telja_an}
+
+Hve margir bláir hringir eru á eftirfarandi mynd? (Það eru þeir hringir sem eru yst á myndinni, eða með öðrum orðum þeir hringir sem tengjast bara einum öðrum hring.)
+
+![Ystu hringir](images/minir.png){fig-align="center" width="60%" #fig-teljaystu}
+
+Fleiri spurningar:
+
+(a) Teikning eins og þessi er til dæmis notuð sem hluti af stærðfræðilíkani þar sem fengist er við mismunandi valmöguleika í röð. Búið til orðað verkefni þar sem þessi teikning ætti við.
+
+(b) Ein leið er að telja hvern einasta hring, önnur leið er að finna eitthvert **kerfi** í því hvernig myndin er búin til. Finnið einhverja slíka leið.
+
+(c) Alhæfið aðferðina sem þið funduð í síðasta lið. Finnið reikniaðferð til að leysa öll samskonar verkefni og lýsið henni.
+
+## Nokkur orð og ein pæling: net, hnútar og leggir {#sec-netord}
+
+Venja er að nefna myndir eins og í verkefni [-@sec-telja_an] **net** og hringirnir eru þá kallaðir **hnútar** og strikin **leggir**. Fjöldi leggja sem tengjast tilteknum hnúti nefnist **gráða** hnútarins. Ef allar gráður allra hnúta eru lagðar saman fæst **heildargráða** netsins.
+
+(a) Hve margir hnútar eru í netinu og hve margir leggir eru í netinu?
+
+(b) Hver er heildargráða netsins?
+
+(c) Hvernig tengist heildargráðan fjölda leggja? Hér þarf að útskýra vel og vandlega.
+
+## Flokkun og hugtök {#sec-flokkun_hugtok_net}
+
+Byrjum á flokkunarverkefni: finnið upp aðferð(ir) til þess að flokka eftirfarandi net í flokka:
+Það vantar betri net á myndina. 
+
+![Net til flokkunar](images/netflokka.jpg){fig-align="center" width="80%" #fig-netaflokkun}
+
+Ef þið hafið fundið eina leið, finnið þá aðra leið. Reynið að finna upp hugtök til þess að lýsa netunum. Við reynum að nýta okkar hugrænu hæfileika og þörf fyrir að flokka og skipuleggja (organizing and classifying). Getum við útskýrt flokkun með því að nota mengjahugtök?
+
+::: {.callout-tip title="Athugasemd" collapse="true"}
+
+Margar leiðir eru til að flokka. Nokkrar sem koma til greina eru: 
+
+* Teikningar sem í raun tákna sömu netin flokkast saman: teikningarnar tjá nákvæmlega sömu tengsl (staðsetningin sjálf á blaðinu skiptir ekki máli).
+
+* Eftir fjölda hnúta, eða fjölda leggja, eða fjölda leggja og hnúta.
+
+* Hægt er að skipta í tvo flokka: net þar sem allir eiga sama fjölda af vinum (þ.e. allar gráður eru jafnar) net þar sem ekki allir eiga sama fjölda af vinum.
+
+* Sum net eru rásir en önnur ekki. 
+
+* Sum netin innihalda rás(ir) en önnur ekki. Við fáum því skiptingu í tré og ekki-tré (sjá næsta verkefni.) 
+
+* Sum net er hægt að teikna þannig að engir leggir skerist en önnur ekki. 
+
+* Sum net eru þannig að hægt er að ferðast um alla hnúta netsins og fara nákvæmlega einu sinni um hvern legg, önnur ekki. 
+
+Allar flokkanir er hægt að tjá með mengjum, hver flokkur fær sitt mengi, og það geta verið undirflokkanir (hlutmengi) og eins geta flokkar skarast (hafa þá ekki tóm sniðmengi) eða ekki skarast (mengin eru þá sundurlæg). 
+
+:::
+
+## Tré og skógar, vegir og rásir {#sec-skogar-vegir}
+
+Ein leið til að flokka netin í síðasta verkefni er að skipta þeim í tvo aðskilda flokka: tré og ekki tré. Til að geta skilgreint tré, skilgreinum við fyrst nokkur önnur orð sem hjálpa okkur að tala um net. **Vegur** er listi af leggjum (til þess að lýsa því hvernig farið er á milli tveggja tiltekinna hnúta). **Rás** er vegur sem hægt er að nota til að tengja hnút við sjálfan sig. Netið er sagt **samhangandi** ef til er vegur milli sérhverra tveggja hnúta. **Tré** má skilgreina þannig að það sé samhangandi net sem inniheldur enga rás.
+
+(a) Hvaða net eru tré á myndinni?
+
+(b) Er einhver regla um fjölda hnúta og fjölda leggja í tré?
+
+(c) Teiknið öll **tré** sem uppfylla samtímis bæði skilyrðin:
+
+    - það hefur átta hnúta,
+
+    - en enga hnúta sem hafa gráðuna 2.
+
+## Aftur að hópum {#sec-afturhopar}
+
+Við höfum líklega flest séð mengjamyndir (Vennmyndir) af tveimur og þremur mengjum, þar sem sjá má allar mögulegar skaranir mengjanna. Spurningin er þá: Er hægt að teikna mynd af fjórum mengjum sem sýnir allar mögulegar skaranir mengjanna, og ef svo er: hvernig? (Hvað með fimm mengi eða sex og svo framvegis?)
+
+::: {.callout-tip title="Athugasemd" collapse="true"}
+
+Hér er ein leið til að sýna mynd af fjórum mengjum með öllum möguleikum.
+
+![Vennmynd af fjórum mengjum](images/4Venn.png){fig-align="center" width="40%"}
+:::
+
+## Möguleg og ómöguleg tengslanet {#sec-tengslanet-til}
+
+Teiknið dæmi um tengslanet ef það er hægt, annars ekki:
+
+(a) Það eru fjórir einstaklingar og allir eru vinir allra.
+
+(b) Það eru fimm einstaklingar og allir eiga nákvæmlega tvo vini.
+
+(c) Það eru fimm einstaklingar og einn þeirra á fjóra vini en hinir eiga allir bara einn vin.
+
+(d) Nákvæmlega þrír einstaklingar eiga nákvæmlega þrjá vini.
+
+Útskýrið svo hvað þarf að vera satt um fjölda einstaklinga og vinafjölda þeirra til að hægt sé að teikna net út frá upplýsingum eins og þessum.
+

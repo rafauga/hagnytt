@@ -1,0 +1,9 @@
+
+.DS_Store
+.Rhistory
+.Rproj.user/
+/.quarto/
+/_book/
+/index.aux
+/index.log
+/index.toc

@@ -1,0 +1,178 @@
+\documentclass[a4paper,12pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage[icelandic]{babel}
+\selectlanguage{icelandic}
+
+%\usepackage{tgtermes}
+\usepackage{lmodern}
+\renewcommand*\familydefault{\sfdefault} %% Only if the base font of the document is to be sans serif
+\usepackage[export]{adjustbox}
+\usepackage{forest}
+\usepackage{amsmath,amssymb,amsthm,textcomp,gensymb}
+\usepackage{multicol}
+\usepackage{pgf,tikz}
+\usepackage{pgfplots}
+\usetikzlibrary{graphs,graphs.standard, arrows, shapes, trees, snakes}
+\usetikzlibrary{shapes.geometric }
+\usetikzlibrary{automata, positioning, calc}
+\usepackage{anyfontsize}
+\usepackage{wrapfig}
+\usepackage{amsmath,amssymb,amsthm,textcomp}
+\usepackage{enumerate}
+\usepackage{multicol}
+\usepackage{wrapfig}
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    filecolor=magenta,      
+    urlcolor=red,
+}
+\usepackage{geometry}
+\geometry{total={210mm,297mm},
+left=25mm,right=25mm,%
+bindingoffset=0mm, top=15mm,bottom=20mm}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{venndiagram}
+\usepackage{array}
+\linespread{1.2}
+\renewcommand*\thesection{\arabic{section}}
+\newcommand{\linia}{\rule{\linewidth}{0.5pt}}
+
+% my own titles
+\makeatletter
+\renewcommand{\maketitle}{
+\begin{center}
+\vspace{2ex}
+{\huge \textsc{\@title}}
+\vspace{1ex}
+\\
+%\linia\\
+\end{center}
+}
+\makeatother
+
+\pagestyle{empty}
+
+
+\title{Hagnýtt stærðfræði í námi og kennslu - annað blað}
+\author{Ingólfur Gíslason}
+\date{2025}
+\setcounter{section}{9}
+\begin{document}
+
+\maketitle
+\underline{\hspace{16cm}}\\
+
+\section{Aftur að hópum}
+Við höfum líklega flest séð mengjamyndir (Vennmyndir) af tveimur og þremur mengjum, þar sem sjá má allar mögulegar skaranir mengjanna. Spurningin er þá hvort og hvernig væri hægt að teikna mynd af fjórum mengjum með þeim hætti. Hægt er að sýna að ómögulegt er að teikna slíka mynd ef mengin eru öll táknuð með hringjum - en það er hægt ef þau eru táknuð með sporöskjum. Það er hins vegar ekki víst að slík mynd hjálpi mikið við lausn raunverulegra verkefna. 
+ \begin{figure}[h]
+  \includegraphics[scale=0.4, center]{4Venn.png}
+  \caption{Vennmynd af fjórum mengjum}
+\end{figure}
+Ef við viljum staðsetja eitt stak eftir því hvaða mengjum (af A, B, C og D) það tilheyrir (ef nokkru), hve marga möguleika höfum við? (Eitt dæmi er: stakið tilheyrir A, C og B en ekki D). Hvað ef fjöldi mengja væri 5, 6, ... ? 
+
+\section{Pör, hyrningar, klíkur}
+\label{sec:strik}
+\begin{figure}[h]
+    \centering
+\begin{tikzpicture}
+  %\graph { subgraph K_n [n=8,clockwise,radius=1.5cm] };
+  \graph[nodes={draw, circle, fill=none}, n=5, clockwise, radius=2cm]
+  { subgraph K_n [V={A,B,C,D,E}];};
+  
+  %\graph[nodes={shape = circle,fill = black,minimum size = 1pt,inner sep=0pt}, n=5, clockwise, radius=2cm]{ subgraph K_n [V={A,B,C,D,E}];};
+\end{tikzpicture}
+\caption{Fullkomið net með 5 hnúta (fullkomið: allir tengjast öllum)}
+\end{figure}
+\begin{enumerate}[(a)]
+    \item Hve margir leggir eru í þessu neti? Með öðrum orðum: ef hver hnútur táknar einstakling,  hvað er hægt að mynda mörg pör? 
+    \item Hve margir þríhyrningar? Eða með öðrum orðum hve margar 3-klíkur í netinu? Almennt er $n$-klíka mengi af einhverjum $n$ hnútum sem tengjast allir öllum hinum.
+    \item Hve margir ferhyrningar (4-klíkur)?
+    \item Hve margir fimmhyrningar (5-klíkur)?
+\end{enumerate}
+
+\section{Fimmur gefnar}
+\begin{enumerate}[(a)]
+\item Allir í bekknum gefa öllum öðrum „fimmu“ (high-five). Hve margar fimmur eru gefnar alls? (Eða með öðrum orðum: hve margir fimmusmellir munu heyrast?)
+\item Mikilvægt er að skilja síðustu spurningu nógu vel til að geta svarað öllum spurningum af sömu tegund. Búið til almenna reglu um það hvernig svör við slíkum spurningum eru fundin og búið til þrjár spurningar af sömu gerð og svarið þeim. 
+\item Setjið fram fallstæðu $f(x)$, þannig að ef $x$ táknar fjölda í hópi, þá sé $f(x)$ fjöldi high-five sem gefin yrðu ef allir gefa öllum high-five. Lesendur sem hafa aðgengi og þekkingu á tölvuforritum ættu svo að teikna graf fallsins með tölvu. 
+\end{enumerate}
+
+
+\section{Veljum þrjá af fimm}
+Hugsum okkur fimm hluti. Við veljum þrjá af þeim. Einn möguleiki er sýndur á mynd.
+\begin{figure}[h!]
+\centering
+    \includegraphics[scale=0.2]{Valmynd}
+\end{figure}
+
+\begin{enumerate}[(a)]
+    \item Notið myndina og teiknið aðrar myndir til þess að sýna alla möguleika á að velja þrjá hluti af fimm. Hve margir eru þeir?
+    \item Til eru nokkur hefðbundin tákn til þess að tákna fjölda möguleika á að velja $k$ hluti úr safni $n$ hluta. Í stærðfræði er oft notað táknið $\binom{n}{k}$ (tvíliðustuðull) en önnur tákn eru $nCk$ og $C^n_k$ og á reiknivélum er oft takki merktur \fbox {nCr} (og þá erum við að velja $r$ hluti af $k$). Einhver tók eftir því að $\binom{5}{3}=\binom{5}{2}$. Getum við útskýrt þetta (til dæmis með hliðsjón af myndum eins og þið hafið teiknað í fyrri lið)?
+    \item Sigga tók eftir því þegar hún var að leika sér með reiknivél að $\fbox {7C1}=7$, $\fbox {8C1}=8$, $\fbox {9C1}=9$. Hvað er í gangi hér?
+    \item Sigga tók líka eftir því að $\fbox {7C6}=7$, $\fbox {8C7}=8$, $\fbox {9C8}=9$. Hvað er í gangi hér?
+\end{enumerate}
+
+
+\section{Umraðanir og samantektir}
+Hugsum okkur þrjá hluti, A, B og C. Við getum valið tvo hluti á þrjá vegu: 
+\vspace{0.1cm}
+\begin{table}[!h]
+    \centering
+    \begin{tabular}{|c|c|c|}
+    \hline
+   A og B  & B og C & C og A \\
+    \hline
+    \end{tabular}
+\end{table}
+\vspace{0.2cm}
+
+Þess vegna er $\binom{3}{2}=3$. Ef við tökum einhverja tvo af þessum valmöguleikum (þær eru líka nefndar \textit{samantektir}) og röðum þeim á alla hugsanlega vegu fáum við möguleikana:
+
+\begin{table}[!h]
+    \centering
+\begin{tabular}{|c|c|}
+    \hline
+    AB & BA \\
+    \hline
+    BC & CB \\
+    \hline
+    CA & AC \\
+    \hline
+\end{tabular}
+\end{table}
+Þessir möguleikar heita \textit{raðir}, eða \textit{umraðanir }. Við sjáum að við höfum tvöfaldað fjöldann. Sérhver samantekt á sér tvo raðaða „fulltrúa“. Rannsakið fjölda samantekta og fjölda umraðana ef við veljum/röðum  
+\begin{enumerate}[(a)]
+    \item 2 hluti af 5
+    \item 3 hluti af 5
+    \item 4 hluti af 5
+    \item 5 hluti af 5
+\end{enumerate}
+Er eitthvert samband milli fjölda samantekta og fjölda umraðana? 
+
+\section{Umraðanir og samantektir í tölvu, með R}
+Í forritunarmálinu R er hægt að fá allar samantektir af hlutum, settar í fylki (töflu) þar sem hver samantekt er í einum dálki: 
+\begin{verbatim}
+    hlutir <- c("A", "B", "C", "D", "E")
+    combn(hlutir, 3)
+\end{verbatim}
+Engin samsvarandi bein skipun er til fyrir raðir í grunnforritunarmálinu, en það er hægt að nota (margar ólíkar) viðbætur (library) sem hafa slíkar skipanir (föll). Einn möguleiki er: 
+\begin{verbatim}
+    library(gtools)
+    hlutir <- c("A", "B", "C", "D", "E")
+    permutations(n = length(hlutir), r = 3, v = hlutir)
+\end{verbatim}
+Til þess að telja fjölda raða í töflu er hægt að nota skipunina (fallið) \texttt{nrow()}, og til að telja fjölda dálka má nota \texttt{ncol()}. 
+\begin{enumerate}[(a)]
+\item Hægt er að setja saman föll í R: hvað gerir til dæmis \texttt{ncol(combn(hlutir, 3))} ef því er bætt aftan við forritið sem sýnir samantektirnar? 
+\item Látið R búa til töflu yfir allar mögulegar útkomur úr kasti tveggja teninga.
+\end{enumerate}
+
+
+
+\end{document}

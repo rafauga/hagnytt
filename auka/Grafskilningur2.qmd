@@ -1,0 +1,404 @@
+---
+title: "Grafskilningur"
+subtitle: "Íslensk endurgerð á fyrstu síðu Graph Understanding Test"
+lang: is
+format:
+  html:
+    toc: false
+  pdf:
+    documentclass: scrartcl
+    papersize: a4
+    pdf-engine: lualatex
+execute:
+  echo: false
+  warning: true
+  message: false
+---
+
+```{r}
+#| label: setup
+#| include: false
+library(ggplot2)
+library(patchwork)
+
+theme_set(
+  theme_minimal(base_size = 11) +
+    theme(
+      panel.grid.minor = element_blank(),
+      plot.title = element_text(face = "bold"),
+      legend.position = "top"
+    )
+)
+
+blue   <- "#215a83"
+orange <- "#d97932"
+red    <- "#b84a4a"
+green  <- "#4f7d52"
+purple <- "#7b5aa6"
+
+# Komma í tugabrotum á ásum.
+is_tala <- function(x) format(x, trim = TRUE, decimal.mark = ",")
+```
+
+**Leiðbeiningar:** Skoðið hvert graf vandlega. Rökstyðjið svör með tölum, breytingum eða mynstrum sem sjást á grafinu. Athugið sérstaklega kvarða og einingar.
+
+*Gögnin eru endurgerð kennslugögn, nálguð eftir myndunum í frumritinu, ekki upprunalegar mælingar.*
+
+# 1. Fuglastofnar á tíu árum
+
+```{r}
+#| fig-width: 9
+#| fig-height: 3.2
+#| fig-cap: "Breyting á stofnstærð hrafna og spörfugla."
+
+fuglar <- data.frame(
+  ar = 1:10,
+  Hrafnar = c(10, 12, 13, 14, 15, 16, 18, 19, 20, 22),
+  Spörfuglar = c(30, 33, 35, 36, 37, 38, 43, 45, 48, 50)
+)
+
+p1 <- ggplot(fuglar, aes(ar, Hrafnar)) +
+  geom_line(linewidth = 0.9, colour = blue) +
+  geom_point(colour = blue) +
+  scale_x_continuous(breaks = 1:10) +
+  scale_y_continuous(limits = c(0, 25), breaks = seq(0, 25, 5)) +
+  labs(title = "Hrafnar", x = "Ár", y = "Stofnstærð (milljónir)")
+
+p2 <- ggplot(fuglar, aes(ar, Spörfuglar)) +
+  geom_line(linewidth = 0.9, colour = orange) +
+  geom_point(colour = orange) +
+  scale_x_continuous(breaks = 1:10) +
+  scale_y_continuous(limits = c(0, 80), breaks = seq(0, 80, 10)) +
+  labs(title = "Spörfuglar", x = "Ár", y = "Stofnstærð (milljónir)")
+
+p1 + p2
+```
+
+**1.** Hvor fuglategundin fjölgaði meira á tíu ára tímabilinu?
+
+Hrafnar · Spörfuglar
+
+**2.** Notið upplýsingar úr gröfunum til að rökstyðja svarið.
+
+# 2. Breytingar á meðalhita
+
+```{r}
+#| label: hitafravik-stutt
+#| fig-width: 7
+#| fig-height: 3.8
+
+slodir <- c(
+  "data/gistemp_global.csv",
+  "gistemp_global.csv",
+  "/data/gistemp_global.csv"
+)
+slod <- slodir[file.exists(slodir)][1]
+if (is.na(slod)) {
+  stop("Settu gistemp_global.csv í data/ eða við hlið QMD-skrárinnar.")
+}
+
+# Dálkaheitin koma á eftir lýsingarlínu í CSV-skránni.
+haus <- grep("^\\s*Year,", readLines(slod, warn = FALSE))[1]
+stopifnot(!is.na(haus))
+giss <- read.csv(slod, skip = haus - 1L, check.names = FALSE,
+                 na.strings = "***")
+stopifnot(all(c("Year", "J-D") %in% names(giss)))
+
+langt <- data.frame(ar = giss[["Year"]], fravik = giss[["J-D"]])
+langt <- subset(langt, ar >= 1880 & ar <= 2025)
+langt <- langt[order(langt$ar), ]
+stopifnot(identical(as.integer(langt$ar), 1880:2025),
+          all(is.finite(langt$fravik)))
+
+hiti <- subset(langt, ar >= 1940 & ar <= 1960)
+y_stutt <- c(-0.25, 0.25)
+tugakomma <- function(x) format(x, trim = TRUE, decimal.mark = ",")
+
+graf_stutt <- function() {
+  ggplot(hiti, aes(ar, fravik)) +
+    geom_hline(yintercept = 0, colour = "grey55") +
+    geom_point(colour = blue, size = 2) +
+    scale_x_continuous(breaks = seq(1940, 1960, 5)) +
+    scale_y_continuous(breaks = seq(-0.25, 0.25, 0.05),
+                       labels = tugakomma) +
+    coord_cartesian(ylim = y_stutt) +
+    labs(title = "Hitafrávik 1940–1960", x = "Ár", y = "Hitafrávik (°C)")
+}
+
+graf_stutt()
+```
+
+Punktarnir sýna árleg frávik meðalhita á heimsvísu frá viðmiðunargildi. Lesið af grafinu og gefið stærð breytingarinnar upp sem jákvæða tölu.
+
+**3.** Hver er mesta **lækkun** hitafráviks frá einu ári til þess næsta?
+
+0,08 °C · 0,11 °C · 0,16 °C · 0,21 °C
+
+**4.** Hver er mesta **hækkun** hitafráviks frá einu ári til þess næsta?
+
+0,06 °C · 0,10 °C · 0,18 °C · 0,24 °C
+
+# 3. Hvaða graf segir meira um loftslagsbreytingar?
+
+```{r}
+#| label: hitafravik-samanburdur
+#| fig-width: 9
+#| fig-height: 3.9
+
+p_langt <- ggplot(langt, aes(ar, fravik)) +
+  geom_hline(yintercept = 0, colour = "grey55") +
+  geom_point(colour = blue, size = 1.2) +
+  annotate("rect", xmin = 1939.5, xmax = 1960.5,
+           ymin = y_stutt[1], ymax = y_stutt[2],
+           fill = NA, colour = red, linewidth = 0.8) +
+  scale_x_continuous(breaks = c(seq(1880, 2000, 20), 2025)) +
+  scale_y_continuous(breaks = seq(-0.5, 1.25, 0.25),
+                     labels = tugakomma) +
+  labs(title = "Hitafrávik 1880–2025", x = "Ár", y = "Hitafrávik (°C)")
+
+p_langt + (graf_stutt() +
+  theme(plot.background = element_rect(colour = red, fill = NA, linewidth = 0.8)))
+```
+
+Hægra grafið sýnir sömu punkta og eru innan rauða rammans á vinstra grafinu. Takið eftir að kvarðarnir á gröfunum eru ólíkir.
+
+**5.** Hvort grafið hentar betur til að útskýra langvarandi loftslagsbreytingar?
+
+Vinstra grafið · Hægra grafið
+
+**6.** Útskýrið valið. Fjallið bæði um tímabilið og það mynstur sem sést.
+
+*Heimild fyrir dæmi 2 og 3: GISTEMP, Land-Ocean: Global Means, dálkur J-D í `gistemp_global.csv`.*
+
+# 4. Árstíðasveifla í tveimur borgum
+
+```{r}
+#| fig-width: 9
+#| fig-height: 3.4
+
+timi <- 1:24
+borgir <- data.frame(
+  timi = rep(timi, 2),
+  borg = rep(c("Sydney", "Washington D.C."), each = 24),
+  hiti = c(
+    18 - 5 * sin(2*pi*(timi - 4)/12),
+    11 + 13 * sin(2*pi*(timi - 4)/12)
+  )
+)
+
+man_heiti <- rep(c("jan", "feb", "mar", "apr", "maí", "jún",
+                   "júl", "ágú", "sep", "okt", "nóv", "des"), 2)
+
+ggplot(borgir, aes(timi, hiti, colour = borg)) +
+  geom_line(linewidth = 0.9) +
+  geom_point(size = 1.2) +
+  scale_colour_manual(values = c("Sydney" = orange,
+                                 "Washington D.C." = blue)) +
+  scale_x_continuous(breaks = 1:24, labels = man_heiti) +
+  labs(title = "Meðalhiti eftir mánuðum", x = NULL, y = "Hiti (°C)", colour = NULL) +
+  theme(axis.text.x = element_text(angle = 55, hjust = 1, size = 7))
+```
+
+Washington D.C. er á norðurhveli jarðar en Sydney í Ástralíu er á suðurhveli.
+
+**7.** Lýsið tveimur mikilvægustu mununum á hitamynstrinu í Sydney og Washington D.C. Notið upplýsingar úr grafinu.
+
+# 5. Kapphlaup að marklínu
+
+```{r}
+#| label: kapphlaup
+#| fig-width: 7
+#| fig-height: 4
+
+hlaup <- rbind(
+  data.frame(timi = 0:6, hlaupari = "Vijay", stadsetning = 5 * (0:6)),
+  data.frame(timi = 0:15, hlaupari = "Wei-Lynn", stadsetning = 100 - 2 * (0:15))
+)
+
+ggplot(hlaup, aes(timi, stadsetning, colour = hlaupari)) +
+  geom_hline(yintercept = 50, linetype = "dashed", colour = "grey35") +
+  geom_line(linewidth = .9) +
+  annotate("text", x = 14.5, y = 52, label = "Marklína", hjust = 1, vjust = 0) +
+  scale_colour_manual(values = c("Vijay" = blue, "Wei-Lynn" = red)) +
+  scale_x_continuous(breaks = 0:15) +
+  scale_y_continuous(breaks = seq(0, 100, 10)) +
+  labs(x = "Tími (sekúndur)", y = "Staðsetning (metrar frá norðurenda)",
+       colour = NULL)
+```
+
+Vijay og Wei-Lynn byrja hvort á sínum enda 100 m langs vallar og hlaupa að marklínunni á miðjum vellinum. Vijay byrjar 50 m norðan marklínunnar og Wei-Lynn 50 m sunnan hennar. Grafið sýnir fyrstu 30 metrana hjá hvorum hlaupara.
+
+**8.** Hve langan tíma tekur Vijay að hlaupa fyrstu 10 metrana?
+
+1 sek. · 2 sek. · 3 sek. · 6 sek. · 15 sek.
+
+**9.** Hve marga metra hleypur Wei-Lynn fyrstu 10 sekúndurnar?
+
+10 m · 20 m · 30 m · 70 m · 80 m
+
+**10.** Hvort þeirra spáið þið að vinni?
+
+Wei-Lynn · Vijay
+
+**11.** Rökstyðjið spána út frá hraða og þeirri vegalengd sem eftir er.
+
+# 6. Hraði í maraþoni
+
+```{r}
+#| fig-width: 9
+#| fig-height: 3.4
+
+minutur <- seq(0, 180, 10)
+marathon <- data.frame(
+  minutur = rep(minutur, 2),
+  hlaupari = rep(c("Kai", "Jamir"), each = length(minutur)),
+  hradi = c(
+    c(7.8, 8, 8.2, 8, 8.3, 8.1, 8, 7.9, 8.1, 8.1, 8, 8, 8, 8, 8, 8, 7.9, 8, 7.9),
+    c(10, 10, 4.3, 4, 4, 10, 10.2, 10, 4, 4.1, 4, 10, 10, 9.8, 4, 4.4, 4.5, 10, 10)
+  )
+)
+
+ggplot(marathon, aes(minutur, hradi, colour = hlaupari)) +
+  geom_line(linewidth = .9) +
+  scale_colour_manual(values = c("Kai" = blue, "Jamir" = orange)) +
+  scale_x_continuous(breaks = seq(0, 180, 10)) +
+  scale_y_continuous(limits = c(0, 12), breaks = seq(0, 12, 2)) +
+  labs(title = "Hraði á fyrstu þremur klukkustundum maraþons",
+       x = "Tími (mínútur)", y = "Hraði (mílur á klst.)", colour = NULL)
+```
+
+**12.** Hvort þeirra hleypur hraðar eftir 120 mínútur?
+
+Kai · Jamir
+
+**13.** Hve miklu hraðar hleypur sá hlaupari?
+
+**14.** Lýsið ólíku hlaupamynstri Kai og Jamirs. Notið dæmi úr grafinu.
+
+# 7. Fræ sem spíruðu
+
+```{r}
+#| label: frae
+#| fig-width: 9
+#| fig-height: 3.8
+
+manudir <- c("Apríl", "Júní", "Ágúst", "Október")
+tegundir <- c("Ertur", "Baunir", "Gulrætur")
+frae <- data.frame(
+  manudur = factor(rep(manudir, 3), levels = manudir),
+  tegund = factor(rep(tegundir, each = 4), levels = tegundir),
+  fjoldi = c(20, 37, 30, 10, 23, 33, 28, 8, 27, 23, 20, 15)
+)
+litir_frae <- c(Ertur = blue, Baunir = red, Gulrætur = green)
+
+p_sulur <- ggplot(frae, aes(manudur, fjoldi, fill = tegund)) +
+  geom_col(position = "dodge") +
+  scale_fill_manual(values = litir_frae) +
+  labs(title = "Fjöldi fræja sem spíruðu", x = NULL, y = "Fjöldi", fill = NULL)
+
+# Hver kaka notar allar þrjár tegundir en aðeins einn mánuð.
+p_kokur <- ggplot(frae, aes(x = factor(""), y = fjoldi, fill = tegund)) +
+  geom_col(width = 1, position = "fill") +
+  scale_fill_manual(values = litir_frae) +
+  coord_polar(theta = "y") +
+  facet_wrap(~manudur, nrow = 1) +
+  scale_y_continuous(expand = c(0, 0)) +
+  labs(title = "Hlutföll innan mánaðar", fill = NULL) +
+  guides(fill = "none") +
+  theme_void() + theme(plot.title = element_text(face = "bold"))
+
+p_sulur + p_kokur + plot_layout(widths = c(1, 1.35))
+```
+
+Fræjum af þremur tegundum var sáð í apríl, júní, ágúst og október. Súluritið sýnir fjölda fræja sem spíruðu. Kökuritin sýna hvernig spíruð fræ skiptast eftir tegund innan hvers mánaðar.
+
+**15.** Niðurstaðan er: „Fleiri gulrótarfræ spíruðu í október en í öðrum mánuðum.“ Eruð þið sammála?
+
+Já · Nei
+
+**16.** Útskýrið svarið og berið saman það sem súluritið og kökuritin sýna.
+
+# 8. Sjónvarpsáhorf eftir aldri
+
+```{r}
+#| fig-width: 9
+#| fig-height: 3.4
+
+sj <- data.frame(
+  aldur = seq(5, 10, .5),
+  klst = c(1.4, 1.8, 2.1, 2.5, 2.2, 2.5, 3, 2.6, 3, 3.5, 3)
+)
+
+ggplot(sj, aes(aldur, klst)) +
+  geom_point(colour = purple, size = 2.5) +
+  scale_x_continuous(breaks = 5:10) +
+  scale_y_continuous(limits = c(0, 4), breaks = seq(0, 4, .5), labels = is_tala) +
+  labs(title = "Meðalfjöldi klukkustunda við sjónvarp á dag",
+       x = "Aldur (ár)", y = "Klukkustundir á dag")
+```
+
+Grafið sýnir meðaláhorf á sjónvarp eftir aldri barna í Lincoln-skólanum.
+
+**17.** Breytist sjónvarpsáhorf eftir því sem börnin eldast?
+
+Já · Nei
+
+**18.** Útskýrið svarið.
+
+**19.** Spáið fyrir um líklegan meðalfjölda klukkustunda hjá 11 ára börnum.
+
+**20.** Notið gögnin til að rökstyðja spána.
+
+# 9. Lofthiti og vatnshiti frá morgni fram á nótt
+
+```{r}
+#| label: loft-og-vatn
+#| fig-width: 8
+#| fig-height: 5.2
+
+klst <- 6:28
+# Sömu tímamörk og í frumritinu: kl. 06 til kl. 04 næsta morgun.
+# Þessi nálguðu gildi eru í °F og umreiknuð í °C fyrir gröfin.
+loft_f <- c(44, 47, 50, 53, 56, 59, 64, 70, 67, 63, 61, 58,
+            55, 53, 50, 49, 46, 45, 44, 43, 43, 43, 43)
+vatn_f <- c(39, 40, 42, 43, 44, 45, 47, 49, 51, 53, 56, 60,
+            59, 58, 57, 55, 53, 52, 50, 49, 47, 45, 43)
+stopifnot(klst[which.max(loft_f)] == 13L, klst[which.max(vatn_f)] == 17L)
+loft_vatn <- data.frame(
+  timi = rep(klst, 2),
+  maeling = rep(c("Lofthiti", "Vatnshiti"), each = length(klst)),
+  hiti = (c(loft_f, vatn_f) - 32) * 5 / 9
+)
+
+stukur <- seq(6, 28, 2)
+ggplot(loft_vatn, aes(timi, hiti, colour = maeling)) +
+  geom_line(linewidth = .9) +
+  geom_point(size = 1.25) +
+  facet_wrap(~maeling, ncol = 1) +
+  scale_colour_manual(values = c("Lofthiti" = green, "Vatnshiti" = blue)) +
+  scale_x_continuous(breaks = stukur, labels = sprintf("%02d", as.integer(stukur %% 24))) +
+  scale_y_continuous(breaks = seq(0, 25, 5)) +
+  coord_cartesian(ylim = c(0, 25)) +
+  guides(colour = "none") +
+  labs(x = "Klukkan", y = "Hiti (°C)")
+```
+
+Mælingar voru gerðar á klukkustundar fresti frá kl. 06 að morgni til kl. 04 næsta morgun.
+
+**21.** Hvenær mældist vatnshitinn hæstur?
+
+Kl. 10 · Kl. 13 · Kl. 17 · Kl. 22
+
+**22.** Hvenær mældist lofthitinn hæstur?
+
+Kl. 10 · Kl. 13 · Kl. 17 · Kl. 22
+
+**23.** Lýsið tveimur mikilvægustu mununum á lögun grafanna.
+
+**24.** Breytast loft- og vatnshiti jafnhratt?
+
+Já · Nei
+
+**25.** Notið upplýsingar úr gröfunum til að rökstyðja svarið.
+
+*Byggt á Graph Understanding Test, bls. 1 í Graph Inventory.pdf.*

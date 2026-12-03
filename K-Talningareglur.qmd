@@ -1,0 +1,226 @@
+# Tvíliðuregla og talningareglur {#sec-reiknikunstir}
+
+## Kúlur í skálum {#sec-kulur-skalar}
+
+a. Við höfum tvær skálar. Í hvorri skál eru tvær kúlur, ein rauð og ein gul. Við drögum nú eina kúlu úr hvorri skál.
+
+   - Arna segir að aðeins þrjár útkomur séu mögulegar: Tvær rauðar, ein rauð og ein gul, og tvær gular, sem við getum táknað með $\{RR,RG,GG\}$.
+   - Bjarni segir að útkomurnar séu fjórar: $\{RR,RG,GR,GG\}$.
+
+   Um hvað snýst ágreiningurinn? Hvernig mun hvort þeirra svara 
+   eftirfarandi spurningum?
+
+   1. Á hve marga vegu getum við fengið atburðinn „ein rauð og ein gul“?
+   2. Hve líklegt er að við fáum eina rauða og eina gula kúlu?
+   3. Hvort þeirra hefur rétt fyrir sér?
+
+b. Við höfum þrjár skálar. Í hverri skál eru tvær kúlur, ein rauð og ein gul. Á hve marga vegu getum við dregið:
+
+   1. þrjár rauðar kúlur?
+   2. tvær rauðar kúlur og eina gula?
+   3. eina rauða kúlu og tvær gular?
+   4. þrjár gular kúlur?
+
+## Alhæft um kúlur í skálum {#sec-kulur-skalar-alhaeft}
+
+a.  Við höfum $n$ merktar skálar. Í hverri skál eru tvær kúlur, ein rauð og ein gul. Við drögum nú eina kúlu úr hverri skál. Ef við drögum $k$ rauðar kúlur, hve margar verða gulu kúlurnar? Á hve marga vegu er hægt að draga $k$ rauðar kúlur?
+
+b. Við bætum við einni skál, og höfum þá $n+1$ merktar skálar og drögum eina kúlu úr hverri.
+
+   1.  Á hve marga vegu getum við dregið nákvæmlega $k+1$ rauða kúlu ef þær koma allar úr upphaflegu $n$ skálunum?
+   2.  Á hve marga vegu getum við dregið nákvæmlega $k+1$ rauða kúlu ein þeirra kemur úr síðustu skálinni?
+   3.  Útskýrið hvernig þessir liðir sýna fram á **jöfnu Pascals**: $\binom{n}{k}+\binom{n}{k+1}=\binom{n+1}{k+1}$.
+
+## Stuðlar og kúlur {#sec-studlar-kulur}
+
+a. Við margföldum svigana og liðum:
+   1. $(x+y)^2$
+   2. $(x+y)^3$
+
+b.  Í útkomunni þegar við reiknuðum $(x+y)^3$ var einn liðurinn $3x^2y$. Útskýrið hvers vegna stuðullinn er $3$. Hvaða þrjár útkomur úr margfölduninni eru settar saman í þessum lið?
+
+c.  Skoðið verkefni [-@sec-kulur-skalar]. Hvað er sameiginlegt með þessu verkefni og því?
+
+d.  Finnið $(x+y)^4$ án þess að margfalda neina sviga.
+
+## Tvíliðureglan {#sec-tviliduregla}
+
+1.  Skrifið
+
+    $$
+    (x+y)^n
+    =
+    \underbrace{(x+y)(x+y)\cdots(x+y)}_{n\text{ svigar}}.
+    $$
+
+    Hvernig verður hver liður í margfeldinu til?
+
+2.  Til þess að fá liðinn
+
+    $$
+    x^{k}y^{n-k}
+    $$
+
+    úr hve mörgum svigum þarf að velja $x$? Úr hve mörgum þarf að velja $y$? Hver er þá stuðullinn við $x^{k}y^{n-k}$.
+
+3.  Rökstyðjið nú **tvíliðuregluna**: $$(x + y)^n = \sum_{k=0}^{n} \binom{n}{k} x^{n-k} y^k$$
+
+Til dæmis er þá $$(x+y)^3=\binom{3}{0}x^3y^0+\binom{3}{1}x^2y^1+\binom{3}{2}x^1y^2+\binom{3}{3}x^0y^3=x^3+3x^2y+3xy^2+y^3$$
+
+## Samantektir þar sem sumir hlutir eru eins {#sec-samantektir-eins}
+
+(a) Ef við höfum 3 tegundir af sælgæti (t.d. lakkrís, súkkulaði og brjóstsykur) á hve marga vegu getum við valið 4 sælgætismola og sett í skál? Hér er hægt að skrifa upp alla möguleika (þeir eru 15) en hvernig er hægt að hugsa þetta þannig að hægt sé að leysa verkefni með stærri tölum?
+
+(b) Í bakaríi fást 4 gerðir af smákökum. Á hve marga vegu er hægt að velja 6 smákökur? Hér skiptir röðin ekki máli og við gerum ráð fyrir að allar smákökur af tiltekinni gerð séu eins.
+
+## Rásir {#sec-rasir}
+
+Á hve marga vegu er hægt að umraða bókstöfunum A, B, C, D, E í rás, eins og þeim væri raðað í hring, eins og á armband.
+
+## Umraðanir hluta sem sumir eru eins {#sec-radir-eins}
+
+Hvað er hægt að búa til mörg mismunandi 5 stafa orð með stöfunum í orðinu KASSI? Hvað með orðið DIMMALIMM? Hvað er hægt að búa til mörg mismunandi 9 stafa orð úr því?
+
+## Skipting í hópa {#sec-skipting-hopar}
+
+Í hópi eru átta nemendur.
+
+a. Á hve marga vegu má skipta þeim í merktu hópana $A$ og $B$ þannig að
+fjórir séu í hvorum hópi?
+
+b. Á hve marga vegu má skipta þeim í tvo ómerkta fjögurra manna hópa?
+
+c. Hvers vegna eru svörin við a- og b-lið ekki þau sömu?
+
+d. Alhæfið niðurstöðuna yfir á skiptingu $n$ staka mengis í merkta
+hópa af stærðunum $k_1,k_2,\ldots,k_r$.
+
+## Samantekið {#sec-samantekid-flettur}
+
+Í þessu verkefni tökum við saman þær reglur sem hafa komið í ljós í verkefnum um lista, samantektir og fjölda hópa. Í svigum er bent er á verkefni þar sem viðeigandi hugmyndir koma fram í einhverri mynd. 
+
+### Margföldunarreglan
+
+Hver er fjöldi lista með $n$ sætum ef velja má um $k_i$ möguleika
+í sæti númer $i$?
+
+([-@sec-telja_an], [-@sec-umradanir-samantektir-R],  [-@sec-dreifing-utkomur].)
+
+::: {.callout-tip title="Margföldunarreglan" collapse="true"}
+
+Fjöldi lista með $n$ sætum, þar sem velja má um $k_i$ möguleika í
+sæti númer $i$, er
+
+$$
+k_1\cdot k_2\cdot k_3\cdots k_n.
+$$
+
+Þetta er stundum nefnt **margföldunarreglan**.
+
+:::
+
+### Talningarreglur fyrir endanlegt mengi
+
+Látum $A$ vera endanlegt mengi með $n$ stök. Finnið eftirfarandi
+fjölda og notið og tengið við fyrri svör.
+
+1. Fjöldi hlutmengja $A$. ([-@sec-og-ekki], [-@sec-afturhopar], [-@sec-hoparaftur], [-@sec-tvikostadreifing]. )
+
+2. Fjöldi lista þar sem hvert stak $A$ kemur fyrir nákvæmlega einu sinni. Slíkur listi er einnig nefndur umröðun mengisins $A$. ([-@sec-umradanir-samantektir], [-@sec-umradanir-samantektir-R] ).
+
+3. Fjölda lista með $k$ hólfum, þar sem í hverju hólfi er stak úr $A$ og sama stak getur komið fyrir í ólíkum hólfum. ([-@sec-telja_an], [-@sec-umradanir-samantektir-R], [-@sec-tvikostadreifing].)
+
+4. Fjöldi lista af lengd $k$ með ólíkum stökum úr $A$. ([-@sec-umradanir-samantektir], [-@sec-umradanir-samantektir-R]).
+
+5. Fjöldi $k$-staka samantekta úr $A$, það er hlutmengja með $k$ stökum.
+([-@sec-strik], [-@sec-fimmur-gefnar], [-@sec-velja3af5],  [-@sec-umradanir-samantektir], [-@sec-kulur-skalar-alhaeft], [-@sec-tviliduregla]).
+
+6. Fjöldi $k$-staka samantekta úr $A$ þegar velja má sömu stök endurtekið ([-@sec-samantektir-eins]). Athugið að hér táknar „samantekt“ ekki hlutmengi í venjulegum skilningi, því stök mengis eru ekki endurtekin.
+
+7. Fjöldi lista yfir $n$ hluti þegar $k_1$ hlutir eru eins af gerð 1, $k_2$ hlutir eins af gerð 2 og svo framvegis, upp í $k_r$ eins hluti af gerð $r$ ([-@sec-radir-eins]).
+
+8. Fjöldi skiptinga mengisins $A$ í $r$ merkt hlutmengi með fjöldatölurnar $k_1,k_2,\ldots,k_r$ ([-@sec-skipting-hopar]).
+
+::: {.callout-tip title="Athugasemd" collapse="true"}
+  
+  Fjöldi (raðaðra) lista með $n$ hlutum, þar sem velja má um $k_i$ hluti til að setja í sæti númer $i$ á listanum, er
+
+$$
+k_1 \cdot k_2 \cdot k_3 \cdots k_n.
+$$
+Þetta er stundum nefnt **margföldunarreglan**.
+
+Látum $A$ vera endanlegt mengi með $n$ stök. Þá vitum við eftirfarandi:
+
+- Fjöldi hlutmengja $A$ er jafn $2^n$.
+
+- Fjöldi umraðana $A$ er jafn $n!$.
+
+- Fjöldi lista með $k$ hólfum, þar sem í hverju hólfi er stak úr $A$
+  og sama stak getur komið fyrir í ólíkum hólfum, er jafn $n^k$.
+
+- Fjöldi lista með $k$ ólíkum stökum úr $A$ er jafn
+
+  $$
+   \underbrace{n \cdot (n-1) \cdots (n-k+1).}_{k\text{ þættir}}
+  $$
+
+- Fjöldi $k$-staka samantekta, það er hlutmengja með $k$ stökum,
+  úr $A$ er jafn
+
+  $$
+  \binom{n}{k}
+  =
+  \frac{n!}{k!(n-k)!}.
+  $$
+
+- Fjöldi $k$-staka samantekta úr $A$, ef velja má sömu stök endurtekið,
+  er
+
+  $$
+  \binom{n+k-1}{k}
+  =
+  \binom{n+k-1}{n-1}.
+  $$
+
+  Athugið að hér táknar „samantekt“ í raun ekki hlutmengi, því í mengjum
+  eru stök ekki endurtekin.
+
+- Fjöldi umraðana á $n$ hlutum, þegar það eru $k_1$ eins hlutir af gerð 1, $k_2$ eins hlutir af gerð 2 og svo framvegis, upp í $k_r$ eins hluti af gerð $r$, er
+
+  $$
+  \frac{n!}{k_1!k_2!\cdots k_r!}.
+  $$
+
+- Reglan hér beint að ofan er í raun útgáfa af eftirfarandi reglu: 
+
+  Fjöldi skiptinga mengisins $A$ í $r$ merkt hlutmengi með fjöldatölurnar $k_1,k_2,\ldots,k_r$.
+
+  $$
+  \frac{n!}{k_1!k_2!\cdots k_r!}.
+  $$
+
+:::
+
+## Hugsun nemenda um talningar {#sec-talningar-forhugmyndir}
+
+Skoðið fyrst þrjú verkefni. Leysið þau og veltið því upp hvernig ungir nemendur gætu leyst þau. Hvaða atriði geta vafist fyrir þeim? Hugsið um breytileikann: hvað er líkt og hvað er ólíkt með spurningunum þremur?
+
+a. Í krukku eru fjórar kúlur, hver merkt með sínum tölustaf: 2, 4, 7 og 9. Við drögum eina kúlu og skráum tölustafinn á henni. Síðan setjum við kúluna aftur í kassann. Endurtökum þangað til við fáum þriggja stafa tölu. Hversu margar mismunandi þriggja stafa tölur er hægt að fá? Til dæmis er mögulegt að fá töluna 727.
+
+b. Við höfum þrjú eins bréf og viljum setja þau í fjögur mismunandi umslög: gult, blátt, rautt og grænt. Það er bara hægt að setja eitt bréf í hvert umslag. Hversu margar mismunandi leiðir eru til að setja bréfin þrjú í þessi fjögur ólíku umslög? Til dæmis gætum við sett eitt bréf í gula umslagið, annað í það bláa og það síðasta í það græna.
+
+c. María og Cindy eiga fjórar myndir sem eru merktar með tölunum frá 1 upp í 4. Þær ákveða að skipta þeim á milli sín. Á hve marga ólíka vegu geta þær gert það? Til dæmis gæti María fengið myndir númer 1 og 3, en Cindy myndir númer 2 og 4.
+
+Þessi verkefni eru úr grein @batanero2013.
+
+::: {.callout-tip title="Athugasemd" collapse="true"}
+
+Batanero og félagar [-@batanero2013] nefna eftirfarandi „þröskulda“ fyrir nemendur í sambandi við verkefnið.
+ 
+ * **Röðunarvilla** felst í að átta sig ekki á því hvenær röð skiptir máli og hvenær hún skiptir ekki máli. Til dæmis að telja röð myndanna skipta máli í verkefni c. [Til dæmis að reikna 4x3x2x1: „fyrst vel ég fyrstu myndina fyrir Maríu, svo næstu mynd fyrir Maríu, svo fyrstu mynd fyrir Cindy og að lokum síðustu mynd Cindy.] 
+ * **Endurtektarvilla** felst í að átta sig ekki á því hvort hægt er að endurtaka val þegar það er hægt og öfugt.
+ * **Ruglast á tegund (óaðgreinanleika) hluta** felst í að átta sig ekki á því hvaða hlutir eru óaðgreinanlegir og hvaða hlutir eru aðgreinanlegir. Til dæmis eru bréfin í verkefni 2 óaðgreinanleg og því væri rangt að telja möguleika út frá bréfi 1, bréfi 2, bréfi 3.
+
+:::
+

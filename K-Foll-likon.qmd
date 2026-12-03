@@ -1,0 +1,174 @@
+# Föll og nokkrar gerðir af líkönum {#sec-foll-tiltekin-likon}
+
+## Föll {#sec-foll}
+
+Við höfum þegar fjallað um og notað framsetningar með mengjum, netum og líkindadreifingum og höfum einnig notað föll og jöfnur. Nú lítum við aðeins nánar á notkun falla með formlegri hætti.
+
+**Fall** er gefið upp með því að skilgreina (óháða) breytu (önnur orð eru ílag og inntak, enska orðið er independent variable, eða input) og það hvernig hægt er að finna útkomuna (annað orð er úttak eða frálag, enska orðið er output) út frá óháðu breytunni. Hér hef ég notað orðalag sem er nálægt því hvernig við hugsum um raunverulegar aðstæður, en eins og svo oft í stærðfræði eru líka notaðar aðrar leiðir í öðru samhengi. Í líkinda- og tölfræði myndum við oftast kalla tala um óháða breytu eða óháða breytistærð eða frumbreytu (enska orðið er independent variable). Í því samhengi myndum við þá tala um útkomuna sem háða breytu, eða fylgibreytu (enska orðið er dependent variable). Í hreinni stærðfræði er venja að tala meira um mengið sem óháða breytan tilheyrir, **formengið** (annað orð er skilgreiningarmengi, enskt orð er domain), og oft er talað meira um gildi (fallgildi) heldur en háða breytu (en þetta er sami hlutur), og við tölum um mengið sem fallgildin tilheyra, **myndmengi** (annað orð er varpmengi, enskt orð er range eða image). Við gefum stundum upp stærra mengi sem inniheldur fallgildin en gæti innihaldið meira (og við vitum ekki endilega fyrirfram hvert myndmengið er). Það nefnist **bakmengi** eða ráðstöfunarmengi (enskt orð er co-domain).
+
+Skólabókarskilgreining á falli í *Skala 2A* (bls. 68) er 
+
+> Fall er reikniregla sem sýnir tengsl milli stærða sem geta haft mismunandi gildi og eru innbyrðis háðar.
+
+Þá eru á sömu síðu hugtökin **fallgildi** og **fallstæða** kynnt á eftirfarandi hátt:
+
+> Fallgildi er svarið sem þú færð þegar þú setur inn gildi á breytunni $x$.
+
+> Fallstæða er stæðan hægra megin við jöfnumerkið í formúlu fyrir falli. Dæmi: Í fallinu $f(x)=3x-1$ er fallstæðan $3x-1$.
+
+Önnur skilgreining á falli er svo sett fram í *Skala 3B* (bls. 7):
+
+> Fall er regla sem reiknar fallgildi fyrir hverja tölu í formenginu.
+
+Þá er tekið fram í þessum bókum að fall megi gefa upp með orðum, formúlu, lista með hnitum punkta (gildistöflu) eða grafi.
+
+Í framhaldinu í *Skala 3B* er sagt að nemendur hafi fram að þessu séð línuleg föll og empírísk föll byggð á reynslu. Með *línulegum föllum* er átt við samband breytistærða (oftast $x$ og $y$) sem hægt er að lýsa með jöfnu af gerðinni $y = ax + b$. Graf þeirra er bein lína. Með *empírískum föllum* er átt við samband breytistærða út frá mælingum, og þá eru upplýsingarnar sem til eru um sambandið settar í töflu (sem skoða má sem lista af hnitum). 
+
+Í mörgum bókum er sett sérstök áhersla á að fyrir hvert inntaksgildi (það er, tölu í formenginu) sé aðeins nákvæmlega eitt fallgildi (úttaksgildi, tala í myndmenginu). 
+
+Til að æfa fallarithátt skoðum við fallstæðuna $f(x,y)=\frac{x+y}{2}$.
+
+(a) Satt eða ósatt: „Skilgreiningarmengi $f$ er allar rauntölur." (Verið nákvæm - er óháða breytan rauntala?)
+
+(b) Satt eða ósatt: „Myndmengi $f$ er mengi ræðra talna, $\mathbb{Q}$.
+
+(c) Alltaf satt, stundum satt eða aldrei satt: $f(a,b)=f(b,a)$.
+
+(d) Alltaf satt, stundum satt eða aldrei satt: $f(a,a)=a$.
+
+(e) Finnið tvær tölur $x$ og $y$ þannig að $f(x,y)=5$. Finnið svo annað slíkt par af tölum, og enn annað.
+
+(f) Hvað reiknar fallið $f$ út?
+
+(g) Látum $g(x,y)=f(|x-f(x,y)|,|y-f(x,y)|)$. Reiknið $g(0,5)$, $g(5,5)$, og $g(2,3)$. Athugið að $|x|$ táknar algildi (e. absolute value) $x$, sem er fjarlægð $x$ frá 0. Til hvers gæti fallið $g$ verið?
+
+## Miðsækni {#sec-midsaekni}
+
+![Mynd fyrir verkefni [-@sec-midsaekni].](images/kulur.svg){#fig-kulur-midsaekni width="75%"}
+
+Finna á upp aðferð (með því að finna upp fall) til að meta það hve nálægt punktar í hnitakerfi eru við hver annan. Það er hægt að hugsa sér að verið sé að meta tæki sem skýtur ögnum, eða finna leið til að ákveða sigurvegara í leik sem gengur út á að kasta kúlum og reyna að láta kúlurnar enda sem næst hver annarri. Raðið eftirfarandi myndum í röð eftir því hve nálægt punktarnir eru hver öðrum. Finnið svo upp aðferð (fall þar sem inn koma hnit fjögurra punkta) og útkoman er tala sem hægt er að nota til að bera saman myndir. Best er að finna nokkrar aðferðir og meta kosti og galla hverrar. (Það þarf ekki endilega að skrifa formúlur, það er nóg að lýsa því hvað ætti að reikna út).
+
+## Bakteríur {#sec-bakteriur}
+
+Bakteríur fjölga sér með skiptingu. Það þýðir að hver og ein baktería skiptir sér í tvennt og þá verða til tvær bakteríur úr einni. Segjum að tiltekin gerð sé einn klukkutíma að skipta sér og við byrjum með eina slíka bakteríu, og hún heldur áfram að fjölga sér óhindrað.
+
+(a) Hve margar bakteríur verða eftir 1, 2, 3, og 4 klukkutíma?
+
+(b) Hve margar bakteríur verða eftir 1 sólarhring og hve margar eftir eina viku, samkvæmt þessu líkani? Eru svörin raunhæf? Hvers vegna eða hvers vegna ekki?
+
+(c) Finnið fallstæðu $f(x)$ sem lýsir fjöldanum eftir $x$ klukkutíma. Takið fram formengi og myndmengi.
+
+(d) Teiknið graf fallsins í Desmos eða GeoGebru. Stillið $x$-ásinn þannig að $0 \leq x \leq 22$. Stillið $y$-ásinn þannig að $0 \leq y \leq 200000$.
+
+(e) Eftir um það bil hve marga klukkutíma eru bakteríurnar orðnar 700.000? Hér gæti þurft að laga sýnilega gluggann úr síðasta lið ef þið viljið sjá þetta á myndinni.
+
+## Að skipta gulli {#sec-skiptagulli}
+
+Segjum að við höfum 1 lítra af fljótandi gulli. Ef búnir eru til skartgripir úr gullinu og í hvern grip fara $\frac{1}{1000}=0.001$ lítrar, er hægt að búa til 1000 gripi.
+
+(a) Hve marga gripi má búa til úr 1 lítra af gulli, ef $0.004$ lítrar fara í einn grip?
+
+(b) Finnið fallstæðu $f(x)$ sem lýsir því hve marga gripi má búa til úr 1 lítra af gulli, ef $x$ lítrar fara í hvern grip.
+
+(c) Teiknið graf fallsins í GeoGebru eða Desmos. Stillið $x$-ásinn þannig að $0 \leq x \leq 1$. Stillið $y$-ásinn þannig að $0 \leq y \leq 25$.
+
+(d) Hvað er raunhæft að segja um fjölda skartgripa þegar $x$ nálgast 0? Hvað er raunhæft að segja um fjölda skartgripa þegar $x$ nálgast 1? Heldur fallstæðan ykkar áfram að gilda?
+
+## Tekjur af sölu á skyrtum {#sec-tekjur}
+
+Verslun telur að ef hún selji skyrtu á 4000 kr muni neytendur kaupa 55 skyrtur á mánuði. Hún telur einnig að fyrir hverjar 100 krónur sem skyrtan lækkar í verði muni 5 fleiri skyrtur seljast í hverjum mánuði. (Hvernig gæti verslunin metið þetta?) Hvaða söluverð mun hámarka tekjur búðarinnar? Af hvaða gerð er líkanið? Vísbendingar: Hafið á hreinu hver óháða breytan er og hver háða breytan er. Hafið í huga hvernig hægt er að reikna tekjur út frá fjölda seldra eininga og verði hverrar einingar.
+
+## Vöxtur þjóðarframleiðslu {#sec-framleidsla-voxtur}
+
+Gefum okkur hér að landsframleiðsla sé áhugaverð stærð. Spyrjum eftirfarandi spurninga:
+
+(a) Ef árlegur vöxtur er 3%, hve lengi er landsframleiðsla að tvöfaldast?
+
+(b) Setjið fram fallstæðu til að reikna út frá prósentutölu $p\%$ hve lengi landsframleiðsla er að $n$-faldast? Teiknið í hnitakerfi (með tölvu), fyrir einhver gildi á $n$.
+
+(c) Er 3% árlegur vöxtur til langs tíma raunhæf forsenda?
+
+## Hljóðstyrkur I {#sec-hljod-1}
+
+Hljóðbylgjur breiðast út frá hljóðgjafa, eins í allar áttir í þrívíðu rúmi. Aflið dreifist því eftir því sem hljóðið fjarlægist hljóðgjafann á sífellt stærra kúluyfirborð. (Sjá mynd). Styrkur hljóðs (I) er skilgreindur sem afl eða afköst (P) á flatareiningu (A) (yfirleitt vött á fermetra).
+
+![Mynd fyrir verkefni [-@sec-hljod-1]. Afl dreifist frá uppsprettu. Mynd af Wikipediu.](images/Inverse_square_law.svg){#fig-inv-square width="60%"}
+
+Segjum að aflið frá hljóðgjafa sé 100 vött.
+
+(a) Hver er styrkur hljóðsins þegar það skellur á eyrum 4 metra í burtu frá hljóðgjafanum?
+
+(b) Hver er styrkur hljóðsins þegar það skellur á eyrum okkar $x$ metra í burtu frá hljóðgjafanum?
+
+## Hljóðstyrkur II {#sec-hljod-2}
+
+Upplifun fólks af hljóðstyrk er ekki í réttu hlutfalli við hann. Tilraunir hafa leitt í ljós að til að eyrun skynji tvöföldun í hljóðstyrk, þarf að tífalda eiginlega styrkinn I. Þetta leiddi svo til skilgreiningar á annarri mælieiningu, desibeli (dB), $D = 10 \log_{10} (\frac{I}{I_0})$ þar sem $I_0=10^{-12}$ er viðmiðunargildi, mörk þess sem mannseyrað nemur.
+
+(a) Hve mörg desibel gefur bíll frá sér ef hljóðstyrkurinn sem hann gefur frá sér er $6.5 \cdot 10^{-6}$ vött á fermetra í 1 metra fjarlægð?
+
+(b) Hve mörg desibel er hljóðið frá bílnum í 20 metra fjarlægð? (Skoðið verkefnið á undan.)
+
+(c) Skrifum fallstæðu og teiknum línurit sem sýnir hljóð í desibelum á bílnum í $x$ metra fjarlægð.
+
+## Gerðir af líkönum {#sec-gerdir-likana}
+
+Mörg stærðfræðilíkön sem eru á færi nemenda í efstu bekkjum grunnskóla og nemenda í framhaldsskóla fela í sér einhverja af eftirfarandi „grunngerðum". Í líkani getur samt verið um að ræða fleiri hluti en þessa eða til dæmis summu af fleiri en einni af þessum gerðum. Í *Skala* kennslubókunum er fjallað sérstaklega um fyrstu þrjár tegundir sambanda, en aðrar koma stundum fyrir í einhverjum verkefnum, auk þess sem hlutverk þeirra verður stærra í framhaldsskólum þó það sé ekki endilega fjallað um þær undir formerkjum líkanagerðar.
+
+(a) Skoðið verkefni [-@sec-bakteriur] - [-@sec-hljod-2]. Fyrir hvert þeirra, flokkið eftir gerðunum sem lýst er hér að neðan. Athugið að flokkarnir eru ekki sundurlægir svo sum líkön geta fallið í fleiri en einn flokk.
+
+(b) Búið til, eða aðlagið út frá einhverju sem þið finnið, eitt nýtt verkefni fyrir hverja gerð, og gerið það tilbúið til afhendingar nemendum á einhverju tilteknu stigi.
+
+### Línulegt samband {#sec-línulegt-samband .unnumbered}
+
+Línuleg líkön einkennast af því að sambönd breytistærða eru „línuleg". Breyta $y$ er háð breytu $x$ með jöfnu af gerðinni $y=ax+b$. \[Einnig geta verið fleiri jöfnur og fleiri víddir í línulegu líkani, $y=a_0x_0+a_1x_1+\cdots+a_nx_n$ osfr.\]
+
+### Annars stigs samband (og hærra stigs sambönd) {#sec-annars-stigs-samband-og-haerra-stigs-sambond .unnumbered}
+
+Annars stigs líkön einkennast af því að sambandi óháðu stærðarinnar $x$ og háðu stærðarinnar $y$ má lýsa með annars stigs jöfnu $y=ax^2+bx+c$, $a \neq 0$. Við getum svo útvíkkað hugmyndina og gert þriðja stigs, fjórða stigs og almennt $n$-ta stigs líkön.
+
+### Öfugt hlutfall {#sec-ofugt-hlutfall .unnumbered}
+
+Breyturnar $x$ og $y$ eru í öfugu hlutfalli við hvor aðra ef margfeldi þeirra er fasti. Þessu má líka lýsa þannig að ef önnur þeirra er margfölduð með tölunni $k$ þá margfaldast hin með $\frac{1}{k}$, eða með jöfnu eins og $y=\frac{k}{x}$.
+
+### Veldisfall {#sec-veldisfall .unnumbered}
+
+Breytan $y$ er veldisfall af $x$ ef hægt er að lýsa sambandinu með jöfnu af gerðinni $y=ax^p$, þar sem $a$ og $p$ eru fastar tölur.
+
+### Veldisvísisvöxtur {#sec-veldisvisisvoxtur .unnumbered}
+
+Veldisvísislíkön einkennast af því að ein breytistærð ($y$) er háð annarri ($x$) með jöfnu á borð við $y=a^x$. Það er að segja $y$ vex eða minnkar sem margfeldi fyrir hverja „viðbótareiningu" af $x$. Við þetta má bæta föstum margfeldisþætti $k$, svo sambandið má rita með jöfnu á forminu $y=ka^x$. Af tæknilegum og góðum ástæðum sem fjallað er um í stærðfræðigreiningu (á háskólastigi) er slíkt samband oftast sett fram á forminu $y=ae^{kx}$. (Hér er $e^x$ veldisvísisfallið með grunntölu $e$.)
+
+### Lograföll {#sec-lografoll .unnumbered}
+
+Lograföll eru andhverfur veldisvísisfalla. Við getum til dæmis ritað $y=\log_4(x)$ til að segja að $y$ sé fundið með því að finna í hvaða veldi þarf að setja $4$ til að fá út $x$. Talan 4 var hér grunntala lografallsins. Víða er venja í framhaldsskólum að tákna lografall með grunntölu $e$ með $y=\ln(x)$, en lografall með grunntölu 10 með $y=\log(x)$.
+
+### Tvíveldislögmál {#sec-tviveldislogmál .unnumbered}
+
+Breytan $y$ er háð $x$ samkvæmt tvíveldislögmáli ef $y$ er í öfugu hlutfalli við annað veldi $x$. Jafna sem lýsir því er á forminu $y=\frac{k}{x^2}$. Í eðlisfræði er $k$ oft sett saman úr öðrum stærðum með einhverjum hætti, til dæmis þyngdarlögmál og lögmál um rafkrafta og segulkrafta.
+
+## Hornaföll {#sec-hornafoll}
+
+Hornaföll (e. trigonometric functions) lýsa lotubundnum samböndum. Þau eru til dæmis notuð til að lýsa hreyfingu á sveiflu, eða hreyfingu á hringlaga braut. Þau eru einnig notuð til að lýsa bylgjum, svo sem hljóðbylgjum og ljóseindabylgjum og fleiri hlutum. Hornaföll sem fjallað er um í íslenskum framhaldsskólum eru $y=\sin(x)$, $y=\cos(x)$, og $y=\tan(x)$. Erlendis er víða minnst á hornaföll í grunnskólum í samhengi við rétthyrnda þríhyrninga en það hefur ekki verið á Íslandi. 
+
+## Empírísk líkön og fræðileg líkön {#sec-empirisk-teoretisk}
+
+Stundum eru líkön (eða öllu heldur einhverjir hlutar líkansins) smíðuð út frá eðli málsins, út frá orsakatengslum milli efnislegra þátta, eins og þegar við vitum að stærð vex um 3% á ári og skrifum fall sem tjáir þetta. En oft er orsakatengsl óþekkt að hluta eða öllu leyti. Það eina sem við höfum þá í höndum eru mælingar, hráar tölur. Þá er reynt að finna fallstæður sem passa við tölurnar, í ferilaðlögun (e. curve-fitting). Stundum er eitthvað vitað um eðli sambandsins en leitað að réttu föstunum (stikum, e. parameters). Til dæmis gætum við vitað að samband tveggja stærða væri línulegt en það sem við finnum út frá gögnunum væri hallatalan. Venjulega eru notaðar tölvur til að framkvæma ferilaðlögun, því útreikningarnir verða fljótt mjög viðamiklir. Hægt er að nota R í þessu skyni en forrit á borð við Desmos og GeoGebra henta betur nemendum í grunn- og framhaldsskólum. Þau bjóða upp á þann möguleika að gefa lista af punktum og finna svo „besta" fallið af tiltekinni gerð fyrir gögnin. Hægt er að velja línulega, annars stigs og $n$-ta stigs (upp að vissu hámarki) margliður, veldisföll, veldisvísisföll, lograföll, og fleiri gerðir svo sem hornaföll. Í GeoGebru er til dæmis notað inntakið `Aðhvarf( <Listi af Punktum>,<Fall> )` eða önnur eins og `AðhvarfMargliðu( <Listi af punktum>, <Stig margliðu> )`. Skoðið og búið til mynd í stærðfræðiforriti af nokkrum punktum í hnitakerfi (sjá mynd).
+
+![Mynd fyrir verkefni: Nokkrir punktar](images/linumynd.svg){#fig-linupunktar fig-align="center" width="50%"}
+
+Gefum okkur að punktarnir á grafinu hafi hnit sem öll eru heilar tölur eða mitt á milli tveggja heilla talna, eins og sýnist á myndinni.
+
+(a) Án þess að reikna, setjið fram jöfnu línunnar sem þið teljið vera „bestu" línuna. (Hvaða lína lítur út fyrir að vera „nálægt" flestum punktunum?)
+
+(b) Finnið jöfnu bestu línu gegnum punktana með því að nota stærðfræðiforrit.
+
+(c) Finnið jöfnu 6. stigs margliðu gegnum punktana.
+
+(d) Hvort fallið teljið þið henta betur fyrir líkan af því ímyndaða fyrirbæri sem gæti verið um að ræða hér?
+
+(e) Er einhver önnur gerð af falli sem þið teljið henta betur?
+
+## Ferilaðlögun - prinsipp {#sec-feriladlogun}
+
+Það er of langt mál að skoða ferilaðlögun af dýpt í þessu námsefni. En það er hægt að nefna nokkur grundvallaratriði. Í verkefni [-@sec-foll] var meðal annars skoðað fall sem finnur út meðalfrávik tveggja talna, það er: meðalfjarlægð þeirra frá meðaltali þeirra. Í verkefni [-@sec-midsaekni] var líka fjallað um fjarlægð frá einhvers konar meðaltali eða miðju. Ferilaðlögunaraðferðir ganga út á að finna út fallstæðu sem lágmarkar fjarlægð ferils fallsins frá mæligildunum (gögnunum). Byrjum á að hugsa okkur að við höfum fall $f(x)$ sem við viljum athuga hvort passi vel við gögnin. Tökum gagnapunkt $(a,b)$ og reiknum mismuninn milli fallgildis fyrir sama $x$-hnit, og $y$-hnits gagnapunktsins, $|f(a)-b|$. Reiknum þennan mismun fyrir alla gagnapunktana og leggjum saman. Þá fáum við mælikvarða á það hve vel fallið passar við gögnin. Ef annað fall gefur minni summu, væri það „betra" í þessum skilningi. Af tæknilegum ástæðum er ekki venja að nota þennan mælikvarða. Í staðinn fyrir frávik eru ferningar frávika notaðir, það er að segja frávik í öðru veldi. Með aðferðum stærðfræðigreiningar er svo hægt að reikna út „bestu" fallstæðuna út frá tiltekinni gerð: jöfnu bestu línu, jöfnu bestu annars stigs margliðu, og svo framvegis. Til þess að fá einhverja tilfinningu fyrir þessu er lagt til að skoða Desmos verkefni hér: [Þrír punktar](https://www.desmos.com/calculator/enwe6yfevq). Í verkefninu eru þrír punktar í hnitakerfi, $(2,3), (5,8), (7,5)$. Við reynum fyrst að velja góða línu út frá því sem okkur sýnist en svo látum við tölvuna reikna út bestu línuna, sem er sú lína sem lágmarkar ferninga allra frávikanna. Það gæti verið fróðlegt að bera saman frammistöðu línuna sem okkur sýnist best og þeirrar sem tölvan reiknar út.
+

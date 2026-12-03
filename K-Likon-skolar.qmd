@@ -1,0 +1,142 @@
+# Líkön í skólum {#sec-skolabokarlikon}
+
+Til að greina og hugsa um gerð stærðfræðilíkana höfum við notað okkur myndina um stærðfræðilæsi eins og það var skilgreint í PISA-rammanum 2015 á mynd  [-@fig-PISA-hringur]. 
+
+Eins og þar segir eru til aðrar útfærslur á þessari hringrás, og hér skoðum við eina úr ritinu *GAIMME: guidelines for assessment & instruction in mathematical modeling education* [@garfunkel2016].
+
+::: {#fig-likan-comap .small-model-diagram}
+
+```{dot}
+
+digraph model {
+  graph [
+    layout=neato,
+    overlap=false,
+    splines=line,
+    outputorder=edgesfirst
+  ]
+
+  node [
+    shape=circle,
+    fixedsize=true,
+    width=2.35,
+    height=2.35,
+    fontname="Arial",
+    fontsize=18,
+    penwidth=2
+  ]
+
+  edge [
+    penwidth=1.8,
+    arrowsize=0.7
+  ]
+
+  A [
+    label="Greina og skilgreina\nviðfangsefnið",
+    pos="0,4!"
+  ]
+
+  B [
+    label="Ákveða forsendur\nog skilgreina\nlykilbreytur",
+    pos="4.2,4!"
+  ]
+
+  C [
+    label="Reikna:\nog finna lausn",
+    pos="8.4,4!"
+  ]
+
+  D [
+    label="Nota líkanið\nog greina frá\nniðurstöðum",
+    pos="0,0!"
+  ]
+
+  E [
+    label="Endurtaka eftir \nþörfum til að bæta \nog nútvíkka líkanið",
+    pos="4.2,0!"
+  ]
+
+  F [
+    label="Greina og meta\nlíkanið og\nlausnirnar",
+    pos="8.4,0!"
+  ]
+
+  A -> B
+
+  B -> C [
+    dir=both
+  ]
+
+  B -> E [
+    dir=both
+  ]
+
+  C -> F [
+    dir=both
+  ]
+
+  B -> F [
+    dir=both
+  ]
+
+  F -> E
+
+  E -> D
+
+  E -> A
+}
+```
+
+Ferli líkanagerðar samkvæmt COMAP
+
+:::
+
+Í grein Elliott og félaga [-@elliott2022] er byggt á þessu líkani, en áherslan lögð á hringina í miðjudálknum auk greiningarinnar (niðri hægra megin). 
+
+Í *Skala 3B* kemur orðið stærðfræðilíkan fyrst fyrir á bls. 24 þar sem segir:
+
+> Annars stigs fall kemur oft fyrir sem stærðfræðilíkan í margs konar verkefnum úr daglegu lífi og umhverfi. Í upphafi kaflans sástu dæmi um bolta sem var kastað upp í loft. Öll köst er hægt að setja fram sem annars stigs föll ef litið er framhjá loftmótstöðunni.
+
+Við getum velt því fyrir okkur hvort það sé rétt að annars stigs föll komi oft fyrir sem stærðfræðilíkan af margs konar verkefnum úr daglegu lífi og umhverfi. Það er að minnsta kosti satt að það er mögulegt að búa til annars stigs líkan fyrir margs konar hluti, þó að fæstir geri það í daglegu lífi.
+
+## Hermilíkön {#sec-hermilikon}
+
+Í *Skala 3B* er hvergi skilgreint hvað líkan sé, en það er ein tegund af líkönum tekin sérstaklega fyrir, hermanir, eða hermilíkön. Með því er í þeirri bók átt við að gera áþreifanlegar tilraunir eða tilraunir í tölvu út frá einhverjum aðstæðum til að meta líkur. Hér er dæmi um slíkt áþreifanlegt hermilíkan (bls. 55):
+
+![Verkefni 5.12 í Skala 3b](images/Skali_3b_5.12_bls.55.png){#fig-skali5.12 fig-align="center" width="60%"}
+
+Mælst er til þess að lesendur leysi verkefnið utan tölvu, en síðan má skoða kóða í R sem hermir eftir þessari áþreifanlegu hermun. Hér eru framkvæmdar 10 hermitilraunir en því má breyta og reyna 50 eða miklu fleiri. Þá má athuga hve mikinn fjölda hermitilrauna þarf til þess að útkoman fari að nálgast fræðilegu líkurnar eins og reiknaðar eru í c-lið verkefnisins.
+
+```{webr-r}
+#| autorun: false
+
+litir <- c("Grænt", "Rautt")
+
+tvenndir <- replicate(
+  10,
+  sample(litir, size = 2, replace = TRUE, prob = c(0.3, 0.7))
+)
+
+t(tvenndir)
+```
+
+## Verkefni skólahóps {#sec-skolahopur-atak}
+
+Í *Skala 3B* er nemendaverkefni sem hér fer á eftir. Verkefnið er í lok kafla um öfugt hlutfall, þar sem útskýrt er hvað rétt hlutfall og öfugt hlutfall er, með formúlum og sýnidæmum.
+
+Ykkar verkefni er að gera grein fyrir því á hvaða þætti stærðfræðilíkanagerðar nemendaverkefnið reynir og fjalla um möguleika þess í stærðfræðikennslu með áherslu á líkanagerð. Notið hugtökin setja fram – beita – túlka – meta, lárétt stærðfræði og lóðrétt stærðfræði. Ræðið hvort verkefnið henti til að kenna ferlið að búa til stærðfræðilíkan, að nemendur læri tiltekin stærðfræðihugtök, eða að þeir læri að búa til tiltekna gerð af stærðfræðilíkani. Ræðið líka hvaða hlutir skipta máli í því samhengi og hverju væri hægt að breyta ef tilgangurinn væri annar. Til samanburðar má skoða verkefni [-@sec-vinna-verk].
+
+::: {.callout-note appearance="minimal"}
+
+Skólahópur aflar sér tekna með átaksverkefnum. Sveitarfélagið hefur fengið þeim verkefni við að tína upp rusl meðfram ánum í landi þess. Verkefnið telst taka 300 klst.
+
+(a) Settu fram fallstæðu sem sýnir fjölda vinnustunda á þátttakanda sem fall af fjölda þátttakenda.
+
+(b) Útskýrðu hvers vegna hópstjórinn telur að fjöldi vinnustunda standi í öfugu hlutfalli við fjölda þátttakenda eingöngu á bilinu 10 til 30 þátttakendur.
+
+(c) Teiknaðu graf fallsins fyrir 10 ≤ x ≤ 30.
+
+(d) Hópstjórinn vill drífa verkefnið af á tólf klukkustundum. Finndu með aflestri af grafinu hve marga þátttakendur hann þarf að útvega.
+:::
+
+

@@ -1,0 +1,245 @@
+# Líkön um loftslagsbreytingar 
+
+Í þessum kafla eru verkefni út frá raunverulegum gögnum. 
+
+```{webr-r}
+#| context: setup
+
+
+download.file(
+  "http://localhost:4200/data/gistemp_global.csv",
+  "gistemp_global.csv",
+  quiet = TRUE
+)
+
+hiti <- read.csv(
+  "gistemp_global.csv",
+  skip = 1,
+  check.names = FALSE,
+  na.strings = c("***", ""),
+  stringsAsFactors = FALSE
+)
+
+# Breyta nauðsynlegum dálkum í tölur
+hiti$Year <- suppressWarnings(as.numeric(hiti$Year))
+hiti[["J-D"]] <- suppressWarnings(as.numeric(hiti[["J-D"]]))
+
+# Fjarlægja aukalínur og línur með vantar gildi
+hiti <- hiti[
+  !is.na(hiti$Year) & !is.na(hiti[["J-D"]]),
+]
+
+# Tími frá 1880
+hiti$t <- hiti$Year - 1880
+
+```
+
+## Hitastig á jörðinni {#sec-hitastig}
+
+Á eftirfarandi grafi (punktariti) má sjá meðalhitafrávik á jörðinni frá meðalhitastigi yfir árin 1951–1980. Hitafrávik 0° eitthvert ár myndi þýða að meðalhitastig jarðar það ár væri jafnt meðalhitastigi áranna 1951-1980. 
+
+```{webr-r}
+#| context: output
+#| autorun: true
+#| out-width: "90%"
+
+plot(
+  hiti$Year,
+  hiti[["J-D"]],
+  pch = 16,
+  cex = 0.6,
+  col = "black",
+  xlab = "Ár",
+  ylab = "Hitafrávik (°C)",
+  main = "Hrágögn"
+)
+
+```
+
+(a) Veldu tvö tímabil á punktaritinu sem þú myndir lýsa á ólíkan hátt. Útskýrðu út frá því sem þú sér. Ef mögulegt er: berið saman við val og skýringar annarra nemenda.
+
+(b) Hvernig lýsum við þessu punktariti? Hvað ef við notum hugtak eins og *breytingarhraði*?
+
+## Línulegt {#sec-hitastiglinnulegt}
+
+Við getum beðið forrit eins og GeoGebru, Desmos, Excel og fleiri að reikna út jöfnu bestu línu gegnum punktana út frá þeirri leið að lágmarka ferninga allra frávika, sjá kafla [-@sec-feriladlogun]. Hér sjáum við jöfnuna og línuna sem R bjó til út frá gögnunum:
+```{webr-r}
+#| context: output
+#| autorun: true
+#| out-width: "90%"
+
+hiti$t <- hiti$Year - 1880
+
+linear_likan <- lm(
+  `J-D` ~ t,
+  data = hiti
+)
+
+plot(
+  hiti$Year,
+  hiti[["J-D"]],
+  pch = 16,
+  cex = 0.6,
+  col = "grey20",
+  xlab = "Ár",
+  ylab = "Hitafrávik (°C)",
+  main = "Línulegt aðhvarf"
+)
+
+ar <- range(hiti$Year, na.rm = TRUE)
+spa_linear <- predict(
+  linear_likan,
+  newdata = data.frame(t = ar - 1880)
+)
+
+lines(ar, spa_linear, col = "red", lwd = 2)
+
+studlar <- coef(linear_likan)
+jafna <- sprintf(
+  "y = %.3f %+.5f t",
+  studlar[[1]],
+  studlar[[2]]
+)
+
+legend(
+  "topleft",
+  legend = jafna,
+  col = "red",
+  lwd = 2,
+  bty = "n",
+  title = "t = ár − 1880"
+)
+```
+
+Hér eru sömu hrágögn sýnd sem punktarit í Desmos. Lesendur geta smellt í neðra hægra hornið á „edit graph on desmos“. Í Desmos er svo hægt að framkalla jöfnu bestu línu með því að smella á táknið vinstra megin við listann (í 4. línu). 
+
+<iframe src="https://www.desmos.com/calculator/sklwb8f7fy?embed" width="500" height="450" style="border: 1px solid #ccc" frameborder=0></iframe>
+
+(a) Hver er breytingarhraði línulega líkansins? Það er að segja um hve mikið breytist hitastigið á ári? 
+
+(b) Er þetta gott líkan? Gefur það gagnlegar upplýsingar og spár? Útskýrið.
+
+(c) Finndu tímabil þar sem línan er ofan við flesta mælipunktana og annað þar sem hún er neðan við flesta þeirra. Hvað segir þetta okkur um líkanið?
+
+(d) Teiknið líkan úr **tveimur** beinum línustrikum, sem skiptast út frá tímabilum. Rökstyðjið valið út frá gögnunum og nefndu eitthvað sem nýja líkanið lýsir betur og eitthvað sem það nær enn ekki að lýsa nógu vel.
+
+## Annars stigs aðhvarf {#sec-annarsstigs-hita}
+
+```{webr-r}
+#| context: output
+#| autorun: true
+#| out-width: "90%"
+
+# t er fjöldi ára frá 1880
+hiti$t <- hiti$Year - 1880
+
+quadratic_likan <- lm(
+  `J-D` ~ t + I(t^2),
+  data = hiti
+)
+
+ar <- seq(min(hiti$Year), max(hiti$Year), length.out = 500)
+spa_quadratic <- predict(
+  quadratic_likan,
+  newdata = data.frame(t = ar - 1880)
+)
+
+b <- coef(quadratic_likan)
+jafna <- sprintf(
+  "Spáð hitafrávik = %.4f %+.5f t %+.7f t²",
+  b[1], b[2], b[3]
+)
+
+gamalt_mar <- par("mar")
+par(mar = c(6, gamalt_mar[2:4]))
+
+plot(
+  hiti$Year,
+  hiti[["J-D"]],
+  pch = 16,
+  cex = 0.6,
+  col = "grey20",
+  xlab = "Ár",
+  ylab = "Hitafrávik (°C)",
+  main = "Annars stigs aðhvarf"
+)
+
+lines(ar, spa_quadratic, col = "darkgreen", lwd = 2)
+
+mtext(paste0(jafna, ", þar sem t = ár − 1880."),
+      side = 1, line = 4.3, cex = 0.85)
+
+par(mar = gamalt_mar)
+```
+
+(a) Hvar er hitafrávikið lægst í hitastigum samkvæmt annars stigs líkaninu? Styðja punktarnir í grennd við lágmarkið þá túlkun að langtímaþróunin hafi snúist þar við?
+
+(b) Teiknið annan feril sem er nær láréttur í upphafi og hækkar síðan án þess að lækka fyrst. Berðu ferlana saman: Hvaða hluta gagnanna lýsir hvor ferill betur?
+
+## Vísisfall {#sec-hitastig-visis}
+
+Við getum einnig beðið forritin að reikna út jöfnu bestu aðhæfingar vísisfalls að gögnunum, það er fall af gerðinni $f(t)=c + a \exp(bt)$. Hér sjáum við jöfnuna og grafið sem R bjó til út frá gögnunum:
+
+```{webr-r}
+#| context: output
+#| autorun: true
+#| out-width: "90%"
+
+hiti$t <- hiti$Year - 1880
+
+exponential_likan <- nls(
+  `J-D` ~ c + a * exp(b * t),
+  data = hiti,
+  start = list(c = -0.4, a = 0.08, b = 0.02),
+  control = nls.control(maxiter = 500, warnOnly = TRUE)
+)
+
+ar <- seq(min(hiti$Year), max(hiti$Year), length.out = 500)
+spa_exponential <- predict(
+  exponential_likan,
+  newdata = data.frame(t = ar - 1880)
+)
+
+studlar <- coef(exponential_likan)
+jafna <- sprintf(
+  "Spáð hitafrávik = %.4f %+.4f exp(%.5f t)",
+  studlar[["c"]], studlar[["a"]], studlar[["b"]]
+)
+
+gamalt_mar <- par("mar")
+par(mar = c(6, gamalt_mar[2:4]))
+
+plot(
+  hiti$Year,
+  hiti[["J-D"]],
+  pch = 16,
+  cex = 0.6,
+  col = "grey20",
+  xlab = "Ár",
+  ylab = "Hitafrávik (°C)",
+  main = "Vísisaðhvarf"
+)
+
+lines(ar, spa_exponential, col = "blue", lwd = 2)
+
+mtext(
+  paste0(jafna, ", þar sem t = ár − 1880."),
+  side = 1, line = 4.3, cex = 0.85
+)
+
+par(mar = gamalt_mar)
+```
+
+(a) Notaðu líkönin þrjú til að reikna spáð hitafrávik 25 árum eftir síðasta mæliár. Hversu ólíkar eru spárnar? Hvaða líkani (ef nokkru) treystirðu best? Hvað vantar í líkönin eða gögnin til að þú treystir þeim?
+
+(b) Taktu síðustu 15 mæliárin burt og gerðu sambærileg líkön án þeirra ára. 
+
+(c) Áður en þið prófið líkönin ákveðið þið hvernig þið munið bera spárnar saman. Skiptir meira máli að spáin sé yfirleitt nálægt mælingunum eða að hún sé aldrei langt frá mælingum? Veljið viðmið og notið sama viðmið fyrir öll þrjú líkönin. Hvaða líkan spáir betur fyrir þróun síðustu 15 ára? Berðu niðurstöðuna saman við það sem þú hefðir valið með því einu að horfa á gröfin.
+
+(d) Myndir þú velja sama líkan til að lýsa því sem hefur þegar gerst og til að spá fyrir um það sem gæti gerst? Veldu líkan fyrir hvort verk, rökstyddu valið og nefndu einn fyrirvara sem ætti að fylgja því.
+
+(e) Segjum að við viljum kanna hvaða áhrif minni losun gæti haft á hitastig eftir 25 ár. Duga okkar líkön til þess? Útskýrið.
+
+Nú höfum við lagað nokkrar tegundir ferla að sömu gögnum. Við notuðum aðeins ártöl og hitafrávik til að ákvarða stuðla ferlanna. Við notuðum engar kenningar eða eðlisfræðilögmál um orsakir hitabreytinganna. Okkar ferlar lýsa mynstri í gögnunum án þess að skýra hvers vegna mynstrið er eins og það er. Þegar IPCC útbýr líkön sín og spár er byggt á eðlisfræðilegum loftslagslíkönum auk ferilaðlögunar, en auk þess er spáð fyrir um ólíkar sviðsmyndir eftir því hvernig útblástur gróðurhúsalofttegunda kann að þróast. 
+  
+

@@ -1,0 +1,24 @@
+\def\pgfsysdriver{pgfsys-dvisvgm.def}
+\documentclass[tikz,border=2mm]{standalone} 
+\usepackage[T1]{fontenc}
+\usepackage[icelandic]{babel}
+\usepackage{pgf,tikz}
+\usepackage{pgfplots}
+\usetikzlibrary{graphs,graphs.standard, arrows, shapes, trees, decorations.pathmorphing}
+\usetikzlibrary{shapes.geometric }
+\usetikzlibrary{automata, positioning, calc}
+\usepackage{lmodern}
+
+\begin{document} 
+\begin{figure}
+\begin{tikzpicture}
+  %\graph { subgraph K_n [n=8,clockwise,radius=1.5cm] };
+  \graph[nodes={draw, circle, fill=none}, n=5, clockwise, radius=2cm]
+  { subgraph K_n [V={A,B,C,D,E}];};
+  
+  %\graph[nodes={shape = circle,fill = black,minimum size = 1pt,inner sep=0pt}, n=5, clockwise, radius=2cm]{ subgraph K_n [V={A,B,C,D,E}];};
+\end{tikzpicture}
+\caption{Fullkomið net með 5 hnúta (fullkomið: allir tengjast öllum)}
+\end{figure}
+
+\end{document}

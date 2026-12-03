@@ -1,0 +1,12 @@
+---
+title: "Test"
+format: html
+---
+
+```{mermaid}
+flowchart LR
+  A{"Þú ert hér"} --> B("0.4")
+  A --> C("0.6")
+  B --> D("★")
+  C --> D
+```

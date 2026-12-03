@@ -1,0 +1,26 @@
+# Stærðfræði mótar veruleikann {#sec-stae-motar-veruleika}
+
+Stærðfræðilegar skilgreiningar á fyrirbærum hafa úrslitaáhrif á skilning og skynjun okkar á veruleikanum og þær geta líka haft bein áhrif á efnislegan veruleika okkar. Stærðfræði er þannig mótandi afl (e. formatting power of mathematics).
+
+## Hvernig mótar stærðfræði veruleikann {#sec-stae-motar-spurning}
+
+Hugleiðið og ræðið dæmi um fyrirbæri þar sem stærðfræðin mótar skilning eða skynjun okkar á veruleikanum. Veruleikinn getur verið efnislegur, félagslegur, menningarlegur. Reynið að finna dæmi um allt þetta.
+
+::: {.callout-tip title="Athugasemd" collapse="true"}
+
+Meðalhitastig jarðar, eða öllu heldur, hitafrávik á yfirborði jarðar er stærðfræðilega skilgreind stærð sem fundin er með því að reikna ársmeðaltal hitamælinga á veðurstöðvum yfir alla jörðina: 
+
+1. Fyrir hverja veðurstöð er reiknað meðalhitastig yfir valið 30 ára tímabil.
+2. Fyrir hverja stöð er fundið meðalhitastig hvers tiltekins árs.
+3. Þá er reiknaður mismunur meðalhitastig ársins og langtíma meðalhitastigs (30 ára tímabilsins). Þessi mismunur nefnist hitafrávik (anomaly).
+4. Frávik hitastigs jarðar hvert tiltekið ár er meðaltal hitafrávika allra veðurstöðvanna.
+
+Hitafrávikið er í fréttamiðlum daglega og hefur áhrif á framtíðarsýn okkar og tilfinningar og er aflvaki pólitískra aðgerða. 
+
+Vísitala neysluverðs er líka skilgreind sem eins konar meðaltal, vegið meðaltal (út frá vægi útgjaldaliða) af verði á vörum og þjónustu. Hún er notuð daglega í fréttamiðlum og hefur áhrif á hugmyndir fólks um það hvernig „hagkerfið“ gangi auk þess sem afborganir verðtryggðra lána breytast í hlutfalli við breytingu á vísitölu neysluverðs. Deilt er um það hvort breyta eigi skilgreiningu og/eða notkun þessarar útreiknuðu tölu. 
+
+Sem dæmi um áhrif á efnislegan veruleika mætti nefna vinnumatskerfi ýmiskonar og kosningareglur. 
+
+:::
+
+Stærðfræði getur líka falið það hvernig heimurinn virkar. Stærðfræðin er stundum falin í skilgreiningum en líka í tækjum okkar, kerfum og ferlum. Stærðfræðin hefur þannig líka lykilhlutverk í framleiðslu sem færir okkur þægindi og bjargræði, en sú framleiðsla hefur einnig slæmar aﬂeiðingar, svo sem loftslagsáhrif. Það má líka líta svo á að stærðfræði feli áhrif loftslagsbreytinga í töﬂur, gröf, reikninga og þar sem þjáning, glötun vistkerfa og ﬂótti fólks frá illbyggilegum svæðum verða ósýnileg eða ekki vel tilfinnanleg. 

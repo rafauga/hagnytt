@@ -1,0 +1,42 @@
+\def\pgfsysdriver{pgfsys-dvisvgm.def}
+\documentclass[tikz,border=2mm]{standalone} 
+\usepackage{pgf,tikz}
+\usepackage{pgfplots}
+\usetikzlibrary{graphs,graphs.standard, arrows, shapes, trees, decorations.pathmorphing}
+\usetikzlibrary{shapes.geometric }
+\usetikzlibrary{automata, positioning, calc}
+\usepackage{lmodern}
+
+\begin{document}
+\definecolor{cqcqcq}{rgb}{0.5,0.5,0.5}
+\begin{tikzpicture}[line cap=round,line join=round,>=triangle 45,x=0.9cm,y=0.9cm]
+\draw [color=cqcqcq,, xstep=0.45cm,ystep=0.45cm] (0.425454545455,1.28) grid (17.5163636364,5.60727272727);
+\clip(0.425454545455,1.28) rectangle (17.5163636364,5.60727272727);
+\draw [line width=2.pt] (1.,5.)-- (1.,2.);
+\draw [line width=2.pt] (1.,2.)-- (5.,2.);
+\draw [line width=2.pt] (5.,2.)-- (5.,5.);
+\draw [line width=2.pt] (5.,5.)-- (1.,5.);
+\draw [line width=2.pt] (7.,2.)-- (7.,5.);
+\draw [line width=2.pt] (7.,5.)-- (11.,5.);
+\draw [line width=2.pt] (11.,5.)-- (11.,2.);
+\draw [line width=2.pt] (11.,2.)-- (7.,2.);
+\draw [line width=2.pt] (13.,5.)-- (13.,2.);
+\draw [line width=2.pt] (13.,5.)-- (17.,5.);
+\draw [line width=2.pt] (17.,5.)-- (17.,2.);
+\draw [line width=2.pt] (17.,2.)-- (13.,2.);
+\begin{scriptsize}
+\draw [fill=black] (2.5,4.) circle (2.0pt);
+\draw [fill=black] (3.,3.5) circle (2.0pt);
+\draw [fill=black] (3.5,4.) circle (2.0pt);
+\draw [fill=black] (3.,4.5) circle (2.0pt);
+\draw [fill=black] (7.5,4.5) circle (2.0pt);
+\draw [fill=black] (8.,4.) circle (2.0pt);
+\draw [fill=black] (7.5,4.) circle (2.0pt);
+\draw [fill=black] (8.,4.5) circle (2.0pt);
+\draw [fill=black] (14.5,4.5) circle (2.0pt);
+\draw [fill=black] (16.,4.) circle (2.0pt);
+\draw [fill=black] (15.5,3.5) circle (2.0pt);
+\draw [fill=black] (16.,3.5) circle (2.0pt);
+\end{scriptsize}
+\end{tikzpicture}
+\end{document}

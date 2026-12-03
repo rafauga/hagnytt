@@ -1,0 +1,53 @@
+project:
+  type: book
+  preview:
+    port: 4200
+  resources:
+    - data/gistemp_global.csv
+    - data/mannfjoldi_island.csv
+lang: is
+date-format: "D.M.YYYY"
+
+book:
+  title: "Hagnýtt stærðfræði í kennslu og námi"
+  author: "Ingólfur Gíslason."
+  date: today
+  chapters:
+    - index.qmd
+    - K-Likon-sem-leid.qmd
+    - K-Graflaesi.qmd
+    - K-Hopar-flokkar-tengsl.qmd
+    - K-Mengi-val-radir.qmd
+    - K-Likindi-dreifingar.qmd
+    - K-Talningareglur.qmd
+    - K-Likindi-skilyrt.qmd
+    - K-Trje-prof.qmd
+    - K-Foll-likon.qmd
+    - K-Likon-skolar.qmd
+    - K-Likon-veruleiki.qmd
+    - K-Staerri-verkefni.qmd
+    - K-Aukaverkefni.qmd
+    - references.qmd
+
+crossref:
+  chapters: true
+  exr-title: "Verkefni"
+  exr-prefix: "verkefni"
+
+bibliography: Kennslubok_Hagnytt.bib
+
+tbl-cap-location: bottom
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+    css: styles.css
+  pdf:
+    documentclass: scrreprt
+
+editor: visual
+
+filters:
+  - webr

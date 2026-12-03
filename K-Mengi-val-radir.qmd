@@ -1,0 +1,144 @@
+# Að velja og raða {#velja-og-rada}
+
+## Aftur að hópum {#sec-hoparaftur}
+
+Við höfum líklega flest séð mengjamyndir (Vennmyndir) af tveimur og þremur mengjum, þar sem sjá má allar mögulegar skaranir mengjanna. Spurningin er þá hvort og hvernig væri hægt að teikna mynd af fjórum mengjum með þeim hætti. Hægt er að sýna að ómögulegt er að teikna slíka mynd ef mengin eru öll táknuð með hringjum - en það er hægt ef þau eru táknuð með sporöskjum. Það er hins vegar ekki víst að slík mynd hjálpi mikið við lausn raunverulegra verkefna.
+
+![Vennmynd af fjórum mengjum](images/4Venn.png){#fig-venn-4 fig-align="center" width="40%"}
+
+Ef við viljum staðsetja eitt stak eftir því hvaða mengjum (af A, B, C og D) það tilheyrir (ef nokkru), hve marga möguleika höfum við? (Eitt dæmi er: stakið tilheyrir A, C og B en ekki D). Hvað ef fjöldi mengja væri 5, 6, ... ?
+
+## Fjarlægð milli mengja {#sec-mengi-distance}
+
+Segjum að $A = \{a,b,c \}$ og $B = \{a,b,d \}$ og $C=\{d, e, f \}$ og $A$, $B$ og $C$ séu öll hlutmengi í einhverju stærra mengi. 
+
+(a) Hvort er $A$ líkara $B$ eða $C$? Hvort er $B$ líkara $A$ eða $C$? Útskýrið ykkar ástæður.
+(b) Finnið upp leið til að meta „fjarlægð“ milli mengja eins og $A$, $B$ og $C$. Leiðin ykkar á að gefa tölu þannig að minni tala merki minni fjarlægð (að mengin séu líkari). Notið regluna til að finna fjarlægðirnar milli $A$ og $B$, milli $A$ og $C$, og milli $B$ og $C$. Lýsið reglunni nógu vel til þess að annar hópur gæti notað hana án þess að þurfa að spyrja ykkur.
+(c) Bætum við mengjunum $D=\{a,b,d,e\}$ og $E=\{a\}$. Hvort er nær $A$ samkvæmt reglunni ykkar? Eruð þið sátt við niðurstöðuna eða mynduð þið breyta ykkar skilgreiningu?
+(d) Búið til nokkur fleiri dæmi um mengi sem reyna á regluna ykkar.
+(e) Geta tvö ólík mengi verið í fjarlægð núll samkvæmt reglunni ykkar? Ætti það að vera hægt? 
+
+::: {.callout-tip title="Athugasemd" collapse="true"}
+
+Í þessu verkefni eru nemendur beðnir *að finna upp skilgreiningu*. Vel er hægt að hugsa sér að nemendur í grunn- eða framhaldsskólum fáist við slík verkefni, bæði þetta tiltekna verkefni og almennt að skilgreina stærðfræðihugtök. 
+
+Ein leið sem nemendur gætu fundið er að telja stök sem eru í öðru hvoru menginu en ekki báðum. Önnur leið væri að telja hve mörgum stökum þarf alls að bæta við eða eyða til að breyta öðru menginu í hitt. Gefa þessar lýsingar kannski alltaf sömu tölu?
+
+Til eru nokkrar leiðir í til að reikna út fjarlægð milli tveggja mengja, $A$ og $B$, og með þeim er reynt að taka meira tillit til stærða (fjöldatölu) mengjanna. Þetta eru ekki „rétta lausnin“ sem nemendur eiga að finna en það er hægt að skoða þær með nemendum eftir að þeir hafa fundið sínar leiðir, sem gætu mögulega verið líkar eða jafnvel eins og þessar eftirfarandi:   
+
+1. Jaccard fjarlægð: $1- \frac{|A \cap B|}{|A \cup B|}$ (nema að bæði $A$ og $B$ séu tóma mengið, en þá segjum við að fjarlægðin sé $0$.)
+2. Sørensen-Dice fjarlægð: $1- \frac{2|A \cap B|}{|A| + |B|}$ (nema að bæði $A$ og $B$ séu tóma mengið, en þá segjum við að fjarlægðin sé $0$.)
+
+Í viðbót við að búa til eigin skilgreiningar er tilvalið að bera þær saman við Jaccard fjarlægðina. Til dæmis: Ef við teljum breytingar þá er $E$ nær A heldur en $D$, en öfugt ef við notum Jaccard.  
+
+Hér má líka skoða hvort *þríhyrningsójafnan* sé alltaf uppfyllt, það er að segja hvort fjarlægð milli $X$ og $Z$ sé aldrei meiri heldur en samanlögð fjarlægð milli $X$ og $Y$, og $Y$ og $Z$. Skoðið til dæmis tilfellin $X={a}$, $Y={a,b}$ og $Z={b}$.
+
+:::
+
+## Pör, hyrningar, klíkur {#sec-strik}
+
+Lítið á eftirfarandi net með 5 hnútum. Allir hnútar tengjast öllum öðrum öðrum hnútum með einum legg. Slíkt net kallast fullkomin.
+
+![Fullkomið net með fimm hnútum.](images/fullkomid-5-hnuta-net-1.svg){#fig-net-5 fig-align="center" width="30%"}
+
+(a) Hve margir leggir eru í þessu neti? Með öðrum orðum: ef hver hnútur táknar einstakling, hvað er hægt að mynda mörg pör?
+
+(b) Hve margir þríhyrningar? Eða með öðrum orðum hve margar 3-klíkur í netinu? Almennt er $n$-klíka mengi af einhverjum $n$ hnútum sem tengjast allir öllum hinum.
+
+(c) Hve margir ferhyrningar (4-klíkur)?
+
+(d) Hve margir fimmhyrningar (5-klíkur)?
+
+## Fimmur gefnar {#sec-fimmur-gefnar}
+
+(a) Allir í bekknum gefa öllum öðrum „fimmu" (high-five). Hve margar fimmur eru gefnar alls? (Eða með öðrum orðum: hve margir fimmusmellir munu heyrast?)
+
+(b) Mikilvægt er að skilja síðustu spurningu nógu vel til að geta svarað öllum spurningum af sömu tegund. Búið til almenna reglu um það hvernig svör við slíkum spurningum eru fundin og búið til þrjár spurningar af sömu gerð og svarið þeim.
+
+(c) Setjið fram fallstæðu $f(x)$, þannig að ef $x$ táknar fjölda í hópi, þá sé $f(x)$ fjöldi high-five sem gefin yrðu ef allir gefa öllum high-five. Lesendur sem hafa aðgengi og þekkingu á tölvuforritum ættu svo að teikna graf fallsins með tölvu.
+
+## Veljum þrjá af fimm {#sec-velja3af5}
+
+Hugsum okkur fimm hluti. Við veljum þrjá af þeim. Einn möguleiki er sýndur á mynd.
+
+![Val 3 af 5](images/Valmynd.png){#fig-valmynd fig-align="center" width="25%"}
+
+(a) Notið myndina og teiknið aðrar myndir til þess að sýna alla möguleika á að velja þrjá hluti af fimm. Hve margir eru þeir?
+
+(b) Til eru nokkur hefðbundin tákn til þess að tákna fjölda möguleika á að velja $k$ hluti úr safni $n$ hluta. Í stærðfræði er oft notað táknið $\binom{n}{k}$ (tvíliðustuðull) en önnur tákn eru $nCk$ og $C^n_k$ og á reiknivélum er oft takki merktur (og þá erum við að velja $r$ hluti af $k$). Finnið fjölda möguleika á að velja
+
+    * $\binom{7}{3}$ og $\binom{7}{4}$ 
+   
+    * $\binom{7}{2}$ og $\binom{7}{5}$ 
+   
+    * $\binom{7}{1}$ og $\binom{7}{6}$ 
+   
+    Eftir hverju tókuð þið? Hvað breytist og hvað er eins? Getið þið orðað einhverja almenna reglu og útskýrt til dæmis með hliðsjón af mynd?
+
+(c) Sigga tók eftir því þegar hún var að leika sér með reiknivél að $\fbox {7C1}=7$, $\fbox {8C1}=8$, $\fbox {9C1}=9$. Hvað er í gangi hér?
+
+(d) Sigga tók líka eftir því að $\fbox {7C6}=7$, $\fbox {8C7}=8$, $\fbox {9C8}=9$. Hvað er í gangi hér?
+
+## Umraðanir og samantektir {#sec-umradanir-samantektir}
+
+Hugsum okkur þrjá hluti, A, B og C. Við getum valið tvo hluti á þrjá vegu:
+
+::: {.center-table}
+
+|        |        |        |
+|:------:|:------:|:------:|
+| A og B | B og C | C og A | 
+
+: Möguleikar að velja tvo hluti af þremur {#tbl-2af3}
+
+:::
+
+Þess vegna er $\binom{3}{2}=3$. Ef við tökum einhverja tvo af þessum valmöguleikum (þær eru líka nefndar *samantektir*) og röðum hverri samantekt á alla hugsanlega vegu fáum við möguleikana:
+
+::: {.center-table}
+
+|     |     |
+|:---:|:---:|
+| AB  | BA  |
+| BC  | CB  |
+| CA  | AC  |
+
+: Möguleikar að velja og raða tveimur hlutum af þremur {#tbl-perm2af3}
+
+:::
+
+Þessir möguleikar heita *raðir*, eða *umraðanir*, en það er líka gott að hugsa hvern möguleika sem *lista*, og skrá hann eins og til dæmis $(B,C)$, því þannig er hentugt að halda utan um raðirnar í mörgum tölvukerfum. Við sjáum að við höfum tvöfaldað fjöldann. Sérhver samantekt á sér tvo raðaða „fulltrúa". Rannsakið fjölda samantekta og fjölda umraðana ef við veljum/röðum
+
+(a) 2 hluti af 5
+
+(b) 3 hluti af 5
+
+(c) 4 hluti af 5
+
+(d) 5 hluti af 5
+
+Er eitthvert samband milli fjölda samantekta og fjölda umraðana?
+
+## Umraðanir og samantektir í tölvu, með R {#sec-umradanir-samantektir-R}
+
+Í forritunarmálinu R er hægt að fá allar samantektir af hlutum, settar í fylki (töflu) þar sem hver samantekt er í einum dálki:
+
+```{webr-r}
+#| autorun: false
+    hlutir <- c("A", "B", "C", "D", "E")
+    combn(hlutir, 3)
+```
+
+Engin samsvarandi bein skipun er til fyrir raðir í grunnforritunarmálinu í R, en það er hægt að nota (margar ólíkar) viðbætur (library) sem hafa slíkar skipanir (föll). Þá er reyndar (þegar þetta er skrifað) ekki hægt að hafa skipunina gagnvirka í þessari bók. En það er samt hægt að sjá útkomuna. Fækkum aðeins í hlutamenginu til að fá færri línur á skjáinn. Hver lína sýnir eina mögulega röð:
+
+```{r}        
+    library(gtools)
+    hlutir <- c("A", "B", "C", "D")
+    permutations(n = length(hlutir), r = 3, v = hlutir)
+```
+
+Til þess að telja fjölda raða í töflu er hægt að nota skipunina (fallið) `nrow()`, og til að telja fjölda dálka má nota `ncol()`.
+
+(a) Hægt er að setja saman föll í R: hvað gerir til dæmis `ncol(combn(hlutir, 3))` ef því er bætt aftan við forritið sem sýnir samantektirnar?
+
+(b) Látið R búa til töflu yfir allar mögulegar útkomur úr kasti tveggja teninga. Gerið bæði töflu yfir útkomur þar sem röð skiptir ekki máli og þar sem röð skiptir máli. Hvor taflan er betri til að skilja líkindi á að fá tilteknar summur, til dæmis: hver eru líkindin á að fá samanlagt 3 og hver eru líkindin á að fá samanlagt 7?

@@ -1,0 +1,160 @@
+# Líkindi og kúlur {#sec-likindi-kulur}
+
+## Líkindadreifing - bólusetning {#sec-dreifing-bolu}
+
+Manneskja sem hefur verið bólusett, hefur líkindin 85% á að fá **ekki** tiltekin sjúkdóm á næstu 5 árum. Þrjár manneskjur eru bólusettar. Látum $X$ tákna fjölda þeirra sem fá ekki sjúkdóminn á næstu 5 árum. Finnið líkindadreifingu $X$: gerið töflu þar sem líkindi þess að $X=0$, $X=1$, $X=2$, $X=3$ koma fram. Gerið einnig súlurit (t.d. með R).
+
+## Tvö hlið {#sec-tvohlid}
+
+Maður kemur að tveimur hliðum. Hann þarf að komast í gegnum hlið til að ná takmarki sínu (★). Hvort hliðið um sig er stundum lokað, en stundum opið. Líkindin á því að hvort um sig sé opið á hverjum tíma eru 0.4 og 0.6 (hliðin eru óháð hvert öðru).
+
+```{mermaid}
+%%| label: fig-tvohlid
+%%| fig-cap: "Tvö óháð hlið"
+flowchart LR
+  A{"Þú ert hér"} --> B("0.4")
+  A --> C("0.6")
+  B --> D("★")
+  C --> D
+```
+
+Hér eru spurningar um þessar aðstæður:
+
+(a) Hver eru líkindi þess að bæði hliðin séu opin?
+
+(b) Hver eru líkindi þess að bæði hliðin séu lokuð?
+
+(c) Hver eru líkindi þess að maðurinn komist að markinu?
+
+(d) Búið til annað svona verkefni, þannig að líkindi þess að bæði hliðin séu lokuð (í einu) séu $0.56$.
+
+(e) Hvað gerist ef það eru þrjú hlið? Búið til dæmi og reiknið líkindi þess að maðurinn komist að markinu?
+
+(f) Alhæfið og búið til reglur um hvaða fjölda af hliðum sem er.
+
+## Þversögn Simpsons {#sec-simpson}
+
+Í eftirfarandi dæmi eru gögn úr raunverulegri rannsókn, sjá [@grimmett2014], bls. 19.
+
+Tilraun var gerð með tvær mismunandi meðferðir við nýrnasteinum. Meðferð A var prófuð á 350 sjúklingum, þar sem 263 þeirra voru með stóra nýrnasteina, en 87 voru með smáa nýrnasteina. Meðferð B var einnig prófuð á 350 sjúklingum, en af þeim voru 80 með stóra nýrnasteina en 270 með smáa.
+
+Árangur meðferðanna má sjá í þessari töflu, þar sem talan í hverjum reit táknar fjöldann sem náði fullum bata.
+
+::: center-table
+|        |  A  |  B  |
+|--------|:---:|:---:|
+| Stórir | 192 | 55  |
+| Litlir | 81  | 234 |
+
+: Bati við meðferð A og B við nýrnasteinum {#tbl-simpsons}
+:::
+
+(a) Ef við veljum einn sjúkling af handahófi, hvaða líkindi eru á því að hann hafi náð fullum bata?
+
+(b) Ef við veljum sjúkling af handahófi, hvaða líkindi eru á því að hann hafi náð fullum bata, **gefið að hann fékk meðferð A**.
+
+(c) Ef við veljum sjúkling af handahófi, hvaða líkindi eru á því að hann hafi náð fullum bata, **gefið að hann fékk meðferð B**.
+
+(d) Ef við veljum sjúkling með stóran nýrnastein af handahófi, hvaða líkindi eru á því að hann hafi náð fullum bata, **gefið að hann fékk meðferð A**.
+
+(e) Ef við veljum sjúkling með stóran nýrnastein af handahófi, hvaða líkindi eru á því að hann hafi náð fullum bata, **gefið að hann fékk meðferð B**.
+
+(f) Ef við veljum sjúkling með lítinn nýrnastein af handahófi, hvaða líkindi eru á því að hann hafi náð fullum bata, **gefið að hann fékk meðferð A**.
+
+(g) Ef við veljum sjúkling með lítinn nýrnastein af handahófi, hvaða líkindi eru á því að hann hafi náð fullum bata, **gefið að hann fékk meðferð B**.
+
+(h) Hvor meðferðin er betri, A eða B?
+
+(i) Leitið að þversögn Simpsons á netinu (e. Simpson's paradox) ef þið viljið kynna ykkur fleiri sambærileg dæmi.
+
+## Reykingar
+
+Á heilbrigðisstofnun voru 250 einstaklingar skoðaðir til að athuga hvort reykingar tengdust tilteknum lungnasjúkdóm. Eftirfarandi niðurstöður fengust (ekki raunveruleg gögn):
+
+::: center-table-80
+
+|             | Lungnasjúkdómur | Ekki lungnasjúkdómur | Samtals |
+|-------------|----------------:|---------------------:|--------:|
+| Reykja      |              90 |                   60 |     150 |
+| Reykja ekki |              60 |                   40 |     100 |
+| Samtals     |             150 |                  100 |     250 |
+
+: Reykingar og lungnasjúkdómar. {#tbl-reykingar}
+
+:::
+
+(a) Út frá þessum upplýsingum, myndirðu halda, að fyrir þennan hóp af fólki tengdust reykingar og lungnasjúkdómurinn? Rökstyðjið. 
+
+(b) Búið til aðra hliðstæða töflu þar sem tengsl tveggja atriða eru könnuð (annað en reykingar við lungnasjúkdóminn) þar sem það væru sterk rök fyrir mjög sterkri tengingu og aðra töflu þar sem það væru mjög lítil eða jafnvel engin tengsl. 
+
+(c) Hér eru nokkrar fullyrðingar. Segið hvort þið séuð sammála eða ósammála og útskýrið vel. 
+
+   * „Reykingar tengjast lungnasjúkdómnum af því að stór meirihluti þeirra sem reykja eru með hann.“
+   * „Við vitum að reykingar eru óhollar fyrir lungun svo reykingar tengjast líklega lungnasjúkdómnum.“
+   * „Reykingar tengjast örugglega ekki lungnasjúkdómnum því það eru margir einstaklingar sem reykja sem eru ekki með sjúkdóminn.“
+   * „Reykingar tengjast ekki lungnasjúkdómnum því það er svo lítill hópur sem reykir ekki og er ekki með sjúkdóminn.“
+   
+
+
+Útskýrið stuttlega að minnsta kosti fjórar villur eða forhugmyndir í tengslum við verkefnið (sjá grein Batanero, C., Sanchez, E., \& Jones, G. A. (2013). \textit{What is the Nature of High School Students’ Conceptions and Misconceptions About Probability?})
+
+## Hið sígilda að draga kúlur {#sec-sigilda-draga-kulur}
+
+Í krukku eru 100 kúlur. Af þeim eru 34 rauðar og 66 bláar.
+
+(a) Ef dregin er ein kúla af handahófi, hver eru líkindi þess að við drögum rauða kúlu?
+
+(b) Ef dregnar eru tvær kúlur af handahófi, hver eru líkindi þess að við drögum tvær rauðar kúlur?
+
+(c) Ef dregnar eru þrjár kúlur af handahófi, hver eru líkindi þess að við drögum tvær rauðar kúlur og eina bláa kúlu? (Röðin skiptir ekki máli.)
+
+(d) Rannsakið þetta nógu vel til að geta svarað öllum spurningum af þessu tagi. Til dæmis: ef dregnar eru 45 kúlur, hver eru líkindi þess að 23 þeirra séu rauðar og hinar bláar?
+
+## Hið sígilda að draga kúlur með endurtekningu {#sec-sigilda-draga-endurt}
+
+Í krukku eru 100 kúlur. Af þeim eru 34 rauðar og 66 bláar.
+
+(a) Ef dregin er ein kúla, hún sett aftur ofan í krukkuna, og svo aftur dregin ein kúla, hver eru líkindi þess að við drögum rauða kúlu í hvert skipti?
+
+(b) Ef dregnar eru þrjár kúlur í röð upp úr krukkunni, en þannig að kúla sem er dregin er alltaf sett aftur ofan í fyrir næsta drátt, hver eru líkindi þess að við drögum tvisvar rauða kúlu og einu sinni bláa kúlu? (Röðin skiptir ekki máli.)
+
+(c) Rannsakið þetta nógu vel til að geta svarað öllum spurningum af þessu tagi. Til dæmis: ef dregið er 45 sinnum (dregin kúla alltaf sett aftur ofan í), hver eru líkindi þess að í 23 skipti hafi verið dregin rauð kúla (og í hin skiptin blá)?
+
+## Að hanna kúluverkefni {#sec-hanna-kuluverkefni}
+
+Þú færð 100 kúlur. Af þeim eru 50 rauðar og 50 bláar. Það eru tvær krukkur. Ein kúla verður dregin af handahófi og þú átt að ákveða hvernig á að skipta kúlunum í krukkurnar þannig að **hámarks líkindi séu á því að valin verði blá kúla**.\
+Til dæmis: ef þú myndir velja að setja allar bláu kúlurnar í aðra krukkuna og allar rauðu kúlurnar í hina krukkuna, þá væru líkindin 50%\
+Er hægt að gera betur? Hvernig?\
+(\*Ef nemendur nota töflureikni eða forritun er hægt að gera tæmandi töflu. Þeir gætu þá líka búið til önnur dæmi með fleiri kúlum, krukkum, ...)
+
+## Konfektleikur {#sec-konfektleikur}
+
+Leikurinn er fyrir tvo.
+
+Í poka eru tvær gerðir af konfekti. Fyrri spilari dregur einn mola af handahófi úr pokanum. Síðan dregur seinni spilarinn annan mola.
+
+Ef molarnir eru eins fær fyrri spilarinn báða. Ef þeir eru ólíkir fær seinni spilarinn þau.
+
+Hversu margir molar af hvorri gerð þurfa að vera í pokanum til þess að leikurinn verði sanngjarn?
+
+Hvaða heildarfjöldi mola getur komið til greina?
+Hvernig breytist svarið ef fyrri spilarinn á að hafa 60% líkur á að vinna? Hvað með aðrar vinningslíkur?
+
+Verkefnið er úr [@francome2017].
+
+## Veðurspá I {#sec-vedur}
+
+Setjum upp ofureinfalt líkan af veðri. Í því höfum við einungis áhuga á tvenns konar veðri: rigningu og þurrki. Við stillum líkanið þannig: Ef það rignir í dag eru líkurnar á því að það rigni aftur á morgun $0.5$. Ef það er þurrt í dag eru líkurnar á því að það verði aftur þurrt á morgun $0.75$. Við táknum þetta með eftirfarandi mynd af neti, þar sem $A$ táknar rigningu og $B$ táknar þurrk. Sem net er þetta þá *vegið* net (af því leggirnir hafa fengið talnagildi) og **ekki** *einfalt* net (af því hnútur getur tengst sjálfum sér).
+
+![Veðurkerfi](images/vedurspa.svg){#fig-markov-vedur width="65%"}
+
+Setjum sem svo að í dag sé þurrt.
+
+(a) Hve líklegt er að það rigni á morgun?
+
+(b) Hve líklegt er að það rigni hinn daginn (næsta dag eftir morgundaginn)?
+
+(c) Hve líklegt er að það rigni eftir viku?
+
+(d) (Áskorun) Hvað getum við búist við mörgum rigningardögum á ári?
+

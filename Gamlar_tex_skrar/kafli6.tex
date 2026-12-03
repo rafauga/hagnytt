@@ -1,0 +1,255 @@
+\documentclass[a4paper,12pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage[icelandic]{babel}
+\selectlanguage{icelandic}
+
+%\usepackage{tgtermes}
+\usepackage{lmodern}
+\renewcommand*\familydefault{\sfdefault} %% Only if the base font of the document is to be sans serif
+\usepackage[export]{adjustbox}
+\usepackage{forest}
+\usepackage{amsmath,amssymb,amsthm,textcomp,gensymb}
+\usepackage{multicol}
+\usepackage{pgf,tikz}
+\usepackage{pgfplots}
+\usetikzlibrary{graphs,graphs.standard, arrows, shapes, trees, snakes}
+\usetikzlibrary{shapes.geometric }
+\usetikzlibrary{automata, positioning, calc}
+\usepackage{anyfontsize}
+\usepackage{wrapfig}
+\usepackage{amsmath,amssymb,amsthm,textcomp}
+\usepackage{enumerate}
+\usepackage{multicol}
+\usepackage{wrapfig}
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    filecolor=magenta,      
+    urlcolor=red,
+}
+\usepackage{geometry}
+\geometry{total={210mm,297mm},
+left=25mm,right=25mm,%
+bindingoffset=0mm, top=15mm,bottom=20mm}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{venndiagram}
+\usepackage{array}
+\linespread{1.2}
+\renewcommand*\thesection{\arabic{section}}
+\newcommand{\linia}{\rule{\linewidth}{0.5pt}}
+
+% my own titles
+\makeatletter
+\renewcommand{\maketitle}{
+\begin{center}
+\vspace{2ex}
+{\huge \textsc{\@title}}
+\vspace{1ex}
+\\
+%\linia\\
+\end{center}
+}
+\makeatother
+
+\pagestyle{empty}
+
+
+\title{Hagnýtt stærðfræði í námi og kennslu - sjötta blað}
+\author{Ingólfur Gíslason}
+\date{2025}
+\setcounter{section}{33}
+\begin{document}
+
+\maketitle
+\underline{\hspace{16cm}}\\
+
+\section{Líkindatré: sama tilraun endurtekin}
+Mörg verkefni fyrir grunn- og framhaldsskóla og víðar má setja fram með líkindatré eða tíðnitré og leysa svo út frá því. Fyrst er hér eitt dæmi þar sem valið er úr tveimur kostum, A og B, tvisvar, og alltaf með sömu líkindum. Þetta er því framsetning á tvíkostadreifingu. 
+
+\begin{center}
+    \begin{tikzpicture}[scale=1, level distance=2.5cm, sibling distance=5cm, every child/.style={edge from parent path={(\tikzparentnode) -- (\tikzchildnode)}}
+        ]
+
+        % Root node
+        \node [draw, circle, minimum size=0.8cm] (root) {$\star$}
+            child { node (A1) {A}
+                child [sibling distance=3cm] { node (B1) {A} 
+                    edge from parent node[left=3pt] {0.7} }
+                child [sibling distance=3cm]{ node (B2) {B} 
+                    edge from parent node[right=3pt] {0.3} }
+                edge from parent node[left=5pt] {0.7} }
+            child { node (A2) {B}
+                child [sibling distance=3cm] { node (B3) {A} 
+                    edge from parent node[left=3pt] {0.7} }
+                child [sibling distance=3cm] { node (B4) {B} 
+                    edge from parent node[right=3pt] {0.3} }
+                edge from parent node[right=5pt] {0.3} };
+    \end{tikzpicture}
+\end{center}
+
+\noindent Við getum, með því að horfa á tréð og margfalda líkindi, spurt spurninga eins og:
+\begin{enumerate}[(a)]
+    \item Hve líklegt er að við fáum fyrst A og svo B?
+    \item Hve líklegt er að við fáum bæði A og B (í hvaða röð sem er)?
+    \item Hve líklegt er að við fáum aldrei B?
+    \item Hve líklegt er að við fengum fyrst A, ef við vitum að við fengum B í seinna skiptið? (Eða: hverjar eru líkurnar á því að fá fyrst A, gefið að við fáum B í seinna skiptið?)
+    \item Hve líklegt er að við fáum að minnsta kosti eitt B, ef við vitum að við fáum að minnsta kosti eitt A? (Eða: hverjar eru líkurnar á því að fá að minnsta kosti eitt B, gefið að við fáum að minnsta kosti eitt A?) 
+\end{enumerate}
+
+\section{Líkindatré: tvær ólíkar tilraunir}
+Við getum notað sömu framsetningu og reikniaðferðir fyrir verkefni þar sem valið er úr fleiri kostum, til dæmis fyrst á milli A og B, og svo á milli C og D (sama hvort A eða B gerðist í fyrsta skrefi). Þá er þetta ekki framsetning á tvíkostadreifingu en margar áhugaverðar aðstæður gefa tilefni til líkans þar sem gerðar eru tvær óháðar tilraunir. Athugið að þó að tréð sé teiknað í „skrefum“ og við tölum stundum um að eitthvað gerist fyrst, þá er það ekki endilega raunin um aðstæðurnar -- það er ekkert víst að tilraunirnar séu gerðar í þessari tímaröð.   
+
+\begin{center}
+    \begin{tikzpicture}[scale=1, level distance=2.5cm, sibling distance=5cm, every child/.style={edge from parent path={(\tikzparentnode) -- (\tikzchildnode)}}
+        ]
+
+        % Root node
+        \node [draw, circle, minimum size=0.8cm] (root) {$\star$}
+            child { node (A1) {A}
+                child [sibling distance=3cm] { node (B1) {C} 
+                    edge from parent node[left=3pt] {0.8} }
+                child [sibling distance=3cm]{ node (B2) {D} 
+                    edge from parent node[right=3pt] {0.2} }
+                edge from parent node[left=5pt] {0.7} }
+            child { node (A2) {B}
+                child [sibling distance=3cm] { node (B3) {C} 
+                    edge from parent node[left=3pt] {0.8} }
+                child [sibling distance=3cm] { node (B4) {D} 
+                    edge from parent node[right=3pt] {0.2} }
+                edge from parent node[right=5pt] {0.3} };
+    \end{tikzpicture}
+\end{center}
+
+\noindent Við getum, eftir sem áður, með því að horfa á tréð og margfalda líkindi, spurt spurninga eins og:
+\begin{enumerate}[(a)]
+    \item Hve líklegt er að við fáum C?
+    \item Hve líklegt er að við fáum bæði A og C (í hvaða röð sem er)?
+    \item Hve líklegt er að við fengum C, ef við vitum að við fengum A?
+    \item Hve líklegt er að við fengum A, gefið að við fengum C?
+    \item Hvers vegna eru svörin við (a) og (c) eins? Breyttu trénu svo þau verði ólík.
+\end{enumerate}
+
+\section{Tíðnitré}
+Við getum notað svipað tré en gert þá breytingu að nota tíðnitölur í stað líkinda. Það hefur sýnt sig að auðvelda mörgum að hugsa um skilyrt líkindi eins og voru reiknuð í síðustu liðum í fyrri dæmum. (Sjá til dæmis Sedlmeier, P., \& Gigerenzer, G. (2001). Teaching Bayesian Reasoning in Less Than Two Hours. Journal of Experimental Psychology: General, 130(3), 380–400.) Segjum til dæmis að við viljum finna út hve líklegt það sé að tiltekinn moli af nammi sé gallaður (súr) ef vitað er:
+\begin{itemize}
+    \item í framleiðslu voru 70\% í gulum pokum en 30\% í grænum pokum
+    \item í grænum pokum eru 10\% gallaðir, 
+    \item í gulum pokum eru 20\% gallaðir.
+\end{itemize}
+Við getum sett þetta fram með tíðnitré þar sem við hugsum okkur að byrja með 1000 mola, sem við svo flokkum:
+\begin{center}
+    \begin{tikzpicture}[scale=1, level distance=2.5cm, sibling distance=5cm, every child/.style={edge from parent path={(\tikzparentnode) -- (\tikzchildnode)}}
+        ]
+
+        % Root node
+        \node [draw, circle, minimum size=0.8cm] (root) {1000}
+            child { node (A1) {Gulur}
+                child [sibling distance=3cm] { node (B1) {gallaður} 
+                    edge from parent node[left=3pt] {140} }
+                child [sibling distance=3cm]{ node (B2) {í lagi} 
+                    edge from parent node[right=3pt] {560} }
+                edge from parent node[left=5pt] {700} }
+            child { node (A2) {Grænn}
+                child [sibling distance=3cm] { node (B3) {gallaður} 
+                    edge from parent node[left=3pt] {30} }
+                child [sibling distance=3cm] { node (B4) {í lagi} 
+                    edge from parent node[right=3pt] {270} }
+                edge from parent node[right=5pt] {300} };
+    \end{tikzpicture}
+\end{center}
+
+\noindent Við getum nú spurt spurninga og svarað þeim með því að leggja saman og reikna hlutföll, ef við veljum mola af handahófi úr framleiðslunni.  
+\begin{enumerate}[(a)]
+    \item Hve líklegt er að molinn sé gallaður?
+    \item Hve líklegt er að molinn komi úr gulum poka og sé gallaður?
+    \item Hve líklegt er að molinn hafi komið úr gulum poka, gefið að hann reynist gallaður?
+\end{enumerate}
+
+\section{Sjúkdómspróf I}
+Segjum að 1000 manns búi í bæ og af þeim þjáist 5\% af tilteknum sjúkdómi. Þá er sagt að algengi (e. prevalence) hans í bænum sé 5\%. Til er aðferð til að kanna hvort manneskja er með sjúkdóminn. Prófið er þannig að ef einhver hefur sjúkdóminn gefur það jákvæða niðurstöðu í 80\% tilfella. Hins vegar, ef manneskja er ekki með sjúkdóminn, þá gefur prófið ranglega jákvæða niðurstöðu í 10\% tilfella. Nú eru 200 íbúar valdir af handahófi í rannsókn þar sem þessi aðferð er notuð.
+\begin{enumerate}[(a)]
+\item Hvað má búast við að  margir muni fá þá sönnu niðurstöðu að þeir séu haldnir sjúkdómnum og hve margir þá ósönnu niðurstöðu að þeir séu veikir en eru það ekki í raun? Með öðrum orðum: hve margir fá jákvæða niðurstöðu í heild?
+\item Hve mörg prósent af þeim sem fá (sanna eða ósanna) jákvæða niðurstöðu að þeir séu veikir eru það \textbf{ekki} í raun og veru?
+\item Hvernig breytist svarið við (b) ef 50\% eru veik? En 1\%? Við hvaða algengi gefur jákvæð niðurstaða 50\% líkur á veikindum?
+\end{enumerate}
+
+\section{Sjúkdómspróf II: næmi og sértæki}
+Lífsýni er rannsakað til að fá úr því skorið hvort einstaklingur er með tiltekinn sjúkdóm. Næmi (e. sensitivity) prófs er geta þess til að finna þá einstaklinga sem raunverulega hafa sjúkdóminn. Næmi er því hlutfall einstaklinga með sjúkdóminn sem fær jákvæða prófniðurstöðu. Sértæki (e. specificity) er hins vegar geta prófsins til að greina rétt þá einstaklinga sem ekki hafa sjúkdóminn. Sértæki er því hlutfall einstaklinga sem ekki hafa sjúkdóminn sem fær réttilega neikvæða prófniðurstöðu. Við athugun á tilteknu prófi við ákveðnum sjúkdómi kom eftirfarandi í ljós:
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{ r|c|c| }
+\multicolumn{1}{r}{}
+ & \multicolumn{1}{c}{Sjúkir}
+ & \multicolumn{1}{c}{Ekki sjúkir} \\
+\cline{2-3}
+Jákvæð niðurstaða & 8 & 19 \\
+\cline{2-3}
+Neikvæð niðurstaða & 2 & 171 \\
+\cline{2-3}
+\end{tabular}
+\end{center}
+\end{table}
+\begin{enumerate}[(a)]
+    \item Hvert er næmi prófsins og hver er sértæki þess?
+    \item Hver eru líkindi þess að maður fái jákvæða niðurstöðu úr prófinu ef maður er ekki sjúkur? 
+    \item Hver eru líkindi þess að maður valinn af handahófi fái jákvæða niðurstöðu?
+    \item Hver eru líkindi þess að maður valinn af handahófi sé sjúkur ef hann fékk jákvæða niðurstöðu? 
+\end{enumerate}
+
+\section{Er nýja lyfið betra?} \label{sec:lyf}
+Rannsakendur eru að þróa nýtt lyf. Gamla lyfið læknaði 60\% þeirra sem tóku það. Tilraun er gerð með 100 manns. Þá læknuðust 70\% þeirra sem tóku lyfið. Hve líklegt er að nýja lyfið sé betra en hið gamla? Gerum ráð fyrir einungus tveimur möguleikum: manneskja læknast eða læknast ekki. 
+
+\newpage
+
+\section*{Um verkefnið um nýja lyfið}
+Við spurningunni í síðasta verkefni er ekki til beint svar. Í fyrsta lagi geta ótal atriði greint á milli hópsins sem tók nýja lyfið og þeirra sem hafa tekið gamla lyfið hingað til. En við horfum fram hjá öllum slíkum þáttum og gerum ráð fyrir að um eins hópa sé að ræða og sömu aðstæður. Það sem þá er hægt að gera í staðinn, er að spyrja um eitthvað eins og: Ef nýja lyfið er \textbf{ekki} betra, hve líklegt er að útkoma tilraunarinnar komi út eins og hún kom raunverulega út? En þetta er líka ekki nógu góð spurning alveg eins og hún stendur, vegna þess að hver tiltekin útkoma (að tilraunin heppnaðist í nákvæmlega 70 skipti) er ekki sérlega líkleg. Ein leið sem notuð er í svonefndri \textbf{tilgátuprófun} (með núlltilgátu) er að skoða líkindin á því að útkoman sé þessi sem kom út eða ólíklegri í þá átt sem við „viljum“, og ákveða fyrirfram „svæði“ (\textbf{höfnunarsvæði}) með lágum líkindum (oft miðað við 5\%). Ef raunverulega útkoman lendir á þessu svæði, höfnum við því að nýja lyfið sé ekki betra. Þetta er dálítið flókin setning (af því rökin eru dálítið flókin) en við getum líka orðað þetta svona: Ef ekkert hefur breyst (og líkindin eru ennþá 0.6) þá eru ekki nema 5\% líkindi á að fá útkomu (fjölda tilrauna sem heppnast) sem er hærri en einhver tiltekin tala (sem við eigum eftir að reikna út). Til að reikna út þá tölu gæti þurft að leggja saman nokkuð margar tölur, en ef við notum R og prófum okkur áfram er hægt að sjá að líkindin á að fleiri en 68 tilraunir sem heppnast (ef líkindin á því að hún heppnist einu sinni eru 0.6) eru 0.04. Líkindin á að fá fleiri en 67 tilraunir eru hins vegar 0.06. Svo við ákveðum að ef 69 eða fleiri tilraunir heppnast þá sé ólíklegt að líkindin í hvert skipti séu í raun 0.6 -- þau ættu að vera hærri.  
+
+\begin{figure}[h]
+  \includegraphics[width=0.95\textwidth, center]{tvikosta_test_68.png}
+\end{figure}
+
+Á súluritinu má sjá tvíkostadreifingu. Til þess að reikna út líkindi á því að 68 eða fleiri tilraunir heppnist er hægt að nota skipun í R: \texttt{1 - pbinom(68, size = 100, prob = 0.60)}. Það sem þessi skipun gerir er að reikna líkindi þess að fá minna en eða jafnt 68 jákvæðum útkomum í 100 tilraunum og draga þau frá 1. Eins og við vitum eru líkindin á því að fá nákvæmlega 67 jákvæðar útkomur jöfn $\binom{100}{67}0.6^{67} \cdot 0.4^{33}$, svo \texttt{pbinom} leggur í þessu tilviki saman öll svona líkindi frá 0 jákvæðum útkomum upp í 67.  
+
+Til að framleiða súluritið var notaður kóði með nokkrum viðbótum við eftirfarandi kóða. (Viðbæturnar voru til að lita grafið og fá betri tölur á x-ás.)
+\begin{verbatim}
+    fjoldi <- 100 # Fjöldi tilrauna
+    p <- 0.60 # Líkindi á að stök tilraun heppnist
+    x <- 0:fjoldi # Mögulegur fjöldi tilrauna sem heppnast: (0,1,...,100)
+    likindi <- dbinom(x, size = fjoldi, prob = p)  
+    # Reiknar líkindi fyrir hvern mögulegan fjölda
+
+    # Súlurit
+    barplot(likindi, names.arg = x, col = "blue", 
+    xlab = "Fjöldi sem heppnast", ylab = "Líkindi", 
+    main = paste("Tvíkostadreifing, n =",fjoldi, "og p =",p))
+\end{verbatim}
+
+Hér er svo kóðinn með viðbótum til fegrunar: 
+
+\begin{verbatim}
+    fjoldi <- 100 # Fjöldi tilrauna
+    p <- 0.60 # Líkindi á að stök tilraun heppnist
+    x <- 0:fjoldi # Mögulegur fjöldi sem heppnast (0,1,...,100)
+    likindi <- dbinom(x, size = fjoldi, prob = p)  # Reiknar líkindi
+
+    # Skilyrt litaval: blátt ef x < 68, annars rautt
+    bar_colors <- ifelse(x < 69, "blue", "red")
+
+    # Teikna súlurit án sjálfgefinna x-merkja
+    bp <- barplot(likindi, col = bar_colors, 
+          xlab = "Fjöldi sem heppnast", ylab = "Líkindi", 
+          main = paste("Tvíkostadreifing, n =", fjoldi, "og p =", p),
+          names.arg = NULL, xaxt = "n")  # Fjarlægir sjálfgefnar
+          tölur á x-ás 
+
+    # Bæta við tölum á x-ás á, skrefastærð 5
+    axis(1, at = bp[seq(1, length(x), by = 5)],
+    labels = x[seq(1, length(x), by = 5)])
+\end{verbatim}
+
+\end{document}

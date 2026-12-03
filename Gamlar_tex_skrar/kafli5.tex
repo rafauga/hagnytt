@@ -1,0 +1,133 @@
+\documentclass[a4paper,12pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage[icelandic]{babel}
+\selectlanguage{icelandic}
+
+%\usepackage{tgtermes}
+\usepackage{lmodern}
+\renewcommand*\familydefault{\sfdefault} %% Only if the base font of the document is to be sans serif
+\usepackage[export]{adjustbox}
+\usepackage{forest}
+\usepackage{amsmath,amssymb,amsthm,textcomp,gensymb}
+\usepackage{multicol}
+\usepackage{pgf,tikz}
+\usepackage{pgfplots}
+\usetikzlibrary{graphs,graphs.standard, arrows, shapes, trees, snakes}
+\usetikzlibrary{shapes.geometric }
+\usetikzlibrary{automata, positioning, calc}
+\usepackage{anyfontsize}
+\usepackage{wrapfig}
+\usepackage{amsmath,amssymb,amsthm,textcomp}
+\usepackage{enumerate}
+\usepackage{multicol}
+\usepackage{wrapfig}
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    filecolor=magenta,      
+    urlcolor=red,
+}
+\usepackage{geometry}
+\geometry{total={210mm,297mm},
+left=25mm,right=25mm,%
+bindingoffset=0mm, top=15mm,bottom=20mm}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{venndiagram}
+\usepackage{array}
+\linespread{1.2}
+\renewcommand*\thesection{\arabic{section}}
+\newcommand{\linia}{\rule{\linewidth}{0.5pt}}
+
+% my own titles
+\makeatletter
+\renewcommand{\maketitle}{
+\begin{center}
+\vspace{2ex}
+{\huge \textsc{\@title}}
+\vspace{1ex}
+\\
+%\linia\\
+\end{center}
+}
+\makeatother
+
+\pagestyle{empty}
+
+
+\title{Hagnýtt stærðfræði í námi og kennslu - fimmta blað}
+\author{Ingólfur Gíslason}
+\date{2025}
+\setcounter{section}{29}
+\begin{document}
+
+\maketitle
+\underline{\hspace{16cm}}\\
+
+
+\section{Hið sígilda að draga kúlur}
+Í krukku eru 100 kúlur. Af þeim eru 34 rauðar og 66 bláar.
+\begin{enumerate}[(a)]
+\item Ef dregin er ein kúla af handahófi, hver eru líkindi þess að við drögum rauða kúlu?
+\item Ef dregnar eru tvær kúlur af handahófi, hver eru líkindi þess að við drögum tvær rauðar kúlur?
+\item Ef dregnar eru þrjár kúlur af handahófi, hver eru líkindi þess að við drögum tvær rauðar kúlur og eina bláa kúlu? (Röðin skiptir ekki máli.)
+\item Rannsakið þetta nógu vel til að geta svarað öllum spurningum af þessu tagi. Til dæmis: ef dregnar eru 45 kúlur, hver eru líkindi þess að 23 þeirra séu rauðar og hinar bláar?
+\end{enumerate}
+
+\section{Hið sígilda að draga kúlur með endurtekningu}
+Í krukku eru 100 kúlur. Af þeim eru 34 rauðar og 66 bláar.
+\begin{enumerate}[(a)]
+\item Ef dregin er ein kúla, hún sett aftur ofan í krukkuna, og svo aftur dregin ein kúla, hver eru líkindi þess að við drögum rauða kúlu í hvert skipti?
+\item Ef dregnar eru þrjár kúlur í röð upp úr krukkunni, en þannig að kúla sem er dregin er alltaf sett aftur ofan í fyrir næsta drátt, hver eru líkindi þess að við drögum tvisvar rauða kúlu og einu sinni bláa kúlu? (Röðin skiptir ekki máli.)
+\item Rannsakið þetta nógu vel til að geta svarað öllum spurningum af þessu tagi. Til dæmis: ef dregið er 45 sinnum (dregin kúla alltaf sett aftur ofan í), hver eru líkindi þess að í 23 skipti hafi verið dregin rauð kúla (og í hin skiptin blá)?
+\end{enumerate}
+
+\section{Að hanna kúluverkefni}
+Þú færð 100 kúlur. Af þeim eru 50 rauðar og 50 bláar. Það eru tvær krukkur. Ein kúla verður dregin af handahófi og þú átt að ákveða hvernig á að skipta kúlunum í krukkurnar þannig að \textbf{hámarks líkindi séu á því að valin verði blá kúla}. \\
+Til dæmis: ef þú myndir velja að setja allar bláu kúlurnar í aðra krukkuna og allar rauðu kúlurnar í hina krukkuna, þá væru líkindin 50\% \\
+Er hægt að gera betur? Hvernig? \\
+(*Ef nemendur nota töflureikni eða forritun er hægt að gera tæmandi töflu. Þeir gætu þá líka búið til önnur dæmi með fleiri kúlum, krukkum, ...)
+
+\section{Veðurspá I}
+\label{sec:vedur}
+Setjum upp ofureinfalt líkan af veðri. Í því höfum við einungis áhuga á tvenns konar veðri: rigningu og þurrki. Við stillum líkanið þannig: Ef það rignir í dag eru líkurnar á því að það rigni aftur á morgun $0.5$. Ef það er þurrt í dag eru líkurnar á því að það verði aftur þurrt á morgun $0.75$. Við táknum þetta með eftirfarandi mynd af neti, þar sem $A$ táknar rigningu og $B$ táknar þurrk. Sem net er þetta þá \textit{vegið} net (af því leggirnir hafa fengið talnagildi) og \textbf{ekki} \textit{einfalt} net (af því hnútur getur tengst sjálfum sér). 
+
+\begin{center}
+\begin{tikzpicture}[->, >=stealth', auto, semithick, node distance=5cm]
+\tikzstyle{every state}=[fill=white,draw=black,thick,text=black,scale=1]
+\node[state]    (A)                     {$A$};
+\node[state]    (B)[right of=A]   {$B$};
+\path
+(A) edge[loop left]     node{$0.5$}         (A)
+    edge[bend left,below]      node{$0.5$}      (B)
+(B) edge[loop right]    node{$0.75$}     (B)
+    edge[bend left,above]     node{$0.25$}         (A);
+\end{tikzpicture}
+\end{center}
+
+Setjum sem svo að í dag sé þurrt.
+\begin{enumerate}[(a)]
+    \item Hve líklegt er að það rigni á morgun?
+    %0.5
+    \item Hve líklegt er að það rigni hinn daginn (næsta dag eftir morgundaginn)?
+    %0.5*0.75+0.5*0.5=0.625
+    \item Hve líklegt er að það rigni eftir viku?
+    
+    \item (Áskorun) Hvað getum við búist við mörgum rigningardögum á ári?
+\end{enumerate}
+
+
+%0.75*B + 0.5*(1-B) = B
+%0.25B + 0.5 = B 
+
+%0.5 = 0.75B
+%B=0.67
+%A=0.33
+
+0.5*0.75+0.5*0.5
+  
+\end{document}

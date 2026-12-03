@@ -1,0 +1,330 @@
+# Læsi á gröf og sambönd breytistærða {#sec-graphs-variables}
+
+```{r}
+#| label: uppsetning
+#| include: false
+library(ggplot2)
+library(patchwork)
+
+theme_set(theme_minimal(base_size = 11) + theme(
+  panel.grid.minor = element_blank(),
+  plot.title = element_text(face = "bold"),
+  legend.position = "top"
+))
+
+bla <- "#215a83"
+raud <- "#b84a4a"
+graen <- "#4f7d52"
+fjolublatt <- "#7b5aa6"
+
+# Komma í tugabrotum á ásum.
+is_tala <- function(x) format(x, trim = TRUE, decimal.mark = ",")
+```
+
+Í þessum kafla skoðum við hluta af því sem má kalla **læsi á stærðfræði** eða **stærðfræðilæsi**, nefnilega það sem snýr að gröfum og sambönd breytistærða sem tjáð eru með gröfum.  
+
+## Úlfar og hjartardýr {#sec-ulfar-hjartardyr}
+
+Grafið sýnir stofnstærð úlfa og hjartardýra á sama svæði frá 1845 til 1935.
+
+```{r}
+#| label: fig-ulfar-og-hjartardyr
+#| fig-cap: "Fjöldi úlfa og hjartardýra 1845-1935"
+#| fig-width: 8
+#| fig-height: 4.2
+#| echo: false
+
+# Hámörk úlfastofnsins
+# koma yfirleitt á eftir hámörkum hjartardýrastofnsins.
+ar <- c(1845, 1847, 1849, 1851, 1853, 1854, 1856, 1858, 1860,
+        1862, 1863, 1865, 1866, 1868, 1870, 1872, 1874, 1875, 1877,
+        1879, 1881, 1883, 1884, 1885, 1887, 1889, 1891, 1893, 1895,
+        1896, 1898, 1900, 1902, 1904, 1905, 1907, 1909, 1911, 1913,
+        1915, 1917, 1918, 1920, 1922, 1923, 1925, 1927, 1929, 1931,
+        1933, 1935)
+hjortur <- c(22, 23, 12, 72, 78, 88, 72, 12, 8, 24, 152, 100, 54,
+             4, 7, 60, 53, 100, 42, 10, 10, 44, 80, 135, 90, 25,
+             59, 65, 92, 54, 4, 5, 20, 70, 56, 20, 20, 54, 72, 57,
+             25, 13, 30, 66, 77, 51, 20, 5, 8, 92, 23)
+ulfur <- c(33, 47, 21, 8, 5, 5, 17, 35, 18, 8, 6, 63, 67, 25,
+           7, 7, 32, 46, 22, 12, 10, 19, 39, 76, 35, 12, 6, 6,
+           27, 55, 18, 3, 4, 41, 58, 60, 6, 5, 15, 33, 40, 30,
+           17, 5, 4, 15, 35, 12, 7, 19, 23)
+stopifnot(length(ar) == length(ulfur), length(ar) == length(hjortur),
+          any(ulfur == hjortur))
+stofnar <- rbind(
+  data.frame(ar = ar, fjoldi = ulfur, tegund = "Úlfar"),
+  data.frame(ar = ar, fjoldi = hjortur, tegund = "Hjartardýr")
+)
+litir <- c("Úlfar" = bla, "Hjartardýr" = raud)
+ggplot(stofnar, aes(ar, fjoldi, colour = tegund, linetype = tegund)) +
+  geom_line(linewidth = .75) + geom_point(size = 1.15) +
+  scale_colour_manual(values = litir) +
+  scale_linetype_manual(values = c("Úlfar" = "dashed", "Hjartardýr" = "solid")) +
+  scale_x_continuous(breaks = seq(1845, 1935, 10)) +
+  scale_y_continuous(breaks = seq(0, 160, 20), limits = c(0, 160)) +
+  labs(x = "Ár", y = "Fjöldi dýra (þúsundir)", colour = NULL, linetype = NULL)
+```
+
+(a) Finnið eitt ár þegar stofnarnir voru jafnstórir.
+(b) Hvernig breyttist úlfastofninn eftir breytingar á stofni hjartardýranna? Útskýrið út frá grafinu.
+
+## Einkunnir og nám {#sec-einkunnir-nam}
+
+* Sara segir að eftir því sem hún læri lengur, því hærri verði einkunnir hennar. 
+* Rikka segir að það skipti ekki máli hve lengi hún læri, hún fær alltaf sömu einkunn.
+* Rakel segir hún fái hærri einkunn eftir því sem hún læri lengur en bara þangað til hún hefur lært í þrjá tíma. Eftir það verður hún þreytt og einkunnirnar lækka ef hún lærir lengur. 
+* Lea sagði að fyrir sig virkaði ekkert að læra. Ef hún læri lengur þá lækki einkunnirnar hennar.
+
+Rissið gröf til að lýsa samböndum námstíma og einkunna eins og námsfólkið lýsti hér.
+
+## Gröf um loftslagsbreytingar {#sec-loftslagsbreytingar-samanb}
+
+Á eftirfarandi tveimur gröfum (punktaritum) má sjá meðalhitafrávik á jörðinni frá meðalhitastigi yfir árin 1951–1980. Hitafrávik 0° eitthvert ár myndi þýða að meðalhitastig jarðar það ár væri jafnt meðalhitastigi áranna 1951-1980.
+
+```{r}
+#| label: fig-hitafravik-samanburdur
+#| fig-cap: Hitafrávik 1880-2025 og 1940-1960
+#| fig-width: 9
+#| fig-height: 3.9
+#| echo: false
+
+slodir <- c(
+  "data/gistemp_global.csv",
+  "gistemp_global.csv",
+  "/data/gistemp_global.csv"
+)
+slod <- slodir[file.exists(slodir)][1]
+if (is.na(slod)) {
+  stop("Settu gistemp_global.csv í data/ eða við hlið QMD-skrárinnar.")
+}
+
+# Dálkaheitin koma á eftir lýsingarlínu í CSV-skránni.
+haus <- grep("^\\s*Year,", readLines(slod, warn = FALSE))[1]
+stopifnot(!is.na(haus))
+giss <- read.csv(slod, skip = haus - 1L, check.names = FALSE,
+                 na.strings = "***")
+stopifnot(all(c("Year", "J-D") %in% names(giss)))
+
+langt <- data.frame(ar = giss[["Year"]], fravik = giss[["J-D"]])
+langt <- subset(langt, ar >= 1880 & ar <= 2025)
+langt <- langt[order(langt$ar), ]
+stopifnot(identical(as.integer(langt$ar), 1880:2025),
+          all(is.finite(langt$fravik)))
+
+hiti <- subset(langt, ar >= 1940 & ar <= 1960)
+y_stutt <- c(-0.25, 0.25)
+tugakomma <- function(x) format(x, trim = TRUE, decimal.mark = ",")
+
+graf_stutt <- function() {
+  ggplot(hiti, aes(ar, fravik)) +
+    geom_hline(yintercept = 0, colour = "grey55") +
+    geom_point(colour = bla, size = 2) +
+    scale_x_continuous(breaks = seq(1940, 1960, 5)) +
+    scale_y_continuous(breaks = seq(-0.25, 0.25, 0.05),
+                       labels = tugakomma) +
+    coord_cartesian(ylim = y_stutt) +
+    labs(title = "Hitafrávik 1940–1960", x = "Ár", y = "Hitafrávik (°C)")
+}
+
+p_langt <- ggplot(langt, aes(ar, fravik)) +
+  geom_hline(yintercept = 0, colour = "grey55") +
+  geom_point(colour = bla, size = 1.2) +
+  annotate("rect", xmin = 1939.5, xmax = 1960.5,
+           ymin = y_stutt[1], ymax = y_stutt[2],
+           fill = NA, colour = raud, linewidth = 0.8) +
+  scale_x_continuous(breaks = c(seq(1880, 2000, 20), 2025)) +
+  scale_y_continuous(breaks = seq(-0.5, 1.25, 0.25),
+                     labels = tugakomma) +
+  labs(title = "Hitafrávik 1880–2025", x = "Ár", y = "Hitafrávik (°C)")
+
+p_langt + (graf_stutt() +
+  theme(plot.background = element_rect(colour = raud, fill = NA, linewidth = 0.8)))
+```
+
+Hægra grafið sýnir sömu punkta og eru innan rauða rammans á vinstra grafinu.
+
+Hvort grafið hentar betur til að útskýra loftslagsbreytingar? Útskýrið. Fjallið bæði um tímabilið og það mynstur sem sést.
+
+## Koltvísýringur í lofthjúpnum {#sec-co2-lofthjupur}
+
+Grafið sýnir mánaðarlegan styrk koltvísýrings (CO₂) í lofthjúpnum frá 2002 til 2006. Styrkurinn er gefinn í milljónarhlutum (ppm).
+
+```{r}
+#| label: fig-koltvisyringur
+#| fig-cap: "Styrkur CO~2~ í lofthjúpnum (ppm)"
+#| fig-width: 8.5
+#| fig-height: 4.1
+#| echo: false
+
+# Tólf gildi á ári, janúar til desember; áætluð eftir myndinni.
+ppm <- c(
+  372.3, 372.9, 373.4, 374.8, 375.5, 375.2, 373.7, 371.4, 370.7, 370.3, 372.2, 373.8,
+  374.8, 375.5, 376.0, 377.4, 378.3, 378.0, 376.6, 374.7, 373.0, 373.0, 374.3, 375.6,
+  376.8, 377.4, 378.0, 379.2, 380.4, 380.3, 379.4, 377.7, 375.6, 374.0, 374.1, 375.8,
+  377.4, 378.2, 379.6, 380.6, 382.1, 381.9, 381.8, 380.5, 378.4, 376.4, 376.8, 378.2,
+  380.1, 381.3, 382.0, 382.5, 384.8, 384.4, 384.0, 382.2, 380.2, 378.6, 379.1, 381.5
+)
+# Í endurgerðinni er toppurinn í maí öll fimm árin.
+stopifnot(length(ppm) == 60, all(apply(matrix(ppm, nrow = 12), 2, which.max) == 5))
+co2 <- data.frame(timi = 0:59, ppm = ppm)
+merki <- sort(c(seq(0, 48, 12), seq(4, 52, 12), seq(8, 56, 12)))
+heiti <- rep(c("Jan.", "Maí", "Sep."), 5)
+heiti[seq(1, 15, 3)] <- paste0("Jan.\n", 2002:2006)
+ggplot(co2, aes(timi, ppm)) +
+  geom_vline(xintercept = seq(0, 48, 12), colour = "grey75", linewidth = .45) +
+  geom_line(colour = bla, linewidth = .75) + geom_point(colour = bla, size = 1.15) +
+  scale_x_continuous(breaks = merki, labels = heiti) +
+  scale_y_continuous(breaks = seq(370, 385, 5), limits = c(370, 385)) +
+  labs(x = NULL, y = expression("Styrkur " * CO[2] * " (ppm)"))
+```
+
+a. Byggt á grafinu, í hvaða mánuði ársins 2007 mynduð þið spá hæstum styrk CO~2~?
+
+b. Styrkur koltvísýrings hækkar í heild frá 2002 til 2006. Lýsið einni athöfn mannkyns sem gæti hafa orsakað þessa hækkun.
+
+## Verkefni um verk {#sec-vinna-verk}
+
+Um sum verk má segja *því fleiri sem vinna verkið, því fyrr lýkur því.* Til dæmis ef taka á upp kartöflur eða tína jarðarber. 
+
+a. Rissið graf til að lýsa þessum aðstæðum, þar sem lóðrétti ásinn mælir tímann sem það tekur að ljúka verkinu og lárétti ásinn mælir hve margir taka þátt í verkinu.
+
+b. Gerið grein fyrir því hvernig grafið er teiknað: 
+
+   1. Er halli grafsins „upp“ eða „niður“? Hvers vegna?
+   2. Er grafið bein lína? Hvers vegna eða hvers vegna ekki?
+   3. Snertir grafið ásana? Ef svo er, hvar? Ef ekki, hvers vegna ekki?
+   
+Verkefnið er úr bók Swan og félaga [-@swan1985].
+
+## Skyn, smíði og gagnrýni {#sec-skyn-smidi-ryni}
+
+Lai og félagar [-@lai2016] flokka verkefni um gröf í raunverulegu samhengi eftir því hvort þau reyni á 
+
+* skyn (e. comprehension),
+* smíði (e. construction), eða
+* gagnrýni (e. critique). 
+
+Með **skyni** er átt við:
+
+* að þekkja sjónræn atriði sem einkenna tiltekin gröf (e. recognize graph features), til dæmis að finna hnit punkts, sjá hvort það er vaxandi eða minnkandi, eða geta borið saman mismunandi háar súlur í súluriti; 
+að túlka vensl milli breytistærða (e. interpret relationships) út frá sjónrænu atriðunum, til dæmis að geta sagt um (hluta af) fleygboga í grafi sem lýsir vegalengd sem falli af tíma, að jákvæð sveigja ferilsins sýni (jákvæða) hröðun;
+* að tengja við samhengi fræðigreinar eða veruleika, til að geta dregið ályktanir um samhengið. Til dæmis að útskýra út frá grafinu í verkefni [-@sec-ulfar-hjartardyr] hvernig fjöldi úlfa og hjartardýra á sama landsvæði breytist með tíma.
+
+Með **smíði** er átt við að geta búið til gröf til að lýsa venslum í gögnum eða útkomum tilrauna. Við sáum dæmi um erfiðleika við það að ofan í undirkaflanum um forhugmyndir. Slík verkefni geta líka leitt í ljós forhugmyndir nemenda um vísindaleg efni. Til dæmis ef nemandi teiknar beina línu til að lýsa því hvernig heitur hlutur kólnar í kaldara lofti þá er það til marks um að eitthvað vanti upp á vísindalegan skilning á slíkri kólnun. Ég tek undir með Lai og félögum að verkefni sem ganga einfaldlega út á að teikna punkta í hnitakerfi út frá gildistöflu leiða hvorki í ljós, né bæta, hæfni til smíði í þessum skilningi. Betra er að láta nemendur rissa gröf út frá lýsingu á  venslum, eins og í verkefni [-@sec-einkunnir-nam] um einkunnirnar eða verkefni [-@sec-vinna-verk].
+
+Með **gagnrýni** er átt við að meta hvort framsetning með grafi gefi góðar og gagnlegar upplýsingar og að leggja mat á það hvaða ályktanir skynsamlegt er að draga út frá grafinu. Dæmi var um slíka spurningu í verkefni [-@sec-loftslagsbreytingar-samanb] um loftslagsbreytingar. 
+
+## Íþróttir {#sec-ithrottir}
+
+Segjum sem svo að þið velduð af handahófi 100 manns og mælduð hve þungir þeir væru. Síðan biðjið þið þau að keppa í hástökki, lyftingum og pílukasti.
+
+Rissið upp graf (punktarit) fyrir hverja keppnisgrein sem sýna hvernig þið haldið að niðurstöðurnar yrðu og útskýrið hvert graf. Segið vel frá öllum forsendum sem þið gefið ykkur.
+
+Ræðið svo að hvaða leyti verkefnið reynir á skyn, smíði og gagnrýni.
+
+Verkefnið er úr bók Swan og félaga [-@swan1985].
+
+## Heit skál á köldu borði {#sec-skal-hiti}
+
+Heit skál er sett á borð. Grafið sýnir hvernig hiti skálarinnar og borðsins undir henni breytist.
+
+```{r}
+#| label: fig-skal-og-bord
+#| fig-cap: "Skál og borð"
+#| fig-width: 7
+#| fig-height: 4.2
+#| echo: false
+
+minutur <- seq(0, 30, by = .1)
+# Eftir 15 mínútur sýnir líkanið báða ferla við 30 °C.
+hlutfall <- pmax(0, (exp(-minutur / 5.5) - exp(-15 / 5.5)) / (1 - exp(-15 / 5.5)))
+stopifnot(hlutfall[1] == 1, all(hlutfall[minutur >= 15] == 0))
+hiti <- rbind(
+  data.frame(timi = minutur, grader = 30 + 30 * hlutfall, hlutur = "Skál"),
+  data.frame(timi = minutur, grader = 30 - 10 * hlutfall, hlutur = "Borðflötur")
+)
+ggplot(hiti, aes(timi, grader, colour = hlutur, linetype = hlutur)) +
+  geom_line(linewidth = .95) +
+  geom_point(data = subset(hiti, timi == 0), size = 2.3) +
+  scale_colour_manual(values = c("Skál" = bla, "Borðflötur" = fjolublatt)) +
+  scale_linetype_manual(values = c("Skál" = "solid", "Borðflötur" = "solid")) +
+  scale_x_continuous(breaks = seq(0, 30, 3)) +
+  scale_y_continuous(breaks = seq(0, 70, 10), limits = c(0, 70)) +
+  labs(x = "Tími (mínútur)", y = "Hiti (°C)", colour = NULL, linetype = NULL)
+```
+
+a. Hver var hiti skálarinnar í upphafi?
+
+b. Hver var hiti borðflatarins í upphafi?
+
+c. Lýsið muninum á lögun ferlanna.
+
+d. Notið grafið til að útskýra hvernig hiti skálarinnar og borðflatarins breytast.
+
+e. Hvaða spurningar hér að ofan reyna á hvaða þátt *skyns*, samkvæmt þrískiptingu Lai og félaga?
+
+Verkefnið er úr fylgigögnum greinar Lai og félaga [-@lai2016].
+
+## Tíðnigröf {#sec-tidnigrof}
+
+Á eftirfarandi myndum eru nokkrar tíðnidreifingar sýndar með samfelldum tíðniritum. Þá hugsum við um ásana sem samfellda mælikvarða þó að gögnin séu ekki endilega samfelld. Til dæmis gætu dreifingarnar hér lýst einkunnum á prófi þar sem einkunn var gefin með stigum á bilinu 0 til 100 þó að nákvæmast væri að sýna það með súluriti með (allt að) 101 súlu. 
+
+![Tíðnigröf A–H.](images/tidnigrof.png){#fig-tidnigrof width=90%}
+
+a. Búið til „sögu“ eða lýsingu um hverja tíðnidreifingu. Við gætum ákveðið tiltekið þema eins og útkomur á tilteknu prófi (eða ekki). Sem dæmi gæti ein dreifingin lýst „útkomu á prófi þar sem allir gátu eitthvað en enginn gat allt og það var mikil dreifing“. 
+
+b. Lýsið hverri dreifingu í tveimur setningum sem myndi gera öðrum mögulegt að skilja hvaða dreifingu þú átt við (bara með því að lesa setningarnar). 
+Hvað er líkt og hvað er ólíkt með þessum dreifingum? 
+
+c. Í verkefninu reynir á skyn og gagnrýni. Nefnið að minnsta kosti tvö dæmi um hvorutveggja í mögulegum úrlausnum á a- og b-lið og segið hvernig og hvers vegna.
+
+Myndirnar eru úr grein Swan [-@swan2008].
+
+## Fræ sem spíruðu {#sec-frae-spira}
+
+```{r}
+#| label: fig-frae
+#| fig-cap: "Myndrit um fræ"
+#| fig-width: 9
+#| fig-height: 3.8
+#| echo: false 
+
+manudir <- c("Apríl", "Júní", "Ágúst", "Október")
+tegundir <- c("Ertur", "Baunir", "Gulrætur")
+frae <- data.frame(
+  manudur = factor(rep(manudir, 3), levels = manudir),
+  tegund = factor(rep(tegundir, each = 4), levels = tegundir),
+  fjoldi = c(20, 37, 30, 10, 23, 33, 28, 8, 27, 23, 20, 15)
+)
+litir_frae <- c(Ertur = bla, Baunir = raud, Gulrætur = graen)
+
+p_sulur <- ggplot(frae, aes(manudur, fjoldi, fill = tegund)) +
+  geom_col(position = "dodge") +
+  scale_fill_manual(values = litir_frae) +
+  labs(title = "Fjöldi fræja sem spíruðu", x = NULL, y = "Fjöldi", fill = NULL)
+
+# Hver kaka notar allar þrjár tegundir en aðeins einn mánuð.
+p_kokur <- ggplot(frae, aes(x = factor(""), y = fjoldi, fill = tegund)) +
+  geom_col(width = 1, position = "fill") +
+  scale_fill_manual(values = litir_frae) +
+  coord_polar(theta = "y") +
+  facet_wrap(~manudur, nrow = 1) +
+  scale_y_continuous(expand = c(0, 0)) +
+  labs(title = "Fræ sem spíruðu", fill = NULL) +
+  guides(fill = "none") +
+  theme_void() + theme(plot.title = element_text(face = "bold"))
+
+p_sulur + p_kokur + plot_layout(widths = c(1, 1.35))
+```
+
+Bjarni sáði þremur tegundum af fræjum í apríl, júní, ágúst og október. Hann taldi fjölda fræja af hverri tegund sem spíruðu og gerði þessi súlurit. Hann gerði líka kökurit til að sýna hvenær best væri að sá gulrótarfræjum.
+
+a. Bjarni ályktaði að fleiri gulrótarfræ spíruðu í október en í öðrum mánuðum. Eruð þið sammála? Útskýrið með hliðsjón af myndritunum.
+
+b. Hvernig gætum við bætt framsetninguna hans Bjarna til að hjálpa lesendum að draga réttar ályktanir? Kannski væri hægt að breyta yfirskriftum eða skýringum?
+
+Verkefnið er úr fylgigögnum greinar Lai og félaga [-@lai2016].
+
+
+

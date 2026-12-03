@@ -1,0 +1,6 @@
+# Hugtök úr stærðfræðimenntun {#sec-hugtok-og-heiti}
+
+## Framsetning {#sec-hugtak-framsetning}
+
+Einn skilningurinn á því hvað það er að skilja hugmynd, er maður geti tjáð hana á ólíka vegu til þess að leggja áherslu á ólíkar hliðar þess og geti tengt eða þýtt á milli þessara ólíku birtingarmynda. Í stærðfræðimenntun er venja að kalla slíka birtingarmynd **framsetningu** (e. representation). Í stærðfræði eru hugtök óhlutbundin umfram aðrar greinar og leið okkar að þeim er eingöngu gegnum framsetningar. Til dæmis getum við skoðað sama samband stærða á ólíka vegu, til dæmis með töflu, grafi eða formúlu. Algert lykilatriði í stærðfræðinámi er að ná tökum á að þýða og tengja milli ólíkra framsetninga. Annað lykilatriði er svo að ná tökum á að þýða og tengja milli líkra framsetninga ef framsetningarhátturinn býður upp á það, það er að segja ef hann er hluti af reiknikerfi. Þetta síðastnefnda er í raun það að ná tökum á reikningi. 
+

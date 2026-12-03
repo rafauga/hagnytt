@@ -1,0 +1,32 @@
+\def\pgfsysdriver{pgfsys-dvisvgm.def}
+\documentclass[tikz,border=2mm]{standalone} 
+\usepackage{amsmath,amssymb,amsthm,textcomp,gensymb}
+\usepackage{pgf,tikz}
+\usepackage{pgfplots}
+\usetikzlibrary{graphs,graphs.standard, arrows, shapes, trees, snakes, decorations.pathmorphing}
+\usetikzlibrary{shapes.geometric }
+\usetikzlibrary{automata, positioning, calc}
+
+\begin{document}
+
+\begin{center}
+    \begin{tikzpicture}[scale=1, level distance=2.5cm, sibling distance=5cm, every child/.style={edge from parent path={(\tikzparentnode) -- (\tikzchildnode)}}
+        ]
+
+        % Root node
+        \node [draw, circle, minimum size=0.8cm] (root) {$\star$}
+            child { node (A1) {A}
+                child [sibling distance=3cm] { node (B1) {C} 
+                    edge from parent node[left=3pt] {0.8} }
+                child [sibling distance=3cm]{ node (B2) {D} 
+                    edge from parent node[right=3pt] {0.2} }
+                edge from parent node[left=5pt] {0.7} }
+            child { node (A2) {B}
+                child [sibling distance=3cm] { node (B3) {C} 
+                    edge from parent node[left=3pt] {0.8} }
+                child [sibling distance=3cm] { node (B4) {D} 
+                    edge from parent node[right=3pt] {0.2} }
+                edge from parent node[right=5pt] {0.3} };
+    \end{tikzpicture}
+\end{center}
+\end{document}

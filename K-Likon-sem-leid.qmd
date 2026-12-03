@@ -1,0 +1,178 @@
+# Líkön sem leið til náms {#likon-sem-leid}
+
+Í þessum kafla eru kynnt frumatriði um stærðfræðilíkön í námi og kennslu.
+
+::: {.callout-note title="Hugleiðið og ræðið"}
+- Hvað veist þú um stærðfræðileg líkön?
+- Hvað er stærðfræðilegt líkan í þínum huga?
+- Þekkirðu einhver dæmi um stærðfræðileg líkön? Hvað veistu um þau?
+- Hvert er hlutverk stærðfræðilíkana í stærðfræðikennslu í grunn- og framhaldsskóla og hvað gæti það verið?
+:::
+
+## Líkön: fyrsta skilgreining {#sec-likon-fyrsta}
+
+**Stærðfræðilegt líkan** eða **stærðfræðilíkan** (e. mathematical model) er einfölduð framsetning á einhverjum hluta raunverulegra aðstæðna eða fyrirbæra með stærðfræðilegum hugtökum, fullyrðingum og framsetningum. Líkanið inniheldur nauðsynlega, og af ásetningi, einungis upplýsingar um tilteknar hliðar á viðfangsefninu en ekki aðrar. Það fer eftir samhenginu hvað skiptir máli og hvað skiptir ekki máli fyrir markmiðin hverju sinni.
+
+Við notum stærðfræðilíkön til þess að **lýsa**, **útskýra** og **spá** fyrir um aðstæður, ferli og fyrirbæri. Auk þess eru stærðfræðilíkön í auknum mæli notuð til þess að **stjórna** eða **móta** veruleika okkar, til dæmis því hvað við sjáum á samfélagsmiðlum og borgum í skatta.
+
+Í grófum dráttum eru stærðfræðilíkön einkum smíðuð á tvo vegu: 
+
+1. Út frá hráum gögnum eru fundnar jöfnur, gröf og föll sem falla „vel“ gögnunum. Þá er ekki endilega tengt við eðli fyrirbæranna, líkanasmiðirnir hafa ef til vill enga kenningu um það hvers vegna gögnin eru eins og þau eru.
+
+2. Út frá þekktum lögmálum náttúrufræða og kenningum á því „hvað er að gerast“. Dæmi um það er HadCM3 loftslagslíkanið (Hadley Centre Coupled Model, version 3) sem notar lögmál eðlisfræðinnar (jöfnur, diﬀurjöfnur...) og tölvur til að reikna gildi breytistærða bæði afturábak og áfram í tíma, og þær niðurstöður bornar saman við raunveruleg mæligildi.
+
+Oft vinna þessar tvær leiðir saman. Við vitum eitthvað um eðli hlutanna og notum gögn til að fylla inn í kenningarnar.  
+
+Hvort sem nemendur læra um stærðfræðilíkön gegnum enduruppgötvun eða beina kennslu eru markmiðin að nemendur skilji betur hlutverk stærðfræðinnar í heiminum og verði hæfari til að taka vel ígrundaðar og undirbyggðar ákvarðanir og afstöðu, eins og nauðsynlegt er fyrir virka, hugsandi og gagnrýna borgara.
+
+PISA-stofnunin leggur mikla áherslu á stærðfræðilíkön í skilgreiningu sinni á **stærðfræðilæsi**. Líta má á stærðfræðilæsi sem hæfni í að búa til, vinna með og túlka stærðfræðilíkön. Hér er skýringarmynd úr íslenskri skýrslu um PISA frá 2015, í kafla eftir Freyju Hreinsdóttur.
+
+![Hringrás stærðfræðilæsis í PISA-skýrslu 2015](images/PISA_laesi_model.png){#fig-PISA-hringur fig-align="center" width="75%"}
+
+Takið eftir því að stærðfræðilíkanið er smíðað í fasanum *setja fram*. Því er svo beitt og hlutir reiknaðir út í fasanum *beita*. Þá er stærðfræðilega lausnin skoðuð og *túlkuð* yfir á upphaflega verkefnið: Hvað segir stærðfræðilausnin um raunveruleikann? Að lokum er lagt *mat* á lausnina. Út frá því er stærðfræðilíkanið oft endurskoðað og annar hringur hefst.
+
+## Ólík markmið og áherslur í kennslu {#sec-olik-markmid}
+
+Í [aðalnámskrá, kafla 25 (Stærðfræði)](https://www.adalnamskra.is/grunnskoli/kafli-25-staerdfraedi-2024) segir í undirkaflanum **Að geta spurt og svarað með stærðfræði** að við lok 10. bekkjar geti nemandi:
+
+> sett upp, túlkað og gagnrýnt stærðfræðilegt líkan af raunverulegum aðstæðum. Það getur m.a. falið í sér reikning, teikningar, myndrit, jöfnur og föll.
+
+Þessu markmiði má skipta í tvennt: annars vegar að geta smíðað stærðfræðilíkan frá grunni og hins vegar að geta notað tilteknar, þekktar gerðir stærðfræðilíkana. Greina má að minnsta kosti þrenns konar áherslu í kennslu:
+
+1.  **Ferli:** Að kenna nemendum að smíða stærðfræðilíkön frá grunni.
+2.  **Stærðfræðihugtök:** Að nota smíði stærðfræðilíkana til þess að kenna og læra stærðfræði.
+3.  **Þekkt líkön:** Að kenna nemendum að nota og/eða túlka tiltekin stærðfræðilíkön.
+
+Hugmyndin með áherslu á ferlið er yfirleitt að raunverulegt samhengi skipti meginmáli, að það sé „raunverulega raunverulegt“ og tekið alvarlega. Þá er gert ráð fyrir að stærðfræðilega inntakið sem ætlast er til að nemendur noti sé þeim mjög vel tamt, til dæmis að þeir hafi þekkt það í að minnsta kosti tvö ár.
+
+Í áherslunni á stærðfræðihugtök hefur stærðfræðin forgang. Þá skiptir ekki öllu máli að verkefnið sé algerlega raunverulegt eða að allar flækjur raunveruleikans séu teknar inn í myndina. Tilgangurinn er að byggja upp þekkingu og skilning á stærðfræði.
+
+Með áherslu á þekkt líkön er farið nær því sem hefðbundið er: Nemendum er kennt að nota tilteknar, vel skilgreindar gerðir stærðfræðilíkana sem þeir æfa sig að nota. Að sjálfsögðu er hægt að samþætta markmiðin og fara einhvers konar millileið.
+
+### Ferlið: áhersla (a) {#sec-ahersla-ferlid}
+
+Ef áherslan er á að kenna nemendum ferlið við að búa til stærðfræðilíkan er mikilvægt að verkefnið sé mjög „raunverulegt“ fyrir nemendum. Þeir gætu sjálfir þurft að finna út hvaða upplýsinga þarf að afla og afla þeirra. Veita má stuðning, til dæmis með því að beina nemendum að áreiðanlegum upplýsingaveitum, en upplýsingarnar ættu ekki að vera á tilbúnu „stærðfræðiformi“.
+
+Ekki er hægt að ætlast til þess að nemendur noti stærðfræðihugtök sem þeir hafa ekki náð góðum tökum á, þar sem verkefnið sjálft og allt ferlið er nógu flókið. Mikil áhersla er þá á að setja skýrt fram allar forsendur, reikniaðferðir, túlkun niðurstaðna og mat á nákvæmni og réttmæti líkansins. Ef unnið er á þennan hátt þarf að gefa góðan tíma.
+
+Stærðfræðikennari verður að vega og meta hvort tíminn sem fer í „annað en stærðfræði“ sé þess virði. Vinsæl dæmi um verkefni af þessu tagi gætu verið að skipuleggja veislu eða hópferðalag eða að spara fyrir einhverju. Stundum verður stærðfræðin sjálf þó nánast að engu eða er allt of einföld. Ef ekki þarf stærðfræði umfram samlagningu og frádrátt á verkefnið til dæmis varla heima í námsefni efri bekkja grunnskóla.
+
+### Stærðfræðinám gegnum líkanagerð: áhersla (b) {#sec-ahersla-gegnum}
+
+Ef áherslan er á að nemendur læri stærðfræðihugtök má draga úr áherslunni á að verkefnið sé áþreifanlegt og aðkallandi og gefa nemendum allar nauðsynlegar upplýsingar. Verkefnið þarf að vera raunverulegt fyrir nemendum, en sleppa má mörgum þeim flækjum sem koma upp í raunverulegum verkefnum. Einnig má nota þrautir og hálfstærðfræðilegt samhengi og gefa einfaldaðar upplýsingar, hugsanlega að hluta á stærðfræðilegu formi sem nemendum er vel tamt.
+
+Tilgangurinn er að nemendur verði meðvitaðir um stærðfræðileg tengsl sem þeir hafa ekki áður áttað sig á. Þetta eru verkefni sem henta RME-nálgun á stærðfræði, þar sem nemendur enduruppgötva stærðfræðina. Verkefnin eru hönnuð þannig að nemendur neyðist til að átta sig á þessum tengslum. Kennarinn verður því að vita fyrirfram að hvaða stærðfræðihugtökum er stefnt. Þetta er ólíkt áherslu (a), þar sem nemendur eiga þegar að hafa nauðsynleg stærðfræðihugtök á valdi sínu. Verkefnin þurfa ekki endilega að vera jafn viðamikil eða tímafrek og ferlisverkefni. Eftirfarandi er dæmi um líkanaverkefni þar sem stefnt er að því að nemendur auki skilning sinn á stærðfræði.
+
+::: {.callout-note title="Spurning: Hve lengi er hundur að sprengja 100 blöðrur?"}
+- Skoðið verkefnið [Hve lengi er hundur að sprengja 100 blöðrur?](https://blog.mrmeyer.com/2017/the-difference-between-math-and-modeling-with-math-in-five-seconds)
+- Hvers konar stærðfræðilíkan myndirðu nota til þess að lýsa, spá fyrir um og skilja aðstæðurnar?
+- Hvaða möguleikar felast í verkefninu til að kenna stærðfræði?
+:::
+
+### Að kenna tiltekin líkön: áhersla (c) {#sec-ahersla-kenna-tiltekin}
+
+Ef áherslan er á að nemendur læri tiltekin líkön eða gerðir af líkönum ætti verkefnið að vera raunverulegt fyrir nemendum en þarf þó ekki að vera hluti af þeirra eigin veruleika. Upplýsingar eru yfirleitt gefnar og einfaldaðar og ef til vill eru þægilegar tölur valdar. Forsendur og þær upplýsingar sem nota á hafa verið ákveðnar.
+
+Stundum er ætlast til þess að nemendur átti sig sjálfir á stærðfræðilegum tengslum og aðferðum, en stundum eru þessir hlutir kynntir fyrirfram. Hlutverk nemenda er þá að nota hugtök og aðferðir sem þegar hafa verið útskýrð. Líkönin eru yfirleitt tiltölulega háþróuð og því ekki alltaf raunhæft að nemendur smíði þau sjálfir. Þau eru þó misflókin og misjafnt hve mikinn tíma nemendur þurfa til að ná tökum á þeim. Stundum tekur það margra ára nám.
+
+Algeng dæmi í skólanámsefni eru verkefni um línuleg líkön. Þá er jöfnu beinnar línu beitt til að svara spurningum um aðstæður sem augljóslega má lýsa með slíku líkani. Hér er dæmi úr *Skala 2A*, bls. 75, þar sem línulega líkanið er gefið og nemendur vinna út frá því.
+
+![Dæmi um línulegt líkan úr Skala 2A, bls. 75](images/skali-2a-bls-75.png){fig-align="center" width="75%"}
+
+### Verkefni: Flugvél undirbúin fyrir næsta flug
+
+Skoðið eftirfarandi verkefni úr @burkhardt2024a [bls. 11]. Leysið verkefnið og setjið síðan fram greiningu út frá líkaninu í [-@sec-likon-fyrsta]: hvað gerið þið sem fellur undir hvern þátt í líkaninu og hvað teljið þið líklegt að nemendur geri? Hvaða stærðfræðilega þekking er nauðsynleg fyrir nemendur til að takast á við verkefnið? Að hvaða markmiði fellur verkefnið best: (a) að kenna nemendum að smíða stærðfræðilíkan, (b) að nota smíði stærðfræðilíkana til að kenna stærðfræði eða (c) að kenna nemendum að nota eða túlka þekkt stærðfræðilíkön?     
+
+Frá því að flugvélin lendir þar til hún tekur aftur á loft þarf að vinna eftirfarandi verk.
+
+::: {.center-table-70}
+
+|   | Verk                                           | Tími (mínútur) |
+|:--|:-----------------------------------------------|---------------:|
+| A | Koma farþegunum út úr flugvélinni              |             10 |
+| B | Þrífa farþegarýmið                             |             20 |
+| C | Fylla á eldsneyti                              |             40 |
+| D | Taka farangurinn úr farangursrýminu            |             25 |
+| E | Koma farþegum næsta flugs um borð              |             25 |
+| F | Hlaða farangri næsta flugs í farangursrýmið    |             35 |
+| G | Gera lokaöryggisathugun fyrir flugtak          |              5 |
+
+:::
+
+Hver er stysti tíminn sem þarf til að ljúka öllum verkunum?
+
+## Líkön, RME og PISA {#sec-likon-rme-pisa}
+
+Ein nálgun á kennslu og nám í stærðfræði mætti nefna **líkön sem leið til stærðfræðináms**. Hugmyndirnar sem ræddar eru hér eru meðal annars byggðar á vinnu og rannsóknum hollenskra fræðimanna sem kalla nálgun sína **Realistic Mathematics Education** (RME).
+
+Grunnhugmyndin er að nemendur læri stærðfræði með því að enduruppgötva hana með stuðningi. Vinnu nemenda má greina í tvo fasa, sem oft blandast saman:
+
+1.  **Lárétt stærðfræði (*horizontal mathematization*):** Að finna leiðir til að setja fram aðstæður sem eru nemendum raunverulegar og skiljanlegar. Leiðirnar sem nemendur finna verða nauðsynlega stærðfræðilegar **vegna eðlis viðfangsefna og spurninga** en ekki vegna þess að textinn fari beinum orðum fram á það.
+2.  **Lóðrétt stærðfræði (*vertical mathematization*):** Að þróa stærðfræðina sem verður til áfram á stærðfræðilegum forsendum. Fókusinn færist frá tengslum raunveruleikans við stærðfræði yfir á stærðfræðina sjálfa.
+
+Hugsunin er að nemendur fáist bæði við að finna upp leiðir til að **setja fram** og **skrásetja**, sem er oft uppspretta stærðfræðihugtaka, og finna nauðsynlegar afleiðingar af framsetningum sínum og eiginleikum þeirra. Hlutverk kennara er meðal annars að viðhalda hugsun nemenda, fá nemendur til að tjá hugmyndir sínar og setja sig inn í hugmyndir annarra. Kennari bendir einnig á veikleika, spyr krefjandi spurninga og tengir hugmyndir nemenda við viðtekin hugtök og framsetningar í skólabókum.
+
+### Atriði sem þarf að hafa í huga í RME-kennslu {#sec-atridi-rme}
+
+1.  Upphaflegu verkefnin í láréttu stærðfræðinni eiga að vera á tungumáli sem nemendur skilja. Kennarar verða að ganga úr skugga um að allir nemendur skilji þau. Verkefnin eiga ekki að innihalda tæknileg hugtök eða orðalag sem nemendur skilja ekki. Ef slíkt kemur fyrir þarf kennari að gera verkefnið **skiljanlegt** án þess að gera það **einfaldara**. Verkefnin geta, og þurfa oft, að innihalda stærðfræðihugtök sem nemendur skilja.
+2.  Kennari á ekki að sitja á hliðarlínunni. Hann þarf að vera virkur í að draga fram hugsun nemenda og spyrja spurninga sem reyna á þá. Kennari þarf einnig að draga saman og tengja hugmyndir sem eru að fæðast við aðrar og fyrri hugmyndir, fá nemendur til að vera nákvæmir og að lokum kynna tæknileg heiti og viðteknar framsetningar.
+
+RME-nálgunin hefur haft mikil áhrif á sýn PISA á stærðfræði. PISA-verkefnin eru hugsuð út frá verkefnum í anda RME. Lárétta stærðfræðin samsvarar vel líkanagerð, sérstaklega því sem kallað er **setja fram**, **túlka** og **meta**. Lóðrétta stærðfræðin samsvarar ekki endilega **beitingu**, því hún leggur meiri áherslu á rökhugsun og sköpun en beiting getur falist í hreinum reikningi.
+
+## Jafna beinnar línu {#sec-jafna-bein-lina}
+
+Hvernig kennum við „jöfnu beinnar línu“? Hér eru geﬁn mjög einfölduð og gróf dæmi sem ber að taka með viðeigandi fyrirvara.
+
+### Hefðbundin leið {#sec-jafna-hefd}
+
+Hefðbundin kennsluleið gæti verið á þessa leið:
+
+1.  Sýna nemendum dæmi um beinar línur í hnitakerfi og ef til vill dæmi úr raunveruleikanum.
+2.  Útskýra jöfnu beinnar línu og tengsl hennar við punkta í hnitakerfinu.
+3.  Sýna hvernig finna má jöfnu beinnar línu út frá gefinni mynd í hnitakerfi.
+4.  Nemendur reikna svipuð dæmi og kennari gengur á milli og aðstoðar.
+
+### Líkön sem leið til náms {#sec-jafna-likanaleid}
+
+Ef kennt er með *líkönum sem leið til náms* væri lýsingin nær þessari:
+
+1.  Nemendur fá verkefni, til dæmis að spá fyrir um eitthvað út frá upplýsingum sem þeir skilja, til dæmis:
+    - [Hve lengi er hundur að sprengja 100 blöðrur?](https://blog.mrmeyer.com/2017/the-difference-between-math-and-modeling-with-math-in-five-seconds)
+    - [Hvenær fyllist vaskurinn?](https://threeacts.mrmeyer.com/leakyfaucet/)
+    - Hve lengi er farsími að hlaðast?
+2.  Kennari styður nemendur og fær þá til að finna leiðir til að skrásetja og setja fram upplýsingarnar sem þeir hafa. Ef til vill þekkja þeir hnitakerﬁ að einhverju leyti á þessu stigi og þá kemur til greina að stinga upp á því ef nemendur gera það ekki sjálﬁr.
+3.  Nemendur nota þær leiðir sem þeir hafa til að finna svör og reikna það sem þarf.
+4.  Kennari eða verkefnið spyr fleiri spurninga sem vekja athygli á mikilvægum atriðum og skapa þörf fyrir að setja upplýsingar fram með jöfnu beinnar línu.
+5.  Kennari tekur lærdóminn saman í samvinnu við nemendur.
+6.  Fleiri verkefni geta fylgt, bæði æfingar og verkefni um sambærilegar aðstæður.
+
+Þessi lýsing er frekar dæmi um lárétta stærðfræði en lóðrétta. Lóðrétta stærðfræðin felst í að komast að stærðfræðilegum eiginleikum beinna lína, til dæmis „tvær línur eru lóðréttar hvor á aðra ef og aðeins ef margfeldi hallatalna þeirra er −1“, sem svo má líka tjá á stærðfræðilegu táknmáli:
+
+$$
+\text{Tvær línur eru hornréttar} \iff m_1m_2=-1,
+$$
+
+þar sem $m_1$ og $m_2$ eru hallatölur línanna.
+
+Hefðbundna leiðin er að segja nemendum regluna, útskýra hugsanlega hvers vegna hún gildir, sýna dæmi og láta nemendur æfa sig. Ef kennt er með líkönum sem leið til náms rannsaka nemendur málið sjálfir og finna svarið með eigin hugkvæmni út frá spurningum og leiðbeiningum. Slík verkefni má byggja upp þannig að allir nemendur (sem geta haft mismunandi forsendur) fái tækifæri. Samkvæmt hugmyndum RME er stærðfræðin aðalatriðið og markmiðið er aukin hæfni nemenda í stærðfræði. Það er ekki aðalatriði að líkönin séu algerlega „raunveruleg“.
+
+## Verkefni: Keppni {#sec-verkefni-keppni}
+
+Við eigum að skipuleggja liðakeppni í íþrótt þar sem hvert lið spilar tvisvar við hvert hinna liðanna, heima og heiman.
+
+::: {.callout-note title="Spurningar"}
+- Hvaða upplýsingar þarf?
+- Hvaða framsetningar hjálpa?
+- Hvaða spurningum þarf að geta svarað?
+:::
+
+## Verkefni: Keppnislausnir {#sec-lausnir-keppni}
+
+Eftir að hafa skoðað spurninguna um skipulagningu keppninnar, skoðum við nemendasvör. Verkefnið núna er að ákveða viðbrögð við þessum lausnum: spurningar til nemenda um lausnir sínar eða annarra til þess að ýta námi þeirra áfram.
+
+![Dæmi um lausnir á keppnisverkefni](images/lausnir_keppni.png){fig-align="center" width="90%"}
+
+::: {.callout-tip title="Athugasemd" collapse="true"}
+
+Lesa má um ýmsar tillögur að spurningum til nemenda í greininni þar sem verkefnið og lausnirnar eru: [Can designed student responses support teachers to interact with students in a productive way?](https://www.educationaldesigner.org/ed/volume3/issue9/article33/).  
+:::

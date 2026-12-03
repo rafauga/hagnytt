@@ -1,0 +1,200 @@
+# Líkindadreifingar 
+
+## Aftur að veðri {#sec-veduraftur}
+
+Í verkefni [-@sec-vedurtafla] voru settar fram upplýsingar um gagnasafn. Við notum aftur sama gagnasafn en spyrjum nú um líkur: 
+
+(a) Ef dagur er valinn af handahófi, hverjar eru líkurnar á því að það hafi rignt eftir hádegi?
+
+(b) Ef það rigndi fyrir hádegi, hve líklegt er að það hafi líka rignt eftir hádegi? Er líklegt út frá gögnunum að það skipti máli fyrir veðrið eftir hádegi hvernig það var fyrir hádegi? 
+
+## Skrítnir teningar {#sec-skritnir-teningar}
+
+Venjulegur teningur hefur hliðar með gildin $1, 2, 3, 4, 5$ og $6$.
+
+(a) Ef ég kasta teningi og þú kastar teningi og sá vinnur sem fær hærri tölu upp, hve líklegt er að þú vinnir? Hve líklegt er að það verði jafntefli?
+
+(b) Ég prófaði að merkja tening á annan hátt: Hliðarnar eru merktar $(1, 4, 4, 4, 4, 4)$. Ef ég kasta mínum teningi og þú kastar venjulegum teningi, hvort er líklegra að ég fái hærri tölu upp en þú eða öfugt? Hve líklegt er að það verði jafntefli?
+
+(c) Ég merkti tvo teninga svona: $A=(6,6,2,2,2,2)$ og $B=(4, 4, 4, 4, 1, 1)$. Hvort er líklegra að vinni, $A$ eða $B$?
+
+(d) Nú mátt þú hanna tening fyrir mig, sem ég á að kasta, en þú notar venjulegan tening. Getur þú hannað þennan tening þannig að hann sé **verri** en venjulegur teningur? (Líklegri til að tapa). Skilyrðið er að tölurnar séu heilar og jákvæðar og að summa allra talna sem geta komið upp sé 21 eins og venjulegum teningi (það má nota sömu tölu oftar en einu sinni). Hvernig er **versti** hugsanlegi teningurinn?
+
+(e) Getur þú hannað tening sem er **betri** en venjulegur teningur?
+
+(f) Bætum einu skilyrði við okkar teningahönnun: geturðu hannað tening sem er betri (og annan sem er verri) en venjulegur teningur, ef allar tölurnar verða að vera á bilinu 1--6, eins og á venjulegum teningi?
+
+(g) Hannaðu einhverja tvo ólíka teninga eftir skilyrðinu í síðasta lið, þannig að annar sé betri en hinn. (Já, það er hægt!)
+
+## Líkindadreifing og útkomumengi {#sec-dreifing-utkomur}
+
+Í teningarverkefni hér að ofan var hægt að fara nokkrar (eða fleiri) mismunandi leiðir til lausna. Ein leið var að gera töflur yfir alla hugsanlega möguleika, sem voru í öllum tilfellum $6 \cdot 6=36$. Þegar taflan er tilbúin er hægt að telja útkomurnar sem við höfðum áhuga á, og deila með heildarfjöldanum. Ef báðir teningarnir eru venjulegir teningar merktir $(1,2,3,4,5,6)$ þá eru 36 ólíkar útkomur og þær eru allar jafn líklegar. Ef hins vegar teningarnir væru $A=(6,6,2,2,2,2)$ og $B=(3,3,3,3,3,3)$ þá væru útkomurnar næstum allar eins, í raun bara tvær útkomur sem væru ólíkar fyrir okkar spurningar, $(6,3)$ og $(2,3)$. En þær eru hins vegar ekki jafn líklegar.
+
+1.  Hve líklegar eru $(6,3)$ og $(2,3)$ hvor um sig?
+
+2.  Tafla yfir allar útkomur og öll samsvarandi líkindi nefnist **líkindadreifing**. Allar útkomurnar í heild mynda mengi sem heitir **útkomumengi (annað orð: úrtaksrúm)**. Í fyrsta lið funduð þið líkindadreifingu fyrir þá tilraun að kasta teningunum $A$ og $B$ (ef við höfum ekki áhuga á því hvaða tiltekna hlið sýndi hverja tölu). Það er líka hægt að skoða sömu tilraun með útkomurúmi sem hefur 36 jafn líklegar útkomur (sem var það sem við gerðum með $6 \times 6$ töflunni). Finnið útkomumengi og líkindadreifingu fyrir að kasta $C=(4, 4, 4, 4, 4, 1)$ og $D=(3, 3, 3, 3, 3, 6)$.
+
+## Atburður og tákn fyrir líkindi atburðar {#sec-atburdur-takn}
+
+Þegar við spyrjum spurninga eins og „hve líklegt er að $A$ vinni $B$“ þá þurfum við að átta okkur á því hvaða útkomur í útkomumenginu fullnægja skilyrðinu „$A$ vinnur $B$“. Þessar útkomur mynda mengi, og í líkindafræði köllum við slíkt hlutmengi í útkomumenginu **atburð**. Segjum að $A=(2, 2, 2, 5, 5, 5)$ og að $B=(1,2,3,4,5,6)$. Við höfum eingöngu áhuga á tölunum sem koma upp.
+
+1.  Hve mörg stök eru í útkomumenginu?
+
+2.  Táknum atburðinn að hærri tala komi upp á $A$ en $B$ með $A>B$. Hvaða mengi er $A>B$?
+
+3.  Táknum líkindi þess að atburður $X$ eigi sér stað með $P(X)$. Finnið $P(A>B)$.
+
+## Tvíkostadreifing {#sec-tvikostadreifing}
+
+Tilraun er framkvæmd, og það eru tvær mögulegar útkomur: tókst eða mistókst. Hér er dæmi um hvað getur gerst ef tilraunin er framkvæmd fjórum sinnum: tókst-mistókst-mistókst-tókst.
+
+(a) Ef tilraunin er gerð fjórum sinnum, á hve marga mismunandi vegu getur tilraunaröðin komið út? Með öðrum orðum: hver er fjöldi staka í útkomumenginu?
+
+(b) Ef tilraunin er gerð sex sinnum, hve margar mögulegar tilraunaraðir eru þannig að tilraunin tekst tvisvar en mistekst fjórum sinnum? Með öðrum orðum hve mörg stök eru í atburðinum $A=$ „tilraunin tekst tvisvar en mistekst fjórum sinnum“? Ef líkindin á að hver tilraun heppnist eru 0.5, hver eru líkindi þess að þetta gerist, það er að segja, finnið $P(A)$.
+
+(c) Tilraunin er gerð $x$ sinnum. Skrifið fallstæðu fyrir fjölda mismunandi mögulegra tilraunaraða, $f(x)= ...?$
+
+(d) Tilraunin er gerð $x$ sinnum. Skrifið fallstæðu sem reiknar út hve stórt hlutfall tilraunaraða er þannig að tilraunin heppnast nákvæmlega einu sinni.
+
+## Peningi kastað mörgum sinnum {#sec-kastradir}
+
+Daníel og Díana áttu að kasta peningi 150 sinnum. Eitt þeirra gerði það, en hitt bjó bara til svar án þess að kasta í alvöru. Við táknum hliðarnar á peningnum með 0 og 1. 
+
+Daníel:
+
+10100110011010100100101110001110010010
+10100110111010101100011001010011010011
+01001101101000100110010010101101001101
+010011101100101001100010001010011100
+
+Díana:
+
+11000100001011000110110001101110001000
+00010101010000111111011101011011111011
+10011101011111111000101111111000001111
+001010110110110000001011001110011100
+
+Hvort þeirra bjó til svarið án þess að kasta? Hvað er það við raðirnar sem styður þína tilgátu?
+
+Verkefnið og athugasemd sem fylgir byggir á grein Batanero og félaga [-@batanero2013].
+
+::: {.callout-tip title="Athugasemd" collapse="true"}
+
+Margir nemendur myndu giska á að Díana hafi búið til svarið og Daníel hafi raunverulega kastað. Líklegast er hins vegar að því sé öfugt farið. Ástæðurnar sem nemendur gefa fyrir þeirri tilgátu að Díana hafi búið til svarið án þess að kasta geta meðal annars verið: 
+
+* Mynstrið hjá Díönu er of óreglulegt
+
+* Það eru of mörg 1 hjá Díönu (ætti að vera mjög nálægt 50%)
+
+* Runur of langar hjá Díönu (sama útkoma kemur of oft í röð)
+
+Hér er um að ræða nokkrar hugsunarleiðir sem eru fólki mjög eðlislægar:
+
+- **Væntingar um jafna dreifingu** (e. clustering illusion) Við höfum tilhneigingu til að búast við því að tilviljun dreifi útkomum jafnara en hún gerir í raun. Í peningaköstum birtist þetta í því að okkur finnst langar runur grunsamlegar; á mynd af punktum sem eru valdir af handahófi getur okkur á sama hátt fundist grunsamlegt að sjá þyrpingar og auð svæði.
+
+- **Dæmigerðisregla** (e. representativeness heuristic). „Það eru of mörg 1 hjá Díönu“ getur byggst á þeirri hugmynd að niðurstöðurnar eigi í hverri tilraun (kaströð) að skiptast nær jafnt milli 0 og 1. En 50% eru líkurnar á 1 í hverju kasti (ef peningurinn er venjulegur), ekki hlutfall sem verður að koma fram í hverri kaströð. Stundum er talað um fulltrúavillu þegar fólk dregur ályktanir um þýði út frá litlu úrtaki sem það telur að endurspegli þýðið vel að einhverju leyti. Í eldri útgáfu hét þetta *fulltrúavilla* en það er of miðað að því að benda á mistök, þó það geti einmitt verið mistök að treysta þessari „reglu“ um of. 
+
+- **Runuvilla** (e. gambler’s fallacy). Eftir nokkra ása í röð gæti manni fundist að nú hljóti hin hliðin að koma upp. En ef peningurinn er venjulegur og köstin óháð hvert öðru eru líkurnar á ás í næsta kasti enn 50%, sama hversu löng runan er orðin. Það er ólíklegra að fá níu ása í röð en átta, áður en byrjað er að kasta. En þegar átta ásar eru þegar komnir þarf aðeins eitt kast í viðbót til að runan verði níu. Og í lengri kastrunu er ekki ólíklegt að stundum komi  
+
+:::
+
+## Hermun og tvíkostadreifing {#sec-hermun-tvikosta}
+
+Markmið þessa verkefnis er að kynnast því að nota R til þess að herma eftir því að taka úrtak og líka að skoða eiginleika tvíkostadreifingar. Eftirfarandi forrit hermir eftir því að tíkalli sé kastað upp 10 sinnum með jöfnum líkum á hvorri útkomu.
+
+```{webr-r}
+#| autorun: false         
+    utkomur <- c("Þorskur", "Bergrisi") 
+    urtak = sample(utkomur, 10, replace=TRUE)
+    print (urtak)
+```
+
+Fyrsta línan býr til vigur (vector), það er að segja lista af stökum af sömu gerð, sem við gefum nafnið `utkomur`: $(\texttt{Þorskur}, \texttt{Bergrisi})$. Ein meginskipunin í R er `c()` sem skeytir saman stökum eða vigrum í lengri vigur, en c stendur fyrir concatenate sem þýðir að skeyta saman. Önnur línan býr til vigurinn `urtak` með því að taka úrtak (sample) úr vigrinum `utkomur`, sem inniheldur 10 útkomur, með endurtekningu. Þriðja línan prentar út úrtaksvigurinn.
+
+(a) R virkar þannig að það er hægt að gera samanburð á öllum stökum vigurs í einu. Þannig er hægt að bæta við forritið að ofan línunni `urtak == "Bergrisi"` og niðurstaðan birtist sem vigur þar sem hvert stak er `TRUE` eða `FALSE`. Í reikningi gildir að $\texttt{TRUE} = 1$ og $\texttt{FALSE} = 0$. Þetta er haft svona til þess að hægt sé að telja hluti eins og „hve oft kom Bergrisinn upp", með `sum(urtak == "Bergrisi")` (leggja saman 1 eins oft og Bergrisi kemur fyrir). Svo er hægt að reikna út hlutfall Bergrisa með `(sum(urtak == "Bergrisi"))/length(urtak)`. Í eftirfarandi R-kóða höfum við nú bætt við síðasta forrit og búið til vigurinn `urtaksBergrisar` til að segja hvort það sé Bergrisi í hverju sæti (þá skráist í hvert sæti talan 1 en 0 annars). Svo birtum við vigurinn, leggjum saman tölurnar og deilum með fjöldanum til að fá hlutfall Bergrisa í úrtakinu. Skoðið kóðann og keyrið. Berið saman hlutföll Bergrisa, ef þið takið úrtak af stærðunum 5 og 10. Takið svo út báðar `print` skipanir áður en þið athugið hvað þið fáið með úrtökum af stærðum 100, 1000 og 10000. Breytið kóðanum á viðeigandi hátt til þess.
+
+```{webr-r}
+#| autorun: false         
+utkomur <- c("Þorskur", "Bergrisi")
+
+urtak <- sample(utkomur, 10, replace = TRUE)
+print(urtak)
+
+urtaksBergrisar <- (urtak == "Bergrisi")
+print(urtaksBergrisar)
+
+sum(urtaksBergrisar)
+sum(urtaksBergrisar) / length(urtak)
+```
+
+(b) Við getum gefið útkomum tiltekin líkindi. Segjum til dæmis að við viljum láta líkindi þess að Bergrisi komi upp vera $0.7$. Þá búum við til vigur fyrir líkindin `likindi <- c(0.3, 0.7)` og biðjum um úrtak með `urtak <- sample(utkomur, 10, prob=likindi, replace=TRUE)`. Metið líkindi þess að við fáum 5 eða færri bergrisa ef við köstum 10 sinnum, með hermun: látið tölvuna kasta 10 sinnum, ítrekað, og athugið hve oft það gerist að það komi upp 5 eða færri Bergrisa.
+
+(c) Það er hægt að láta R taka mörg úrtök af sömu stærð. Tökum 100 úrtök af stærð 10 (köstum tíkallinum 10 sinnum, 10 sinnum): `urtak <- replicate(100, sample(utkomur, size = 10, prob = likindi, replace = TRUE))` og látum R telja fjölda Bergrisa í hverju úrtaki með `fjoldi <- colSums(urtak=="Bergrisi")`. Að lokum er hægt að telja hve oft fjöldinn er 5 eða minni með `sum (fjoldi <= 5)`. Hvaða hlutfall fáið þið?
+
+(d) Berið nú saman ykkar svör út frá tilrauninni við fræðilegu líkindin, sem fást beint með skipuninni `pbinom(5, size = 10, prob = 0.7)`. Þetta form á skipuninni reiknar út líkindin á því að fá 5 eða færri „það tókst“ útkomur, í 10 tilraunum, þar sem líkindin á „það tókst“ eru 0.7. (pbinom stendur fyrir probability of the binomial distribution).
+
+(e) Búið nú til töflu yfir fjölda Bergrisa í tíu tíkallaköstum með skipunum `table(fjoldi)` og `barplot(table(fjoldi))`.
+
+## Dreifingar og stöplarit í R {#sec-dreifingar-stoplarit}
+
+Til er einföld leið til að búa til stöplarit (bar chart) og mörg önnur rit, með R. Í kennslu getur verið gott að geta búið þau til og afritað yfir í önnur skjöl fyrir nemendur. Skoðið eftirfarandi kóða og útkomuna ef hann er keyrður:
+
+```{webr-r}
+#| autorun: false  
+    gildi <- c(0,1,2,3,4,5,6)
+    tidni <- c(1,2,4,5,4,2,1)
+    barplot(tidni, names.arg = gildi, 
+    xlab = "Gildi", ylab = "Tíðni")
+```
+
+Búið svo til dreifingu í R, eins og á eftirfarandi mynd [-@fig-tidni-1]:
+
+![Tíðnidreifing með stöplariti](images/tidni_1.png){width=40% #fig-tidni-1}
+
+Búið svo til fleiri tíðnidreifingar sem hafa sama meðalgildi en eru ekki samhverfar um það. Finnið svo leið til að birta líkindi í stað tíðni á $y$-ás.
+
+## Skilningur nemenda: tvistur eða þristur {#sec-nemenda-spil-eda}
+
+Nemendur fengu eftirfarandi spurningu: 
+
+> Spil er dregið úr venjulegum spilastokki. Hverjar eru líkurnar á því að spilið sé 2 eða 3? 
+
+Setjið ykkur í spor nemenda í grunnskóla. Hvaða svör gætu þeir gefið, og hvernig samræmast þau kenningum stærðfræðinnar um líkindi? Hugsum okkur hér að nemendur hafi kynnst spilum og viti hvaða spil eru í venjulegum spilastokki.
+
+::: {.callout-tip title="Athugasemd" collapse="true"}
+
+Hér eru nokkur svör. Hvaða hugsun og hugmyndir gætu legið að baki?
+
+* $\frac{8}{104}$
+* 8
+* 4 af 52
+* $\frac{8}{52}$
+
+:::
+
+## Skilningur nemenda: tíkall  {#sec-nemenda-tikall67}
+
+Nemendur fengu eftirfarandi spurningu: 
+
+> Þú spilar leik við félaga þinn þar sem þið kastið peningi til að ákveða hver fær að gera. Félagi þinn hefur unnið kastið í 6 af 7 síðustu skiptum. Er tíkallinn sanngjarn? Hvernig veistu? 
+
+Svör fjögurra nemenda eru gefin í eftirfarandi töflu: 
+
+::: {.center-table-70}
+
+| Nemandi | Svar | Rökstuðningur nemanda |
+|:--------|:----:|:----------------------|
+| Nadira | Nei | Ef ég snerti peninginn myndi ég finna að hann væri þyngri öðrum megin, því að fá sömu hlið í 6 af 7 köstum er mjög mikið. |
+| Lea | Nei | Ef við köstum peningi ættu báðar hliðar að koma jafn oft upp, en 6 af 7 köstum þýðir að það er ekki jafn oft. Við gætum kastað peningnum sjö sinnum í viðbót og séð hvað gerist. |
+| Óðinn | Já | Stundum gerist þetta bara út af óheppni. |
+| Alex | Já | Þetta hefur komið fyrir mig áður í leikjum án þess að ég svindlaði. Þetta gerðist bara svona. |
+
+: Rök nemenda um tíkallaköst {#tbl-tikalla67}
+::: 
+
+(a) Hvað í rökstuðningi hvers nemanda finnst ykkur réttmætt? Hvað þyrfti að kanna nánar? Skrifið eina framhaldsspurningu sem þið mynduð leggja fyrir hvern nemanda og segið hvað þið vonist til að svarið leiði í ljós.
+
+(b) Hvar sjáið þið tengsl við væntingu um jafna dreifingu, dæmigerðisregluna eða runuvillu (sjá verkefni [-@sec-kastradir]). Ef einhver þeirra kemur ekki skýrt fram að ykkar mati, semjið framhaldsspurningu sem gæti leitt í ljós hvort einhver nemandi beitir þeirri hugsun.
+
+Verkefnið er byggt á verkefni úr grein um kennslu í líkindareikningi [@gerstenschlager2019].
+

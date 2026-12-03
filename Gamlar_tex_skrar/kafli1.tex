@@ -1,0 +1,211 @@
+\documentclass[a4paper,12pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage[icelandic]{babel}
+\selectlanguage{icelandic}
+
+%\usepackage{tgtermes}
+\usepackage{lmodern}
+\renewcommand*\familydefault{\sfdefault} %% Only if the base font of the document is to be sans serif
+\usepackage[export]{adjustbox}
+\usepackage{forest}
+\usepackage{amsmath,amssymb,amsthm,textcomp,gensymb}
+\usepackage{multicol}
+\usepackage{pgf,tikz}
+\usepackage{pgfplots}
+\usetikzlibrary{graphs,graphs.standard, arrows, shapes, trees, snakes}
+\usetikzlibrary{shapes.geometric }
+\usetikzlibrary{automata, positioning, calc}
+\usepackage{anyfontsize}
+\usepackage{wrapfig}
+\usepackage{amsmath,amssymb,amsthm,textcomp}
+\usepackage{enumerate}
+\usepackage{multicol}
+\usepackage{wrapfig}
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    filecolor=magenta,      
+    urlcolor=red,
+}
+\usepackage{geometry}
+\geometry{total={210mm,297mm},
+left=25mm,right=25mm,%
+bindingoffset=0mm, top=15mm,bottom=20mm}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{venndiagram}
+\usepackage{array}
+\linespread{1.2}
+\renewcommand*\thesection{\arabic{section}}
+\newcommand{\linia}{\rule{\linewidth}{0.5pt}}
+
+% my own titles
+\makeatletter
+\renewcommand{\maketitle}{
+\begin{center}
+\vspace{2ex}
+{\huge \textsc{\@title}}
+\vspace{1ex}
+\\
+%\linia\\
+\end{center}
+}
+\makeatother
+
+\pagestyle{empty}
+
+
+\title{Hagnýtt stærðfræði í námi og kennslu - fyrsta blað}
+\author{Ingólfur Gíslason}
+\date{2025}
+
+\begin{document}
+
+\maketitle
+\underline{\hspace{16cm}}\\
+
+Verkefni þar sem áhersla er á 
+\begin{itemize}
+    \item að setja fram, beita, túlka og meta 
+    \item líkön um fjölda, tengsl, skiptingar 
+\end{itemize}
+Í þessum verkefnum er hugmyndin að nemendur sjálfir enduruppgötvi stærðfræðihugtök, aðferðir og tengsl þeirra. Fyrir nemendur í námskeiðinu er trúlegt að sumt (eða allt) sé kunnuglegt, en þá er ætlast til að þeir endurhugsi efnið og reyni að gera það út frá sjónarmiði byrjanda og reyni líka að finna fleiri leiðir en koma fyrst upp í hugann. 
+Athugið að verkefnin eru yfirleitt samin út frá því sjónarmiði að þau séu raunveruleg fyrir nemendum. Það þýðir til dæmis að reynt er að spyrja ekki út frá tæknilegu hugtökunum eða um þau beint. Spurningin beinist að aðstæðunum sjálfum (hugsanlega með tæknilegum hugtökum sem eru nemendum örugglega þekkt og vel töm). Margar spurningar eða hluta þeirra má nota með ungum nemendum, en ef til vill í aðlöguðu formi. 
+Eins og alltaf í stærðfræði, þá er ætlast til að öllum spurningum sé svarað með rökum og sem bestum skýringum. 
+
+\section{Samtala}
+Hugsum okkur að stjórnmálamaður segi eftirfarandi:
+\begin{quote}
+    Fjöldi atvinnulausra er 12000, en fjöldi fólks undir fátæktarmörkum er 7000. Samtals eru þetta 19000 manns.
+\end{quote}
+\begin{enumerate}[(a)]
+    \item Er þetta örugglega satt? Ef þetta er ekki nauðsynlega satt -- hvað gæti verið satt?
+    \item Greinið lausn ykkar út frá líkaninu \textit{Setja fram-Beita-Túlka-Meta}. Hvað gerið þið í hverjum fasa?
+    \item Útskýrið um hvað þetta verkefni er almennt. Hvers konar „raunverulegar aðstæður“ er um að ræða, og hvernig framsetningar varpa ljósi á þær? Hér má nota öll þau stærðfræðihugtök og rithátt sem þið þekkið. 
+\end{enumerate}
+
+\section{Og, ekki, og eða, eða hvorki né og hvorugt}
+Hugsum okkur tvö einkenni. Til að hafa eitthvað til að hugsa um skulum við taka þessi tvö einkenni fólks: 
+\begin{enumerate}
+    \item Að vera dökkhært
+    \item Að vera með brún augu 
+\end{enumerate}
+Í því sem eftir af dæminu beinum við athygli okkar ekki að fjölda eða stærðum hópa, eingöngu það að segja hvaða hópar koma til greina. Hafið líka í huga að hér höfum við engan sérstakan áhuga á þessum tilteknu eiginleikum. Líkanið er ekki um neinn tiltekinn áþreifanlegan raunveruleika. Þið megið búa til hvaða tvö einkenni sem er, til að hugsa um, svo lengi sem sama manneskjan gæti mögulega haft bæði einkennin í einu, eða annað hvort, eða hvorugt. Hér er spurningin: hvaða ólíku afmörkuðu hópa er hægt að aðgreina á grundvelli þessara tveggja einkenna? Næsta spurning er: hvaða ólíku afmarkaða hópa væri hægt að aðgreina út frá þremur einkennum (er hægt að sýna hópana einhvern veginn sýnilega) og hve margir eru þeir? Hvað með fjögur, fimm eða sex einkenni, og svo framvegis?
+
+\section{Tengslanet}
+\label{sec:fyrstanet}
+Anna er vinur Bjarna, Dóru og Einars. Bjarni er vinur Clöru. Clara er vinur Dóru og Finns. Finnur er vinur Einars. Dóra er vinur Einars og Finns.
+\begin{enumerate}[(a)]
+    \item Hver á flesta vini?
+    \item Hve mörg vináttutengsl eru í þessu tengslaneti? Önnur leið til að orða spurninguna væri: hvað eru mörg vinapör?
+    \item Ein forsenda dæmisins er hugsuð þannig: ef $A$ er vinur $B$ þá er $B$ sjálfkrafa vinur $A$. Það er líka hægt að gera ráð fyrir að svo sé ekki, en þá er dæmið bara öðruvísi. Eru fleiri óorðaðar forsendur í dæminu?
+    \item Finnið að minnsta kosti tvær ólíkar leiðir til að \textbf{setja fram} verkefnið (aðstæðurnar).
+    \item Kannið hvort eftirfarandi fullyrðing er sönn um þetta tengslanet „Að meðaltali eiga vinir þínir fleiri vini en þú“.
+    \item (Áskorun) Sýnið fram á að niðurstaða ykkar í síðasta lið á við um öll tengslanet. 
+\end{enumerate}
+
+\section{Einkennaflækja}
+\label{sec:einkenni}
+Anna 18 ára, 170 sm á hæð og með bílpróf. Bjarni og Dóra eru líka með bílpróf, en þau eru 19 ára. Clara og Einar eru ekki með bílpróf, en þau eru 17 ára. Bjarni er 188 sm á hæð, Einar er 173 sm hár, en Dóra og Clara eru báðar 168 sm á hæð. Finnur er 17 ára með bílpróf og 176 sm á hæð. Finnið einhverja heppilega leið til þess að setja fram og skrá þessar upplýsingar, svo að hægt sé að svara spurningum eins og eftirfarandi:
+\begin{itemize}
+    \item Er eftirfarandi fullyrðing sönn um þennan vinahóp? „Þau sem eru yfir 180 sm á hæð eru öll með bílpróf?“ 
+    \item Hver eru 17 ára eða eldri og ekki með bílpróf?
+    \item Ef við veljum einhvern úr hópnum af handahófi, hve líklegt er að viðkomandi verði yngri en 18 ára og hærri en 175 sm?
+\end{itemize}
+
+\section{Veðrið að morgni og seinnipartinn}
+Ég skráði hvort það væri sól eða rigning bæði að morgni og seinnipartinn í 25 daga í júní. Í þessum einfaldaða veruleika var alltaf annaðhvort rigning eða sól. Hér er mín skráning: 
+% Requires: \usepackage{array}
+\begin{table}[h]
+    \centering
+    {\scriptsize
+    \begin{tabular}{|c|*{25}{c|}}
+        \hline
+        & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 & 11 & 12 & 13 & 14 & 15 & 16 & 17 & 18 & 19 & 20 & 21 & 22 & 23 & 24 & 25 \\
+        \hline
+        M & S & R & S & R & S & R & S & R & S & S & R & R & R & R & S & R & R & R & S & R & R & R & S & R & S \\
+        \hline
+        S & R & S & S & S & S & R & S & S & R & S & S & S & S & R & S & R & R & S & S & R & R & S & R & R & R \\
+        \hline
+    \end{tabular}
+    }
+    \caption{Gagnasafn um veðurathuganir að morgni og seinnipartinn}
+    \label{tab:vedur_morgun_seinnipart}
+\end{table}
+
+\begin{enumerate}[(a)]
+    \item Með skráningunni hef ég búið til eina mögulega framsetningu á gögnunum. Hvaða aðrar framsetningar koma til greina til þess að fá yfirsýn eða skilning á þessum gögnum? (Ekki leita á netinu, að minnsta kosti ekki fyrr en þið hafið brotið heilann og fundið tvær eða þrjár leiðir). 
+    \item Hvaða framsetningar eru gagnlegar til að svara spurningu eins og: „hve marga daga var sól að morgni en rigning að kvöldi“ og „hve marga daga var bæði rigning og sól“? Hvaða fleiri spurninga gætum við spurt (og kannski svarað)?  
+\end{enumerate}
+
+\section{Að telja án þess að telja}
+\label{sec:telja_an}
+Hve margir bláir hringir eru á eftirfarandi mynd? (Það eru þeir hringir sem eru yst á myndinni, eða með öðrum orðum þeir hringir sem tengjast bara einum öðrum hring.)
+\begin{figure}[h]
+\centering
+\tikzstyle{level 1}=[sibling angle=180, fill = black]
+\tikzstyle{level 2}=[sibling angle=60, fill = red]
+\tikzstyle{level 3}=[sibling angle=30, fill = blue]
+\tikzstyle{every node}=[fill]
+\begin{tikzpicture}[grow cyclic,shape=circle,level distance=10mm, cap=round]
+\node {} child foreach \A in {1, 2}
+    { node {} child foreach \B in {1, 2, 3, 4}
+        { node {} child foreach \C in {1, 2, 3}
+            { node {} }
+        }
+    };
+\end{tikzpicture}
+\caption{Netið fyrir verkefni \thesection{}.}
+\end{figure}
+
+\noindent
+Fleiri spurningar: 
+\begin{enumerate}[(a)]
+    \item Teikning eins og þessi er til dæmis notuð sem hluti af stærðfræðilíkani þar sem fengist er við mismunandi valmöguleika í röð. Búið til orðað verkefni þar sem þessi teikning ætti við. 
+    \item Ein leið er að telja hvern einasta hring, önnur leið er að finna eitthvert \textbf{kerfi} í því hvernig myndin er búin til. Finnið einhverja slíka leið.
+    \item Alhæfið aðferðina sem þið funduð í síðasta lið. Finnið reikniaðferð til að leysa öll samskonar verkefni og lýsið henni.  
+\end{enumerate}
+
+\section{Nokkur orð og ein pæling: net, hnútar og leggir}
+Venja er að nefna myndir eins og í verkefni \ref{sec:telja_an} \textit{net} og hringirnir eru þá kallaðir \textit{hnútar} og strikin \textit{leggir}. Fjöldi leggja sem tengjast tilteknum hnúti nefnist \textit{gráða} hnútarins. Ef allar gráður allra hnúta eru lagðar saman fæst \textit{heildargráða} netsins. 
+\begin{enumerate}[(a)]
+    \item Hve margir hnútar eru í netinu og hve margir leggir eru í netinu?
+    \item Hver er heildargráða netsins? 
+    \item Hvernig tengist heildargráðan fjölda leggja? Hér þarf að útskýra vel og vandlega.
+\end{enumerate}
+
+\section{Flokkun og hugtök}
+Byrjum á flokkunarverkefni: finnið upp aðferð(ir) til þess að flokka eftirfarandi net í flokka: 
+ \begin{figure}[h]
+  \includegraphics[scale=0.25, center]{Net.png}
+  \caption{Net til flokkunar}
+\end{figure}
+
+Ef þið hafið fundið eina leið, finnið þá aðra leið. Reynið að finna upp hugtök til þess að lýsa netunum. Við reynum að nýta okkar hugrænu hæfileika og þörf fyrir að flokka og skipuleggja (organizing and classifying). Getum við útskýrt flokkun með því að nota mengjahugtök?
+
+\section{Tré og skógar, vegir og rásir}
+Ein leið til að flokka netin í síðasta verkefni er að skipta þeim í tvo aðskilda flokka: tré og ekki tré. Til að geta skilgreint tré, skilgreinum við fyrst nokkur önnur orð sem hjálpa okkur að tala um net. \textit{Vegur} er listi af leggjum (til þess að lýsa því hvernig farið er á milli tveggja tiltekinna hnúta). \textit{Rás} er vegur sem hægt er að nota til að tengja hnút við sjálfan sig. Netið er sagt \textit{samhangandi} ef til er vegur milli sérhverra tveggja hnúta. \textit{Tré} má skilgreina þannig að það sé samhangandi net sem inniheldur enga rás. 
+\begin{enumerate}[(a)]
+    \item Hvaða net eru tré á myndinni? 
+    \item Er einhver regla um fjölda hnúta og fjölda leggja í tré? 
+    \item Teiknið öll \textbf{tré} sem uppfylla samtímis bæði skilyrðin:
+\begin{itemize}
+    \item það hefur átta hnúta,
+    \item en enga hnúta sem hafa gráðuna 2.
+\end{itemize}
+\end{enumerate}
+
+\section{Aftur að hópum}
+Við höfum líklega flest séð mengjamyndir (Vennmyndir) af tveimur og þremur mengjum, þar sem sjá má allar mögulegar skaranir mengjanna. Spurningin er þá hvort og hvernig væri hægt að teikna mynd af fjórum mengjum með þeim hætti. 
+ \begin{figure}[h]
+  \includegraphics[scale=0.4, center]{4Venn.png}
+  \caption{Vennmynd af fjórum mengjum}
+\end{figure}
+
+
+
+\end{document}

@@ -1,0 +1,35 @@
+# Aukaverkefni {#sec-aukaverkefni}
+
+## Sveinn ekur bíl á jöfnum hraða {#sec-sveinn-ekur}
+
+Í Skala 2A er nemendaverkefni sem hér fer á eftir. Ykkar verkefni er að gera grein fyrir því á hvaða þætti stærðfræðilíkanagerðar nemendaverkefnið reynir og fjalla um möguleika þess í stærðfræðikennslu með áherslu á líkanagerð. Óskað er eftir því að þið notið hugtökin setja fram – beita – túlka – meta, lárétt stærðfræði og lóðrétt stærðfræði og að þið ræðið hvort verkefnið geti nýst til að kenna ferlið að búa til stærðfræðilíkan, að nemendur læri tiltekin stærðfræðihugtök, eða að þeir læri að búa til tiltekna gerð af stærðfræðilíkani. 
+
+::: {.callout-note appearance="minimal"}
+
+Sveinn ekur bíl á jöfnum hraða, 60 km/klst. Láttu $v$ tákna vegalengdina sem hann hefur ekið á $k$ klukkustundum.
+
+a. Gerðu töflu sem sýnir hve langt Sveinn hefur ekið eftir 2, 4 og 6 klukkustundir.
+
+b. Útskýrðu hvers vegna $v$ og $k$ eru hlutfallsstærðir.
+
+c. Skrifaðu fallið $v$ sem fall af $k$.
+
+d. Dag nokkurn ók Sveinn $k$ klukkustundir á hraðanum $h$ km/klst. Daginn eftir ók hann tvöfalt lengur með sama hraða. Hversu miklu lengra kemst hann á öðrum degi?
+
+:::
+
+## Enn skrítnari teningar {#sec-enn-skritnari}
+
+Við ætlum að búa til þrjá ólíka teninga sem við köllum $A, B$ og $C$. Þeir eiga að hafa eftirfarandi eiginleika:
+
+1.  Tölurnar á hliðunum eiga að vera heilar tölur á bilinu 1--6.
+
+2.  Það má sleppa sumum tölum og endurtaka tölur.
+
+3.  $A$ er líklegra til að vinna $B$ í sérhverju kasti.
+
+4.  $B$ er líklegra til að vinna $C$ í sérhverju kasti.
+
+5.  $C$ er líklegra til að vinna $A$ í sérhverju kasti.
+
+Finnið upp svona teninga. Finnið út líkindi þess að einn teningur vinni annan, um allar viðureignir. Er hægt að búa til sett af þremur svona teningum þannig að líkindin séu öll jöfn á eftirfarandi: $A$ vinnur $B$, $B$ vinnur $C$, og $C$ vinnur $A$.

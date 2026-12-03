@@ -1,0 +1,285 @@
+---
+title: "Grafskilningur"
+subtitle: "Önnur síða frumritsins · spurningar 26–50"
+lang: is
+format:
+  html:
+    toc: false
+  pdf:
+    documentclass: scrartcl
+    papersize: a4
+    pdf-engine: lualatex
+execute:
+  echo: false
+  warning: true
+  message: false
+---
+
+```{r}
+#| label: uppsetning
+#| include: false
+library(ggplot2)
+
+theme_set(theme_minimal(base_size = 11) + theme(
+  panel.grid.minor = element_blank(),
+  plot.title = element_text(face = "bold"),
+  legend.position = "top"
+))
+bla <- "#215a83"
+raud <- "#b84a4a"
+graen <- "#4f7d52"
+fjolublatt <- "#7b5aa6"
+```
+
+**Leiðbeiningar:** Skoðið gröfin og styðjið svörin með því sem sjá má á þeim. Þegar beðið er um spá þarf hún að byggjast á mynstri í gögnunum, en hún þarf ekki að vera nákvæm.
+
+*Gögnin á þessu blaði eru endurgerð kennslugögn, ekki upprunalegar mælingar.*
+
+## 10. Úlfar og hjartardýr
+
+Grafið sýnir stofnstærð úlfa og hjartardýra á sama svæði frá 1845 til 1935.
+
+```{r}
+#| label: ulfar-og-hjartardyr
+#| fig-width: 8
+#| fig-height: 4.2
+
+# Ferlar endurgerðir eftir lögun frumritsins. Hámörk úlfastofnsins
+# koma yfirleitt á eftir hámörkum hjartardýrastofnsins.
+ar <- c(1845, 1847, 1849, 1851, 1853, 1854, 1856, 1858, 1860,
+        1862, 1863, 1865, 1866, 1868, 1870, 1872, 1874, 1875, 1877,
+        1879, 1881, 1883, 1884, 1885, 1887, 1889, 1891, 1893, 1895,
+        1896, 1898, 1900, 1902, 1904, 1905, 1907, 1909, 1911, 1913,
+        1915, 1917, 1918, 1920, 1922, 1923, 1925, 1927, 1929, 1931,
+        1933, 1935)
+hjortur <- c(22, 23, 12, 72, 78, 88, 72, 12, 8, 24, 152, 100, 54,
+             4, 7, 60, 53, 100, 42, 10, 10, 44, 80, 135, 90, 25,
+             59, 65, 92, 54, 4, 5, 20, 70, 56, 20, 20, 54, 72, 57,
+             25, 13, 30, 66, 77, 51, 20, 5, 8, 92, 23)
+ulfur <- c(33, 47, 21, 8, 5, 5, 17, 35, 18, 8, 6, 63, 67, 25,
+           7, 7, 32, 46, 22, 12, 10, 19, 39, 76, 35, 12, 6, 6,
+           27, 55, 18, 3, 4, 41, 58, 60, 6, 5, 15, 33, 40, 30,
+           17, 5, 4, 15, 35, 12, 7, 19, 23)
+stopifnot(length(ar) == length(ulfur), length(ar) == length(hjortur),
+          any(ulfur == hjortur))
+stofnar <- rbind(
+  data.frame(ar = ar, fjoldi = ulfur, tegund = "Úlfar"),
+  data.frame(ar = ar, fjoldi = hjortur, tegund = "Hjartardýr")
+)
+litir <- c("Úlfar" = bla, "Hjartardýr" = raud)
+ggplot(stofnar, aes(ar, fjoldi, colour = tegund, linetype = tegund)) +
+  geom_line(linewidth = .75) + geom_point(size = 1.15) +
+  scale_colour_manual(values = litir) +
+  scale_linetype_manual(values = c("Úlfar" = "dashed", "Hjartardýr" = "solid")) +
+  scale_x_continuous(breaks = seq(1845, 1935, 10)) +
+  scale_y_continuous(breaks = seq(0, 160, 20), limits = c(0, 160)) +
+  labs(x = "Ár", y = "Fjöldi dýra (þúsundir)", colour = NULL, linetype = NULL)
+```
+
+**26.** Nefnið eitt ár þegar stofnarnir voru jafnstórir.
+
+**27.** Hvernig breyttist úlfastofninn í kjölfar breytinga á stofni hjartardýranna? Nefnið dæmi úr grafinu.
+
+## 11. Vatnsblöðrur og skvettur
+
+Nemendur láta vatnsblöðrur falla úr mismunandi hæð og mæla stærð skvettunnar þegar hver blaðra lendir. Gröfin sýna fjórar tilgátur um samband fallhæðar og stærðar skvettunnar.
+
+```{r}
+#| label: vatnsblodrur
+#| fig-width: 9
+#| fig-height: 2.8
+
+x <- seq(0, 1, length.out = 101)
+sveigja <- plogis(10 * (x - .36))
+sveigja <- (sveigja - sveigja[1]) / (max(sveigja) - sveigja[1])
+tilgatur <- rbind(
+  data.frame(h = x, s = .48 * x, graf = "A"),
+  data.frame(h = x, s = rep(.50, length(x)), graf = "B"),
+  data.frame(h = x, s = .72 - .40 * x, graf = "C"),
+  data.frame(h = x, s = .59 * sveigja, graf = "D")
+)
+ggplot(tilgatur, aes(h, s)) +
+  geom_line(linewidth = .9, colour = bla) +
+  facet_wrap(~graf, nrow = 1, axes = "all_y") +
+  scale_x_continuous(breaks = NULL, limits = c(0, 1), expand = c(0, 0)) +
+  scale_y_continuous(breaks = NULL, limits = c(0, .85), expand = c(0, 0)) +
+  labs(x = "Fallhæð", y = "Stærð skvettu") +
+  theme_classic(base_size = 11) +
+  theme(strip.background = element_blank(), strip.text = element_text(face = "bold"))
+```
+
+**28.** José telur að skvettan verði minni eftir því sem blaðran fellur úr meiri hæð. Hvaða graf lýsir spá hans best?
+
+A · B · C · D
+
+**29.** Rökstyðjið svarið með því sem sést á grafinu.
+
+**30.** Ramón telur að skvetturnar verði álíka stórar, sama úr hvaða hæð blöðrurnar falla. Hvaða graf lýsir spá hans best?
+
+A · B · C · D
+
+**31.** Rökstyðjið svarið með því sem sést á grafinu.
+
+**32.** Niðurstöður tilraunarinnar voru í samræmi við graf D. Notið grafið til að lýsa því hvernig stærð skvettunnar breytist eftir því sem fallhæðin eykst.
+
+## 12. Plöntur í sól og skugga
+
+Lísa sáði fræjum af þremur plöntutegundum. Af hverri tegund ræktaði hún helminginn í beinu sólarljósi og helminginn í skugga. Eftir mánuð mældi hún meðalhæð plantnanna við hvor skilyrði.
+
+```{r}
+#| label: sol-og-skuggi
+#| fig-width: 6.8
+#| fig-height: 4
+
+tegundir <- c("Planta A", "Planta B", "Planta C")
+skilyrdi <- c("Skuggi", "Beint sólarljós")
+plontur <- data.frame(
+  planta = factor(rep(tegundir, each = 2), levels = tegundir),
+  skilyrdi = factor(rep(skilyrdi, 3), levels = skilyrdi),
+  haed = c(12, 24, 18, 20, 14, 8)
+)
+ggplot(plontur, aes(planta, haed, fill = skilyrdi)) +
+  geom_col(position = position_dodge(width = .75), width = .7) +
+  scale_fill_manual(values = c("Skuggi" = bla, "Beint sólarljós" = raud)) +
+  scale_y_continuous(breaks = seq(0, 30, 5), limits = c(0, 30),
+                     expand = expansion(mult = c(0, .03))) +
+  labs(x = NULL, y = "Meðalhæð (cm)", fill = NULL)
+```
+
+**33.** Lísa ætlar að rækta allar þrjár tegundirnar í garðinum. Hvaða tegund ætti hún frekar að rækta í skugga en í beinu sólarljósi?
+
+Planta A · Planta B · Planta C
+
+**34.** Rökstyðjið svarið með tölum úr súluritinu.
+
+**35.** Lísa tekur þátt í keppni um að rækta sem hæsta plöntu í skugga. Hvaða tegund ætti hún að velja miðað við niðurstöður tilraunarinnar?
+
+Planta A · Planta B · Planta C
+
+**36.** Rökstyðjið svarið með tölum úr súluritinu.
+
+## 13. Vöxtur tveggja plöntutegunda
+
+Tran sáði fræjum af tveimur plöntutegundum og skráði hæð plantnanna á nokkrum vikum. Hver punktur sýnir eina mælingu.
+
+```{r}
+#| label: plontuvoxtur
+#| fig-width: 7
+#| fig-height: 4
+
+vikur <- seq(.5, 14.5, by = .5)
+# Endurgerð punktaský: B er hærri framan af, en A vex hraðar síðar.
+A <- pmax(.4, .94 * vikur + .16 * pmax(0, vikur - 6)^1.66 +
+            1.45 * sin(2.7 * vikur) - .8)
+B <- pmax(.4, 1.52 * vikur - .025 * vikur^2 + 1.1 * cos(2.4 * vikur) - .4)
+voxtur <- rbind(
+  data.frame(vika = vikur, cm = 2.54 * A, planta = "Planta A"),
+  data.frame(vika = vikur + .15, cm = 2.54 * B, planta = "Planta B")
+)
+ggplot(voxtur, aes(vika, cm, colour = planta, shape = planta)) +
+  geom_point(size = 2.1) +
+  scale_colour_manual(values = c("Planta A" = bla, "Planta B" = graen)) +
+  scale_shape_manual(values = c("Planta A" = 16, "Planta B" = 15)) +
+  scale_x_continuous(breaks = seq(0, 15, 5), limits = c(0, 15)) +
+  scale_y_continuous(breaks = seq(0, 60, 10), limits = c(0, 60)) +
+  labs(x = "Tími (vikur)", y = "Hæð (cm)", colour = NULL, shape = NULL)
+```
+
+**37.** Hvor tegundin virðist almennt vera hærri í kringum fimmtu viku?
+
+Planta A · Planta B
+
+**38.** Rökstyðjið svarið með upplýsingum úr grafinu.
+
+**39.** Hvorri plöntutegundinni spáið þið meiri hæð í 16. viku?
+
+Planta A · Planta B
+
+**40.** Útskýrið hvernig mynstrið í mælingunum styður spána.
+
+## 14. Hæð nemenda eftir aldri
+
+Grafið sýnir hæð og aldur nemenda við einn skóla. Aldur er sýndur í árum, með brotum úr ári. Hver punktur stendur fyrir einn nemanda í þessu tilbúna gagnasafni.
+
+```{r}
+#| label: haed-nemenda
+#| fig-width: 8
+#| fig-height: 4.3
+
+# Núllmiðuð, endurtekin frávik halda skýjunum breiðum án slembigagna.
+aldur <- rep(seq(12.55, 15.45, length.out = 30), each = 3)
+fravik_a <- c(-7, 0, 7, -4, 6, -2, 4, -6, 2)
+fravik_b <- c(6, -8, 2, -3, 7, -4, -6, 1, 5)
+stelpur <- 152 + 5.5 * (aldur - 13) - 1.6 * (aldur - 13)^2 +
+  rep_len(fravik_a, length(aldur))
+strakar <- 147 + 8.5 * (aldur - 13) +
+  (1 + .13 * (aldur - 13)) * rep_len(fravik_b, length(aldur))
+haed <- rbind(
+  data.frame(aldur = aldur + rep(c(-.016, 0, .016), 30), cm = stelpur, hopur = "Stelpur"),
+  data.frame(aldur = aldur + rep(c(-.030, -.009, .027), 30), cm = strakar, hopur = "Strákar")
+)
+ggplot(haed, aes(aldur, cm, colour = hopur, shape = hopur)) +
+  geom_point(size = 1.6, alpha = .85) +
+  scale_colour_manual(values = c("Stelpur" = raud, "Strákar" = bla)) +
+  scale_shape_manual(values = c("Stelpur" = 15, "Strákar" = 16)) +
+  scale_x_continuous(breaks = 13:15) +
+  scale_y_continuous(breaks = seq(120, 200, 10), limits = c(120, 200)) +
+  labs(x = "Aldur (ár)", y = "Hæð (cm)", colour = NULL, shape = NULL)
+```
+
+**41.** Hvor hópurinn virðist vera hærri að meðaltali við 13 ára aldur?
+
+Strákar · Stelpur · Um það bil jafnhá
+
+**42.** Útskýrið svarið með því sem sést á grafinu.
+
+**43.** Hvernig breytist munurinn á hæð hópanna frá 13 til 15 ára aldurs?
+
+**44.** Ef mældir væru 16 ára nemendur við sama skóla, hvorum hópnum mynduð þið spá meiri meðalhæð?
+
+Strákar · Stelpur · Um það bil jafnhá
+
+**45.** Útskýrið hvernig gögnin styðja spána.
+
+**46.** Áætlið meðalhæð 16 ára stráka við skólann út frá grafinu. Útskýrið hvernig þið fenguð áætlunina.
+
+## 15. Heit skál á köldu borði
+
+Heit skál er sett á kaldara borð. Grafið sýnir hvernig hiti skálarinnar og borðflatarins undir henni breytist samkvæmt líkani.
+
+```{r}
+#| label: skal-og-bord
+#| fig-width: 7
+#| fig-height: 4.2
+
+minutur <- seq(0, 30, by = .1)
+# Eftir 15 mínútur sýnir líkanið báða ferla við 30 °C.
+hlutfall <- pmax(0, (exp(-minutur / 5.5) - exp(-15 / 5.5)) / (1 - exp(-15 / 5.5)))
+stopifnot(hlutfall[1] == 1, all(hlutfall[minutur >= 15] == 0))
+hiti <- rbind(
+  data.frame(timi = minutur, grader = 30 + 30 * hlutfall, hlutur = "Skál"),
+  data.frame(timi = minutur, grader = 30 - 10 * hlutfall, hlutur = "Borðflötur")
+)
+ggplot(hiti, aes(timi, grader, colour = hlutur, linetype = hlutur)) +
+  geom_line(linewidth = .95) +
+  geom_point(data = subset(hiti, timi == 0), size = 2.3) +
+  scale_colour_manual(values = c("Skál" = bla, "Borðflötur" = fjolublatt)) +
+  scale_linetype_manual(values = c("Skál" = "solid", "Borðflötur" = "dashed")) +
+  scale_x_continuous(breaks = seq(0, 30, 3)) +
+  scale_y_continuous(breaks = seq(0, 70, 10), limits = c(0, 70)) +
+  labs(x = "Tími (mínútur)", y = "Hiti (°C)", colour = NULL, linetype = NULL)
+```
+
+**47.** Hver var hiti skálarinnar í upphafi?
+
+20 °C · 30 °C · 40 °C · 60 °C
+
+**48.** Hver var hiti borðflatarins í upphafi?
+
+20 °C · 30 °C · 40 °C · 60 °C
+
+**49.** Lýsið muninum á lögun ferlanna. Skoðið bæði í hvaða átt þeir stefna og hvernig hallinn breytist.
+
+**50.** Notið tölur úr grafinu til að útskýra hvernig hiti skálarinnar og borðflatarins breytist með tímanum og hvað gerist undir lokin.
+
+*Byggt á Graph Understanding Test, bls. 2 í Graph Inventory.pdf.*

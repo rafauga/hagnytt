@@ -1,0 +1,214 @@
+# Tré og próf {#sec-tre-prof}
+
+## Líkindatré: sama tilraun endurtekin {#sec-likindatre-1}
+
+Mörg verkefni fyrir grunn- og framhaldsskóla og víðar má setja fram með líkindatré eða tíðnitré og leysa svo út frá því. Fyrst er hér eitt dæmi þar sem valið er úr tveimur kostum, A og B, tvisvar, og alltaf með sömu líkindum. Þetta er því **framsetning** á tvíkostadreifingu.
+
+![Líkindatré 1](images/likindatre-1.svg){#fig-likindatrje-1 width="60%"}
+
+Við getum, með því að horfa á tréð og margfalda líkindi, spurt spurninga eins og:
+
+(a) Hve líklegt er að við fáum fyrst A og svo B?
+
+(b) Hve líklegt er að við fáum bæði A og B (í hvaða röð sem er)?
+
+(c) Hve líklegt er að við fáum aldrei B?
+
+(d) Hve líklegt er að við fengum fyrst A, ef við vitum að við fengum B í seinna skiptið? (Eða: hverjar eru líkurnar á því að fá fyrst A, gefið að við fáum B í seinna skiptið?)
+
+(e) Hve líklegt er að við fáum að minnsta kosti eitt B, ef við vitum að við fáum að minnsta kosti eitt A? (Eða: hverjar eru líkurnar á því að fá að minnsta kosti eitt B, gefið að við fáum að minnsta kosti eitt A?)
+
+Líkindi á að $A$ gerist ef við vitum að $B$ gerist eru kölluð **skilyrt líkindi**, og eru táknuð með $P(A|B)$ sem er lesið „líkurnar á $A$ gefið $B$“. 
+
+## Æfing íþrótta {#sec-sundfimleikar}
+
+Skoðið þetta dæmi og ímyndið ykkur að þið séuð grunnskólanemendur, til dæmis í 7. bekk.
+
+a. Í einum 1. bekk eru 25 nemendur. Öll æfa þau sund eða fimleika, en sum æfa hvort tveggja. Alls æfa 14 sund og 20 fimleika. Hve mörg æfa bæði sund og fimleika?
+
+b. Breytið sjálf tveimur tölum í dæminu þannig að bara einn nemandi æfi bæði sund og fimleika.
+
+c. Við viljum finna reglu sem virkar fyrir öll svona dæmi.Ef þið vitið hve mörg eru í heildarhópnum og hve mörg eru í hópi $A$ og hve mörg eru í hópi $B$, hvernig reiknum við út hve mörg tilheyra bæði $A$ og $B$?
+
+## Skilyrt líkindi, formlega {#sec-skilyrt-likindi}
+
+Í stærðfræði er hægt að skilgreina skilyrt líkindi formlega með eftirfarandi hætti: Ef $U$ er úrtaksrúm og $A$ og $B$ eru atburðir (hlutmengi í $U$) og $P(B) > 0$ þá eru skilyrtu líkindi $A$ gefinn $B$, táknuð með $P(A \mid B)$ reiknuð með jöfnunni 
+
+
+$$P(A \mid B) = \frac{P(A \cap B)}{P(B)}$$
+
+Því er stundum haldið fram (eins og um margt í stærðfræði) að hugtakið sé í raun og veru einfalt þó að skilgreiningin geti virkað flókin.
+
+Í verkefni [-@sec-sundfimleikar] áttu nemendur að „uppgötva“ reglu um fjöldatölu sniðmengis. Búið til hliðstætt verkefni við hæfi grunnskólanemenda (8.-10. bekk) þar sem nemendur geta „uppgötvað“ skilyrt líkindi. Með því er ekki átt við að þeir setji fram almennu regluna, heldur útgáfu af henni í einföldu samhengi og alls ekki á formlegu táknmáli. Til dæmis að 
+
+- þeir leysa verkefni þar sem þeir finna skilyrtu líkindin með því að nota regluna án þess að þekkja hana;
+- með því að breyta vissum atriðum í verkefninu hafi þeir tækifæri til að taka eftir formgerðinni á því sem þeir eru að gera;
+- þeir hafi tækifæri til þess að orða regluna sjálfir
+
+::: {.callout-tip title="Athugasemd" collapse="true"}
+
+Einfalt verkefni felur í sér sömu upplýsingar og verkefni [-@sec-sundfimleikar] en spurningar gætu verið 
+
+a. Ef ég vel nemanda af handahófi úr bekknum, hver eru líkindi þess að hann æfi sund?
+
+b. Ef ég vel nemanda af handahófi úr bekknum og ég veit að hann æfir fimleika, hver eru líkindi þess að hann æfi sund?
+
+c. Ef ég vel nemanda af handahófi úr bekknum og ég veit að hann æfir sund, hver eru líkindi þess að hann æfi fimleika?
+
+d. Við viljum finna reglu sem virkar fyrir öll svona dæmi: Segjum að við höfum hóp og svo minni hópa, $A$ og $B$ sem tilheyra stóra hópnum. Hvernig getum við þá reiknað líkurnar á því að einhver valinn af handahófi úr stóra hópnum tilheyri $A$ ef við vitum að hann tilheyrir $B$?
+
+Í þessu verkefni myndu nemendur reikna skilyrtar líkur með því að afmarka fyrst þær útkomur sem tilheyra $B$ og finna síðan hlutfall þeirra sem tilheyra einnig $A$, eða á táknmáli:
+
+$$
+P(A\mid B)=\frac{|A\cap B|}{|B|}.
+$$
+
+:::
+
+## Skilyrt líkindi víxlast? {#sec-skilyrt-vixl}
+
+Alltaf, stundum eða aldrei satt: 
+
+* $P(A|B) = P(B|A)$.
+
+* $P(A|B) = \dfrac{P(A)}{P(B)}$.
+
+* $P(A|B) = \dfrac{|A|}{P(|B \cap A|)}$
+
+Eins og alltaf gildir um þessa tegund verkefnis: ef þetta er alltaf eða aldrei satt þarf að reyna að finna rök, en ef þetta er stundum satt þarf að gefa dæmi um hvorutveggja og helst að finna einhverja reglu um það hvenær fullyrðingin er sönn og hvenær ósönn.
+
+## Líkindatré: tvær ólíkar tilraunir {#sec-likindatre-2}
+
+Við getum notað sömu framsetningu og reikniaðferðir fyrir verkefni þar sem valið er úr fleiri kostum, til dæmis fyrst á milli A og B, og svo á milli C og D (sama hvort A eða B gerðist í fyrsta skrefi). Þá er þetta ekki framsetning á tvíkostadreifingu en margar áhugaverðar aðstæður gefa tilefni til líkans þar sem gerðar eru tvær óháðar tilraunir. Athugið að þó að tréð sé teiknað í „skrefum" og við tölum stundum um að eitthvað gerist fyrst, þá er það ekki endilega raunin um aðstæðurnar -- það er ekkert víst að tilraunirnar séu gerðar í þessari tímaröð.
+
+![Líkindatré 2](images/likindatre-2.svg){#fig-likindatrje-2 width="60%"}
+
+Við getum, eftir sem áður, með því að horfa á tréð og margfalda líkindi, spurt spurninga eins og:
+
+(a) Hve líklegt er að við fáum C?
+
+(b) Hve líklegt er að við fáum bæði A og C (í hvaða röð sem er)?
+
+(c) Hve líklegt er að við fengum C, ef við vitum að við fengum A?
+
+(d) Hve líklegt er að við fengum A, gefið að við fengum C?
+
+(e) Hvers vegna eru svörin við (a) og (c) eins? Breyttu trénu svo þau verði ólík.
+
+## Tíðnitré {#sec-tidnitre}
+
+Við getum notað svipað tré en gert þá breytingu að nota tíðnitölur í stað líkinda. Það hefur sýnt sig að auðvelda mörgum að hugsa um skilyrt líkindi eins og voru reiknuð í síðustu liðum í fyrri dæmum [@sedlmeier2001]. Segjum til dæmis að við viljum finna út hve líklegt það sé að tiltekinn moli af nammi sé gallaður (súr) ef vitað er:
+
+- í framleiðslu voru 70% í gulum pokum en 30% í grænum pokum
+
+- í grænum pokum eru 10% gallaðir,
+
+- í gulum pokum eru 20% gallaðir.
+
+Við getum sett þetta fram með tíðnitré þar sem við hugsum okkur að byrja með 1000 mola, sem við svo flokkum nákvæmlega í hlutföllum eins og líkindin segja.
+
+![Tíðnitré](images/tidnitre-1.svg){#fig-tidnitrje-1 width="60%"}
+
+Við getum nú spurt spurninga og svarað þeim með því að leggja saman og reikna hlutföll, ef við veljum mola af handahófi úr framleiðslunni.
+
+(a) Hve líklegt er að molinn sé gallaður?
+
+(b) Hve líklegt er að molinn komi úr gulum poka og sé gallaður?
+
+(c) Hve líklegt er að molinn hafi komið úr gulum poka, gefið að hann reynist gallaður?
+
+## Sjúkdómspróf I {#sec-sjukdomsprof}
+
+Segjum að 1000 manns búi í bæ og af þeim þjáist 5% af tilteknum sjúkdómi. Þá er sagt að algengi (e. prevalence) hans í bænum sé 5%. Til er aðferð til að kanna hvort manneskja er með sjúkdóminn. Prófið er þannig að ef einhver hefur sjúkdóminn gefur það jákvæða niðurstöðu í 80% tilfella. Hins vegar, ef manneskja er ekki með sjúkdóminn, þá gefur prófið ranglega jákvæða niðurstöðu í 10% tilfella. Nú eru 200 íbúar valdir af handahófi í rannsókn þar sem þessi aðferð er notuð.
+
+(a) Hvað má búast við að margir muni fá þá sönnu niðurstöðu að þeir séu haldnir sjúkdómnum og hve margir þá ósönnu niðurstöðu að þeir séu veikir en eru það ekki í raun? Með öðrum orðum: hve margir fá jákvæða niðurstöðu í heild?
+
+(b) Hve mörg prósent af þeim sem fá (sanna eða ósanna) jákvæða niðurstöðu að þeir séu veikir eru það **ekki** í raun og veru?
+
+(c) Hvernig breytist svarið við (b) ef 50% eru veik? En 1%? Við hvaða algengi gefur jákvæð niðurstaða 50% líkur á veikindum?
+
+## Sjúkdómspróf II: næmi og sértæki {#sec-naemi-sertaeki}
+
+Lífsýni er rannsakað til að fá úr því skorið hvort einstaklingur er með tiltekinn sjúkdóm. Næmi (e. sensitivity) prófs er geta þess til að finna þá einstaklinga sem raunverulega hafa sjúkdóminn. Næmi er því hlutfall einstaklinga með sjúkdóminn sem fær jákvæða prófniðurstöðu. Sértæki (e. specificity) er hins vegar geta prófsins til að greina rétt þá einstaklinga sem ekki hafa sjúkdóminn. Sértæki er því hlutfall einstaklinga sem ekki hafa sjúkdóminn sem fær réttilega neikvæða prófniðurstöðu. Við athugun á tilteknu prófi við ákveðnum sjúkdómi kom eftirfarandi í ljós:
+
+::: {.center-table}
+
+|                        | Sjúkir     | Ekki sjúkir |
+|------------------------|:----------:|:-----------:|-
+| **Jákvæð niðurstaða**  | 8          | 19          |
+| **Neikvæð niðurstaða** | 2          |171          |
+
+: Niðurstöður úr lífsýni {#tbl-sjukdomsprof-1}
+
+:::
+
+(a) Hvert er næmi prófsins og hver er sértæki þess?
+
+(b) Hver eru líkindi þess að maður fái jákvæða niðurstöðu úr prófinu ef maður er ekki sjúkur?
+
+(c) Hver eru líkindi þess að maður valinn af handahófi fái jákvæða niðurstöðu?
+
+(d) Hver eru líkindi þess að maður valinn af handahófi sé sjúkur ef hann fékk jákvæða niðurstöðu?
+
+## Hugsun nemenda um skilyrt líkindi og háða/óháða atburði {#sec-hugsun-skilyrt}
+
+Skilyrt líkindi og háðir/óháðir atburðir eru erfið hugtök. Þau eru oft kynnt í efsta bekk grunnskóla en eru líka erfið fyrir nemendur í framhalds- og háskólum. 
+
+Skoðið fyrst dæmigert dæmi, og leysið það: 
+
+> Dæmi: Í krukku eru tvær hvítar kúlur og tvær rauðar kúlur. Við drögum tvær kúlur af handahófi, eina í einu, án þess að setja þær aftur í krukkuna.
+>
+> (a) Hver er líkindin fyrir því að seinni kúlan sé rauð, gefið að sú fyrsta hafi líka verið rauð?
+> (b) Hver eru líkindin fyrir því að fyrsta kúlan hafi verið rauð, gefið að sú seinni var rauð?
+
+Hugleiðið hvaða atriði vefjast helst fyrir fólki -- hvað er til dæmis öðruvísi heldur en fólki er tamt að hugsa?
+
+::: {.callout-tip title="Athugasemd" collapse="true"}
+
+Forhugmyndir sem nefndar eru í samhengi við verkefnið eru að nemendur rugli saman rökum (og líkindum) út frá *skilyrðum* við rök út frá *orsökum*. Líkindahugtök eru ekki um orsakir en skilyrt líkindi eru reiknuð út frá skilyrðum (við gefum okkur tiltekinn atburð). Fólki finnst einkennilegt að fyrri atburður geti verið skilyrtur af seinni atburði. Batanero og félagar [-@batanero2013] greina þrjár hugmyndir sem valda fólki erfiðleikum að nota skilyrt líkindi samkvæmt kenningu líkindafræðinnar: 
+
+* **Tímahugmynd** (e. chronological conception): nemendur telja að líkurnar á A gefið B, P(A|B), feli í sér að B hafi gerst á undan A.
+* **Orsakahugmynd** (e. causal conception): nemendur telja að líkurnar á A gefið B, P(A|B), feli í sér að B sé orsökin fyrir A.
+* **Fjöldahugmynd** (e. cardinal conception): nemendur telja að það sé hægt að reikna P(A|B) með því að deila fjöldanum í sniðmengi A og B með fjöldanum í B. **Þetta er rétt í endanlegu úrtökumengi þar sem líkur á hverri útkomu eru jafnar en annars ekki**. Þetta er gott dæmi um góða hugmynd sem virkar í tileknu samhengi og nemendur geta uppgötvað í því samhengi, en svo þarf að þróa hugmyndina áfram og skoða aðstæður þar sem líkur á hverri útkomu eru ekki jafnar. Sjá athugasemd við verkefni [-@sec-skilyrt-likindi].
+* Sumir nemendur reyna að reikna P(A|B) með því að deila fjöldanum í A með fjöldanum í B en það er aldrei rétt, sjá verkefni [-@sec-skilyrt-vixl]. 
+* Það tengist líka tímahugmyndinni að nemendum finnst eins og það sé munur á því að til dæmis kasta tveimur teningum í einu eða kasta einum teningi tvisvar. 
+
+:::
+
+## Er nýja lyfið betra? {#sec-lyf}
+
+Rannsakendur eru að þróa nýtt lyf. Gamla lyfið læknaði 60% þeirra sem tóku það. Tilraun er gerð með 100 manns. Þá læknuðust 70% þeirra sem tóku lyfið. Hve líklegt er að nýja lyfið sé betra en hið gamla? Gerum ráð fyrir einungus tveimur möguleikum: manneskja læknast eða læknast ekki.
+
+## Um verkefnið um nýja lyfið {#um-verkefnið-um-nýja-lyfið .unnumbered}
+
+Við spurningunni í síðasta verkefni er ekki til beint svar. Í fyrsta lagi geta ótal atriði greint á milli hópsins sem tók nýja lyfið og þeirra sem hafa tekið gamla lyfið hingað til. En við horfum fram hjá öllum slíkum þáttum og gerum ráð fyrir að um eins hópa sé að ræða og sömu aðstæður. Það sem þá er hægt að gera í staðinn, er að spyrja um eitthvað eins og: Ef nýja lyfið er **ekki** betra, hve líklegt er að útkoma tilraunarinnar komi út eins og hún kom raunverulega út? En þetta er líka ekki nógu góð spurning alveg eins og hún stendur, vegna þess að hver tiltekin útkoma (að tilraunin heppnaðist í nákvæmlega 70 skipti) er ekki sérlega líkleg. Ein leið sem notuð er í svonefndri **tilgátuprófun** með núlltilgátu er að skoða líkindin á því að útkoman sé þessi sem kom út eða ólíklegri í þá átt sem við „viljum", og ákveða fyrirfram „svæði" (**höfnunarsvæði**) með lágum líkindum (oft miðað við 5%). Ef raunverulega útkoman lendir á þessu svæði, höfnum við því að nýja lyfið sé ekki betra. Þetta er dálítið flókin setning (af því rökin eru dálítið flókin) en við getum líka orðað þetta svona: Ef ekkert hefur breyst (og líkindin eru ennþá 0.6) þá eru ekki nema 5% líkindi á að fá útkomu (fjölda tilrauna sem heppnast) sem er hærri en einhver tiltekin tala (sem við eigum eftir að reikna út). Til að reikna út þá tölu gæti þurft að leggja saman nokkuð margar tölur, en ef við notum R og prófum okkur áfram er hægt að sjá að líkindin á að fleiri en 68 tilraunir sem heppnast (ef líkindin á því að hún heppnist einu sinni eru 0.6) eru 0.04. Líkindin á að fá fleiri en 67 tilraunir eru hins vegar 0.06. Svo við ákveðum að ef 69 eða fleiri tilraunir heppnast þá sé ólíklegt að líkindin í hvert skipti séu í raun 0.6 -- þau ættu að vera hærri.
+
+Til þess að reikna út líkindi á því að 69 eða fleiri tilraunir heppnist er hægt að nota skipun í R:
+
+```{webr-r} 
+1 - pbinom(68, size = 100, prob = 0.60)
+```
+
+Það sem þessi skipun gerir er að reikna líkindi þess að fá minna en eða jafnt 68 jákvæðum útkomum í 100 tilraunum og draga þau frá 1. Eins og við vitum eru líkindin á því að fá *nákvæmlega* 68 jákvæðar útkomur jöfn $\binom{100}{68}0.6^{68} \cdot 0.4^{33}$, svo `pbinom` leggur í þessu tilviki saman öll svona líkindi frá 0 jákvæðum útkomum upp í 68.
+
+Skoðum þetta nú með súluriti og notum eftirfarandi R-kóða, sem lesendur geta fiktað í, til dæmis ef þeir vilja breyta líkindum á að stök tilraun heppnist. Á súluritinu má þá sjá tvíkostadreifingu. 
+
+```{webr-r}         
+    fjoldi <- 100 # Fjöldi tilrauna
+    p <- 0.60 # Líkindi á að stök tilraun heppnist
+    x <- 0:fjoldi # Mögulegur fjöldi sem heppnast (0,1,...,100)
+    likindi <- dbinom(x, size = fjoldi, prob = p)  # Reiknar líkindi
+
+    # Skilyrt litaval: blátt ef x <= 68, annars rautt
+    bar_colors <- ifelse(x <= 68, "blue", "red")
+
+    # Teikna súlurit án sjálfgefinna x-merkja
+    bp <- barplot(likindi, col = bar_colors, 
+          xlab = "Fjöldi sem heppnast", ylab = "Líkindi", 
+          main = paste("Tvíkostadreifing, n =", fjoldi, "og p =", p),
+          names.arg = NULL, xaxt = "n")  # Fjarlægir sjálfgefnar tölur á x-ás 
+
+    # Bæta við tölum á x-ás á, skrefastærð 10
+    axis(1, at = bp[seq(1, length(x), by = 10)],
+    labels = x[seq(1, length(x), by = 10)])
+```

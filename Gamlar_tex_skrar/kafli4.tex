@@ -1,0 +1,159 @@
+\documentclass[a4paper,12pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage[icelandic]{babel}
+\selectlanguage{icelandic}
+
+%\usepackage{tgtermes}
+\usepackage{lmodern}
+\renewcommand*\familydefault{\sfdefault} %% Only if the base font of the document is to be sans serif
+\usepackage[export]{adjustbox}
+\usepackage{forest}
+\usepackage{amsmath,amssymb,amsthm,textcomp,gensymb}
+\usepackage{multicol}
+\usepackage{pgf,tikz}
+\usepackage{pgfplots}
+\usetikzlibrary{graphs,graphs.standard, arrows, shapes, trees, snakes}
+\usetikzlibrary{shapes.geometric }
+\usetikzlibrary{automata, positioning, calc}
+\usepackage{anyfontsize}
+\usepackage{wrapfig}
+\usepackage{amsmath,amssymb,amsthm,textcomp}
+\usepackage{enumerate}
+\usepackage{multicol}
+\usepackage{wrapfig}
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    filecolor=magenta,      
+    urlcolor=red,
+}
+\usepackage{geometry}
+\geometry{total={210mm,297mm},
+left=25mm,right=25mm,%
+bindingoffset=0mm, top=15mm,bottom=20mm}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{venndiagram}
+\usepackage{array}
+\linespread{1.2}
+\renewcommand*\thesection{\arabic{section}}
+\newcommand{\linia}{\rule{\linewidth}{0.5pt}}
+
+% my own titles
+\makeatletter
+\renewcommand{\maketitle}{
+\begin{center}
+\vspace{2ex}
+{\huge \textsc{\@title}}
+\vspace{1ex}
+\\
+%\linia\\
+\end{center}
+}
+\makeatother
+
+\pagestyle{empty}
+
+
+\title{Hagnýtt stærðfræði í námi og kennslu - fjórða blað}
+\author{Ingólfur Gíslason}
+\date{2025}
+\setcounter{section}{22}
+\begin{document}
+
+\maketitle
+\underline{\hspace{16cm}}\\
+Verkefni 23-26 voru (með meiri skýringum) á blaði frá Freyju í 4. viku.
+
+\section{Tvíliðureglan}
+Tvíliðureglan er 
+\begin{equation}
+    (x + y)^n = \sum_{k=0}^{n} \binom{n}{k} x^{n-k} y^k
+\end{equation}
+Til dæmis er þá
+\begin{equation}
+    (x+y)^3=\binom{3}{0}x^3y^0+\binom{3}{1}x^2y^1+\binom{3}{2}x^1y^2+\binom{3}{3}x^0y^3=x^3+3x^2y+3xy^2+y^3
+\end{equation}
+Jafna Pascals er jafnan $\binom{n}{k}+\binom{n}{k+1}=\binom{n+1}{k+1}$.
+
+\begin{enumerate}[(a)]
+    \item Hvernig getum við rökstutt tvíliðuregluna út frá samantektum/vali?
+    \item Er hægt að rökstyðja jöfnu Pascals út frá samantektum?
+\end{enumerate}
+
+\section{Samantektir þar sem sumir hlutir eru eins}
+\begin{enumerate}[(a)]
+    \item Ef við höfum 3 tegundir af sælgæti (t.d. lakkrís, súkkulaði og brjóstsykur) á hve marga vegu getum við valið 4 sælgætismola og sett í skál? 
+    Hér er hægt að skrifa upp alla möguleika (þeir eru 15) en hvernig er hægt að hugsa þetta þannig að hægt sé að leysa verkefni með stærri tölum?
+    \item Í bakarí fást 4 gerðir af smákökum. Á hve marga vegu er hægt að velja 6 smákökur? Hér skiptir röðin ekki máli og við gerum ráð fyrir að allar smákökur af tiltekinni gerð séu eins.
+\end{enumerate}
+
+\section{Hringir}
+Á hve marga vegu er hægt að umraða bókstöfunum A, B, C, D, E í hring?
+
+\section{Umraðanir hluta sem sumir eru eins}
+Hvað er hægt að búa til mörg mismunandi 5 stafa orð með stöfunum í orðinu KASSI? Hvað með orðið DIMMALIMM? Hvað er hægt að búa til mörg mismunandi 9 stafa orð úr því?
+
+\section{Líkindadreifing - bólusetning}
+\label{sec:dreifing_bolu}
+Manneskja sem hefur verið bólusett, hefur líkindin 85\% á að fá \textbf{ekki} tiltekin sjúkdóm á næstu 5 árum. Þrjár manneskjur eru bólusettar. Látum $X$ tákna fjölda þeirra sem fá ekki sjúkdóminn á næstu 5 árum. Finnið líkindadreifingu $X$: gerið töflu þar sem líkindi þess að $X=0$, $X=1$, $X=2$, $X=3$ koma fram. Gerið einnig súlurit (t.d. með R). 
+
+\section{Tvö hlið}
+Maður kemur að tveimur hliðum. Hann þarf að komast í gegnum hlið til að ná takmarki sínu (stjörnunni). Hvort hliðið um sig er stundum lokað, en stundum opið. Líkindin á því að hvort um sig sé opið á hverjum tíma eru 0.4 og 0.6 (hliðin eru óháð hvert öðru). 
+
+\begin{figure}[h]
+  \includegraphics[width=0.5\textwidth, center]{Kerfi.png}
+\end{figure}
+
+Hér eru spurningar um þessar aðstæður:
+\begin{enumerate}[(a)]
+    \item Hver eru líkindi þess að bæði hliðin séu opin?
+    \item Hver eru líkindi þess að bæði hliðin séu lokuð?
+    \item Hver eru líkindi þess að maðurinn komist að markinu?
+    \item Búið til annað svona verkefni, þannig að líkindi þess að bæði hliðin séu lokuð (í einu) séu $0.56$. 
+    \item Hvað gerist ef það eru þrjú hlið? Búið til dæmi og reiknið líkindi þess að maðurinn komist að markinu?
+    \item * Alhæfið og búið til reglur um hvaða fjölda af hliðum sem er.
+\end{enumerate}
+
+\section{Þversögn Simpsons}
+%Charig, Webb, Payne & Wickham (1986). Comparison of treatment of renal calculi by open surgery, percutaneous nephrolithotomy, and extracorporeal shockwave lithotripsy. Br Med J (Clin Res Ed), 292(6524), 879-882.
+(Athugið að þetta eru gögn úr raunverulegri rannsókn: Charig, Webb, Payne \& Wickham (1986). Comparison of treatment of renal calculi by open surgery, percutaneous nephrolithotomy, and extracorporeal shockwave lithotripsy. \textit{Br Med J (Clin Res Ed), 292}(6524), 879-882.)\\
+Tilraun var gerð með tvær mismunandi meðferðir við nýrnasteinum.\\
+Meðferð A var prófuð á 350 sjúklingum, þar sem 263 þeirra voru með stóra nýrnasteina, en 87 voru með smáa nýrnasteina. Meðferð B var einnig prófuð á 350 sjúklingum, en af þeim voru 80 með stóra nýrnasteina en 270 með smáa.\\
+Árangur meðferðanna má sjá í þessari töflu, þar sem talan í hverjum reit táknar fjöldann sem náði fullum bata.
+\begin{table}[h]
+\begin{center}
+\begin{tabular}{ r|c|c| }
+\multicolumn{1}{r}{}
+ & \multicolumn{1}{c}{A}
+ & \multicolumn{1}{c}{B} \\
+\cline{2-3}
+Stórir & 192 & 55 \\
+\cline{2-3}
+Litlir & 81 & 234 \\
+\cline{2-3}
+\end{tabular}
+\end{center}
+\end{table}
+
+\begin{enumerate}[(a)]
+\item Ef við veljum einn sjúkling af handahófi, hvaða líkindi eru á því að hann hafi náð fullum bata?
+\item Ef við veljum sjúkling af handahófi, hvaða líkindi eru á því að hann hafi náð fullum bata, \textbf{gefið að hann fékk meðferð A}.
+\item Ef við veljum sjúkling af handahófi, hvaða líkindi eru á því að hann hafi náð fullum bata, \textbf{gefið að hann fékk meðferð B}.
+\item Ef við veljum sjúkling með stóran nýrnastein af handahófi, hvaða líkindi eru á því að hann hafi náð fullum bata, \textbf{gefið að hann fékk meðferð A}.
+\item Ef við veljum sjúkling með stóran nýrnastein af handahófi, hvaða líkindi eru á því að hann hafi náð fullum bata, \textbf{gefið að hann fékk meðferð B}.
+\item Ef við veljum sjúkling með lítinn nýrnastein af handahófi, hvaða líkindi eru á því að hann hafi náð fullum bata, \textbf{gefið að hann fékk meðferð A}.
+\item Ef við veljum sjúkling með lítinn nýrnastein af handahófi, hvaða líkindi eru á því að hann hafi náð fullum bata, \textbf{gefið að hann fékk meðferð B}.
+\item Hvor meðferðin er betri, A eða B?
+\item Leitið að þversögn Simpsons á netinu (e. Simpson's paradox) ef þið viljið kynna ykkur fleiri sambærileg dæmi.
+\end{enumerate}
+
+
+
+
+  
+\end{document}

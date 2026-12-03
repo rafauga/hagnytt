@@ -1,0 +1,261 @@
+---
+title: "Grafskilningur"
+subtitle: "Þriðja síða frumritsins · spurningar 51–60"
+lang: is
+format:
+  html:
+    toc: false
+  pdf:
+    documentclass: scrartcl
+    papersize: a4
+    pdf-engine: lualatex
+execute:
+  echo: false
+  warning: true
+  message: false
+---
+
+```{r}
+#| label: uppsetning-bls-3
+#| include: false
+library(ggplot2)
+
+theme_set(theme_minimal(base_size = 11) + theme(
+  panel.grid.minor = element_blank(),
+  plot.title = element_text(face = "bold"),
+  legend.position = "top"
+))
+bla <- "#215a83"
+raud <- "#b84a4a"
+graen <- "#4f7d52"
+```
+
+**Leiðbeiningar:** Notið upplýsingar úr gröfunum til að styðja svör. Þegar beðið er um spá, takið fram á hvaða mynstri hún byggist.
+
+*Tölugögnin eru endurgerð kennslugögn, nálguð eftir gröfunum í frumritinu, ekki upprunalegar mælingar.*
+
+## 16. Hjólaferð Jóns
+
+Jón fór í hjólaferð. Í öllum þremur gröfunum táknar lóðrétti ásinn fjarlægð Jóns frá upphafsstaðnum, ekki samanlagða vegalengd sem hann hefur hjólað.
+
+```{r}
+#| label: hjolaferd
+#| fig-width: 8.5
+#| fig-height: 2.8
+
+# geom_path teiknar punktana í gefinni röð. Í B er sama
+# tímagildi vísvitandi látið samsvara tveimur fjarlægðum.
+hjol <- rbind(
+  data.frame(graf = "A", timi = c(4, 4, 10), fjarl = c(0, 5, 5)),
+  data.frame(graf = "B", timi = c(0, 9, 0), fjarl = c(7, 3.5, 0)),
+  data.frame(graf = "C", timi = c(0, 3.5, 5.8, 9.5), fjarl = c(0, 5, 3.2, 7.3))
+)
+ggplot(hjol, aes(timi, fjarl)) +
+  geom_path(linewidth = .95, colour = bla) +
+  facet_wrap(~graf, nrow = 1, axes = "all_y") +
+  scale_x_continuous(
+    limits = c(0, 10.5),
+    breaks = 5.25,
+    labels = "Tími",
+    expand = c(0, 0)
+  ) +
+  scale_y_continuous(limits = c(0, 9), breaks = NULL, expand = c(0, 0)) +
+  labs(x = NULL, y = "Fjarlægð frá upphafsstað") +
+  theme_classic(base_size = 11) +
+  theme(
+    axis.ticks.x = element_blank(),
+    strip.background = element_blank(),
+    strip.text = element_text(face = "bold")
+  )
+```
+
+**51.** Hvaða graf gæti lýst hjólaferð Jóns?
+
+A · B · C
+
+**52.** Útskýrið hvers vegna hin tvö gröfin geta ekki lýst ferðinni.
+
+## 17. Koltvísýringur í lofthjúpnum
+
+Grafið sýnir mánaðarlegan styrk koltvísýrings (CO₂) í lofthjúpnum frá 2002 til 2006. Styrkurinn er gefinn í milljónarhlutum (ppm).
+
+```{r}
+#| label: koltvisyringur
+#| fig-width: 8.5
+#| fig-height: 4.1
+
+# Tólf gildi á ári, janúar til desember; áætluð eftir myndinni.
+ppm <- c(
+  372.3, 372.9, 373.4, 374.8, 375.5, 375.2, 373.7, 371.4, 370.7, 370.3, 372.2, 373.8,
+  374.8, 375.5, 376.0, 377.4, 378.3, 378.0, 376.6, 374.7, 373.0, 373.0, 374.3, 375.6,
+  376.8, 377.4, 378.0, 379.2, 380.4, 380.3, 379.4, 377.7, 375.6, 374.0, 374.1, 375.8,
+  377.4, 378.2, 379.6, 380.6, 382.1, 381.9, 381.8, 380.5, 378.4, 376.4, 376.8, 378.2,
+  380.1, 381.3, 382.0, 382.5, 384.8, 384.4, 384.0, 382.2, 380.2, 378.6, 379.1, 381.5
+)
+# Í endurgerðinni er toppurinn í maí öll fimm árin.
+stopifnot(length(ppm) == 60, all(apply(matrix(ppm, nrow = 12), 2, which.max) == 5))
+co2 <- data.frame(timi = 0:59, ppm = ppm)
+merki <- sort(c(seq(0, 48, 12), seq(4, 52, 12), seq(8, 56, 12)))
+heiti <- rep(c("Jan.", "Maí", "Sep."), 5)
+heiti[seq(1, 15, 3)] <- paste0("Jan.\n", 2002:2006)
+ggplot(co2, aes(timi, ppm)) +
+  geom_vline(xintercept = seq(0, 48, 12), colour = "grey75", linewidth = .45) +
+  geom_line(colour = bla, linewidth = .75) + geom_point(colour = bla, size = 1.15) +
+  scale_x_continuous(breaks = merki, labels = heiti) +
+  scale_y_continuous(breaks = seq(370, 385, 5), limits = c(370, 385)) +
+  labs(x = NULL, y = expression("Styrkur " * CO[2] * " (ppm)"))
+```
+
+**53.** Í hvaða mánuði ársins 2007 mynduð þið spá hæstum styrk CO₂? Styðjið spána með árstíðamynstrinu á grafinu.
+
+**54.** Þótt styrkurinn sveiflist innan hvers árs hækkar hann í heild frá 2002 til 2006. Nefnið eina athöfn mannsins sem gæti hafa stuðlað að þessari hækkun.
+
+## 18. Hraði ökutækis
+
+Grafið sýnir hraða ökutækis á fimm sekúndna tímabili.
+
+```{r}
+#| label: hradi-okutaekis
+#| fig-width: 6.4
+#| fig-height: 3.6
+
+ggplot(data.frame(timi = 0:5, hradi = rep(10, 6)), aes(timi, hradi)) +
+  geom_line(colour = bla, linewidth = 1) +
+  scale_x_continuous(breaks = 0:5, limits = c(0, 5)) +
+  scale_y_continuous(breaks = seq(0, 14, 2), limits = c(0, 14)) +
+  labs(x = "Tími (sekúndur)", y = "Hraði (m/s)")
+```
+
+**55.** Hve langt fór ökutækið á fyrstu tveimur sekúndunum?
+
+0,2 m · 5 m · 10 m · 20 m
+
+## 19. Fjöldi lifandi baktería
+
+Grafið sýnir hvernig fjöldi lifandi baktería breyttist í tilraun. Athugið að lóðrétti ásinn er með **lograkvarða**: milli aðliggjandi merkinga tífaldast fjöldinn.
+
+```{r}
+#| label: bakteriuferill
+#| fig-width: 6.8
+#| fig-height: 4.2
+
+bakteriur <- data.frame(
+  timi = c(0, .5, 1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5, 5.5, 6, 6.5, 7, 8, 12, 16, 20, 24),
+  fjoldi = c(1e7, 1e7, 1.05e7, 2e7, 5.5e7, 7e7, 1.25e8, 3e8, 2e9,
+             7e8, 9e8, 1.9e9, 1.6e9, 2.2e9, 3e9, 4e9, 4e9, 3.8e9, 8.5e8, 1.25e8)
+)
+ggplot(bakteriur, aes(timi, fjoldi)) +
+  geom_line(colour = bla, linewidth = .75) + geom_point(colour = bla, size = 1.6) +
+  scale_x_continuous(breaks = seq(0, 27, 3), limits = c(0, 27)) +
+  scale_y_log10(breaks = 10^(6:10), labels = parse(text = paste0("10^", 6:10)),
+                limits = c(1e6, 1e10)) +
+  labs(x = "Tími (klukkustundir)", y = "Fjöldi lifandi baktería")
+```
+
+**56.** Á hvaða tímabili fjölgaði bakteríunum mest að meðaltali á hverja klukkustund?
+
+Frá 0 til 1 klst. · Frá 1 til 8 klst. · Frá 8 til 16 klst. · Frá 16 til 24 klst.
+
+## 20. Meðallofthiti á þremur stöðum
+
+Grafið sýnir meðallofthita hvers mánaðar á þremur stöðum, A, B og C. Janúar er sýndur bæði í upphafi og lok ársferilsins.
+
+```{r}
+#| label: thrir-stadir
+#| fig-width: 7.5
+#| fig-height: 4.2
+
+# Nálguð gildi eftir frumritinu, umreiknuð úr Fahrenheit í Celsíus.
+A_f <- c(68, 71, 74, 77, 80, 82, 84, 84, 82, 80, 74, 71, 68)
+B_f <- c(75, 77, 80, 84, 86, 84, 82, 82, 82, 83, 82, 78, 75)
+C_f <- c(89, 89, 87, 85, 72, 60, 56, 56, 68, 79, 86, 88, 89)
+lofthiti <- data.frame(
+  manudur = rep(1:13, 3), stadur = rep(c("A", "B", "C"), each = 13),
+  hiti = (c(A_f, B_f, C_f) - 32) * 5 / 9
+)
+ggplot(lofthiti, aes(manudur, hiti, colour = stadur, linetype = stadur)) +
+  geom_line(linewidth = .9) +
+  scale_colour_manual(values = c(A = bla, B = raud, C = graen)) +
+  scale_linetype_manual(values = c(A = "solid", B = "dashed", C = "dotdash")) +
+  scale_x_continuous(breaks = seq(1, 13, 2),
+                     labels = c("Jan.", "Mars", "Maí", "Júlí", "Sep.", "Nóv.", "Jan.")) +
+  scale_y_continuous(breaks = seq(10, 40, 5), limits = c(10, 40)) +
+  labs(x = "Mánuður", y = "Meðallofthiti (°C)", colour = "Staður", linetype = "Staður")
+```
+
+**57.** Á hvaða stað er minnstur munur á meðalhita hlýjasta og kaldasta mánaðarins?
+
+A · B · C
+
+**58.** Hvar er líklegast að staður C sé miðað við árstíðasveifluna?
+
+Á suðurhveli jarðar · Í New York-ríki · Við miðbaug · Á norðurpólnum
+
+## 21. Hiti og hreyfingar gúbbífiska
+
+Nemandi taldi hreyfingar gúbbífiska á einni mínútu við mismunandi hitastig. Grafið sýnir meðalfjölda hreyfinga við hvert hitastig sem var prófað.
+
+```{r}
+#| label: gubbifiskar
+#| fig-width: 6.3
+#| fig-height: 4.1
+
+gubbi <- data.frame(hiti = seq(20, 28, 2), hreyfingar = seq(35, 51, 4))
+ggplot(gubbi, aes(hiti, hreyfingar)) +
+  geom_line(colour = bla, linewidth = .85) + geom_point(colour = bla, size = 2) +
+  scale_x_continuous(breaks = seq(16, 32, 2), limits = c(16, 32)) +
+  scale_y_continuous(breaks = seq(25, 60, 5), limits = c(25, 60)) +
+  labs(x = "Vatnshiti (°C)", y = "Meðalfjöldi hreyfinga á mínútu")
+```
+
+**59.** Ef mynstrið heldur áfram, um það bil hversu margar hreyfingar á mínútu myndu fiskarnir að meðaltali gera við 30 °C?
+
+51 · 55 · 58 · 60
+
+## 22. Sprettæfing á 100 metra velli
+
+Gizelle endurtekur sömu æfingu á tveggja mínútna fresti:
+
+- Hún byrjar 20 metrum frá öðrum enda vallarins.
+- Hún hleypur hratt að hinum endanum.
+- Hún hvílir sig þar í stutta stund.
+- Hún gengur hægt til baka að upphafsstaðnum.
+
+```{r}
+#| label: sprettvollur
+#| fig-width: 8
+#| fig-height: 2.1
+
+# Skýringarmynd af vellinum, ekki svar við spurningu 60.
+or <- grid::arrow(length = grid::unit(2.5, "mm"), type = "closed")
+ggplot() +
+  annotate("rect", xmin = 0, xmax = 100, ymin = .03, ymax = .88, fill = "#e8f0e2") +
+  annotate("segment", x = 0, xend = 100, y = 1, yend = 1, colour = "grey40") +
+  annotate("text", x = 50, y = 1.1, label = "100 m", size = 3.7) +
+  annotate("segment", x = 0, xend = 20, y = .76, yend = .76, colour = "grey40") +
+  annotate("text", x = 10, y = .84, label = "20 m", size = 3.3) +
+  annotate("segment", x = 20, xend = 100, y = .58, yend = .58,
+           arrow = or, colour = bla, linewidth = .85) +
+  annotate("text", x = 60, y = .69, label = "Hleypur", colour = bla, size = 3.6) +
+  annotate("segment", x = 100, xend = 20, y = .34, yend = .34,
+           arrow = or, colour = graen, linewidth = .85) +
+  annotate("text", x = 60, y = .44, label = "Gengur til baka", colour = graen, size = 3.6) +
+  annotate("text", x = c(20, 100), y = .13, label = c("Upphaf", "Hvíld"), size = 3.6) +
+  coord_cartesian(xlim = c(-8, 108), ylim = c(0, 1.2), expand = FALSE) + theme_void()
+```
+
+**60.** Teiknið graf sem sýnir hvernig ein 120 sekúndna æfing gæti litið út. Setjið tímann á lárétta ásinn og staðsetningu Gizelle, mælda frá þeim enda vallarins sem er nær upphafsstaðnum, á lóðrétta ásinn. Veljið sjálf hve lengi hver hluti tekur, þannig að grafið samræmist lýsingunni.
+
+```{r}
+#| label: sprettaefing-svarsvaedi
+#| fig-width: 7
+#| fig-height: 3.4
+
+ggplot(data.frame(timi = c(0, 120), stadsetning = c(0, 100)), aes(timi, stadsetning)) +
+  geom_blank() +
+  scale_x_continuous(breaks = seq(0, 120, 10), limits = c(0, 120)) +
+  scale_y_continuous(breaks = seq(0, 100, 10), limits = c(0, 100)) +
+  labs(x = "Tími (sekúndur)", y = "Staðsetning (metrar)")
+```
+
+*Byggt á Graph Understanding Test, bls. 3 í Graph Inventory.pdf. Þar eru dæmi 53–54 og 57–58 rakin til New York Standards Test (2011), dæmi 55 til California Standards Test (2008), dæmi 56 til NAEP (2009) og dæmi 59 til Texas Standards Test (2009).*

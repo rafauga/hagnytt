@@ -1,0 +1,156 @@
+\documentclass[a4paper,12pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage[icelandic]{babel}
+\selectlanguage{icelandic}
+
+%\usepackage{tgtermes}
+\usepackage{lmodern}
+\renewcommand*\familydefault{\sfdefault} %% Only if the base font of the document is to be sans serif
+\usepackage[export]{adjustbox}
+\usepackage{forest}
+\usepackage{amsmath,amssymb,amsthm,textcomp,gensymb}
+\usepackage{multicol}
+\usepackage{pgf,tikz}
+\usepackage{pgfplots}
+\usetikzlibrary{graphs,graphs.standard, arrows, shapes, trees, snakes}
+\usetikzlibrary{shapes.geometric }
+\usetikzlibrary{automata, positioning, calc}
+\usepackage{anyfontsize}
+\usepackage{wrapfig}
+\usepackage{amsmath,amssymb,amsthm,textcomp}
+\usepackage{enumerate}
+\usepackage{multicol}
+\usepackage{wrapfig}
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    filecolor=magenta,      
+    urlcolor=red,
+}
+\usepackage{geometry}
+\geometry{total={210mm,297mm},
+left=25mm,right=25mm,%
+bindingoffset=0mm, top=15mm,bottom=20mm}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{venndiagram}
+\usepackage{array}
+\linespread{1.2}
+\renewcommand*\thesection{\arabic{section}}
+\newcommand{\linia}{\rule{\linewidth}{0.5pt}}
+
+% my own titles
+\makeatletter
+\renewcommand{\maketitle}{
+\begin{center}
+\vspace{2ex}
+{\huge \textsc{\@title}}
+\vspace{1ex}
+\\
+%\linia\\
+\end{center}
+}
+\makeatother
+
+\pagestyle{empty}
+
+
+\title{Hagnýtt stærðfræði í námi og kennslu - þriðja blað}
+\author{Ingólfur Gíslason}
+\date{2025}
+\setcounter{section}{15}
+\begin{document}
+
+\maketitle
+\underline{\hspace{16cm}}\\
+
+\section{Skrítnir teningar (staðlotuverkefni)}
+% https://nrich.maths.org/problems/x-dice
+Venjulegur teningur hefur hliðar með gildin $1, 2, 3, 4, 5$ og $6$. 
+\begin{enumerate}[(a)]
+    \item Ef ég kasta teningi og þú kastar teningi og sá vinnur sem fær hærri tölu upp, hve líklegt er að þú vinnir? Hve líklegt er að það verði jafntefli?
+    \item Ég prófaði að merkja tening á annan hátt: Hliðarnar eru merktar $1, 4, 4, 4, 4, 4$. Ef ég kasta mínum teningi og þú kastar venjulegum teningi, hvort er líklegra að ég fái hærri tölu upp en þú eða öfugt? Hve líklegt er að það verði jafntefli?
+    \item Ég merkti tvo teninga svona: $A=(6,6,2,2,2,2)$ og $B=(4, 4, 4, 4, 1, 1)$. Hvort er líklegra að vinni, $A$ eða $B$? 
+    \item Nú mátt þú hanna tening fyrir mig, sem ég á að kasta, en þú notar venjulegan tening. Getur þú hannað þennan tening þannig að hann sé \textbf{verri} en venjulegur teningur? (Líklegri til að tapa). Skilyrðið er að tölurnar séu heilar og jákvæðar og að summa allra talna sem geta komið upp sé 21 eins og venjulegum teningi (það má nota sömu tölu oftar en einu sinni). Hvernig er \textbf{versti} hugsanlegi teningurinn?
+    \item Getur þú hannað tening sem er \textbf{betri} en venjulegur teningur? 
+    \item Bætum einu skilyrði við okkar teningahönnun: geturðu hannað tening sem er betri (og annan sem er verri) en venjulegur teningur, ef allar tölurnar verða að vera á bilinu 1--6, eins og á venjulegum teningi? 
+    \item Hannaðu einhverja tvo ólíka teninga eftir skilyrðinu í síðasta lið, þannig að annar sé betri en hinn. (Já, það er hægt!) 
+\end{enumerate}
+
+\section{Enn skrítnari teningar}
+% https://nrich.maths.org/problems/dicey-dice
+Við ætlum að búa til þrjá ólíka teninga sem við köllum $A, B$ og $C$. Þeir eiga að hafa eftirfarandi eiginleika: 
+\begin{enumerate}
+    \item Tölurnar á hliðunum eiga að vera heilar tölur á bilinu 1--6. 
+    \item Það má sleppa sumum tölum og endurtaka tölur.
+    \item $A$ er líklegra til að vinna $B$ í sérhverju kasti.
+    \item $B$ er líklegra til að vinna $C$ í sérhverju kasti.
+    \item $C$ er líklegra til að vinna $A$ í sérhverju kasti.
+\end{enumerate}
+Finnið upp svona teninga. Finnið út líkindi þess að einn teningur vinni annan, um allar viðureignir. Er hægt að búa til sett af þremur svona teningum þannig að líkindin séu öll jöfn á eftirfarandi: $A$ vinnur $B$, $B$ vinnur $C$, og $C$ vinnur $A$. 
+
+\section{Líkindadreifing og útkomumengi}
+Í verkefnunum tveimur hér að ofan var hægt að fara nokkrar (eða fleiri) mismunandi leiðir til lausna. Ein leið var að gera töflur yfir alla hugsanlega möguleika, sem voru í öllum tilfellum $6 \cdot 6=36$. Þegar taflan er tilbúin er hægt að telja útkomurnar sem við höfðum áhuga á, og deila með heildarfjöldanum. Ef báðir teningarnir eru venjulegir teningar merktir $(1,2,3,4,5,6)$ þá eru 36 ólíkar útkomur og þær eru allar jafn líklegar. Ef hins vegar teningarnir væru $A=(6,6,2,2,2,2)$ og $B=(3,3,3,3,3,3)$ þá væru útkomurnar næstum allar eins, í raun bara tvær útkomur sem væru ólíkar fyrir okkar spurningar, $(6,3)$ og $(2,3)$. En þær eru hins vegar ekki jafn líklegar. 
+\begin{enumerate}
+    \item Hve líklegar eru $(6,3)$ og $(2,3)$ hvor um sig?
+    \item Tafla yfir allar útkomur og öll samsvarandi líkindi nefnist \textbf{líkindadreifing}. Allar útkomurnar í heild mynda mengi sem heitir \textbf{útkomumengi (annað orð: úrtaksrúm)}. Í fyrsta lið funduð þið líkindadreifingu fyrir þá tilraun að kasta teningunum $A$ og $B$ (ef við höfum ekki áhuga á því hvaða tiltekna hlið sýndi hverja tölu). Það er líka hægt að skoða sömu tilraun með útkomurúmi sem hefur 36 jafn líklegar útkomur (sem var það sem við gerðum með $6 \times 6$ töflunni). Finnið útkomumengi og líkindadreifingu fyrir að kasta $C=(4, 4, 4, 4, 4, 1)$ og $D=(3, 3, 3, 3, 3, 6)$.  
+\end{enumerate}
+
+\section{Atburður og tákn fyrir líkindi atburðar}
+Þegar við spyrjum spurninga eins og „hve líklegt er að $A$ vinni $B$“ þá þurfum við að átta okkur á því hvaða útkomur í útkomumenginu fullnægja skilyrðinu „$A$ vinnur $B$“. Þessar útkomur mynda mengi, og í líkindafræði köllum við slíkt hlutmengi í útkomumenginu \textbf{atburð}. Segjum að $A=(2, 2, 2, 5, 5, 5)$ og að $B=(1,2,3,4,5,6)$. Við höfum eingöngu áhuga á tölunum sem koma upp. 
+\begin{enumerate}
+    \item Hve mörg stök eru í útkomumenginu? 
+    \item Táknum atburðinn að hærri tala komi upp á $A$ en $B$ með $A>B$. Hvaða mengi er $A>B$? 
+    \item Táknum líkindi þess að atburður $X$ eigi sér stað með $P(X)$. Finnið $P(A>B)$.
+\end{enumerate}
+
+\section{Tvíkostadreifing} 
+Tilraun er framkvæmd, og það eru tvær mögulegar útkomur: tókst eða mistókst. Hér er dæmi um hvað getur gerst ef tilraunin er framkvæmd fjórum sinnum: tókst-mistókst-mistókst-tókst.
+\begin{enumerate}[(a)]
+    \item Ef tilraunin er gerð fjórum sinnum, á hve marga mismunandi vegu getur tilraunaröðin komið út? Með öðrum orðum: hver er fjöldi staka í útkomumenginu?
+    \item Ef tilraunin er gerð sex sinnum, hve margar mögulegar tilraunaraðir eru þannig að tilraunin tekst tvisvar en mistekst fjórum sinnum? Með öðrum orðum hve mörg stök eru í atburðinum $A=$ „tilraunin tekst tvisvar en mistekst fjórum sinnum“?  Ef líkindin á að hver tilraun heppnist eru 0.5, hver eru líkindi þess að þetta gerist, það er að segja, finnið $P(A)$.
+    \item Tilraunin er gerð $x$ sinnum. Skrifið fallstæðu fyrir fjölda mismunandi mögulegra tilraunaraða, $f(x)= ...?$ 
+    \item Tilraunin er gerð $x$ sinnum. Skrifið fallstæðu sem reiknar út hve stórt hlutfall tilraunaraða er þannig að tilraunin heppnast nákvæmlega einu sinni. 
+\end{enumerate}
+
+\section{Hermun og tvíkostadreifing}
+Markmið þessa verkefnis er að kynnast því að nota R til þess að herma eftir því að taka úrtak og líka að skoða eiginleika tvíkostadreifingar. Eftirfarandi forrit hermir eftir því að tíkalli sé kastað upp 10 sinnum með jöfnum líkum á hvorri útkomu.
+\begin{verbatim}
+    utkomur <- c("Þorskur", "Bergrisi") 
+    urtak = sample(utkomur, 10, replace=TRUE)
+    print (urtak)
+\end{verbatim}
+Fyrsta línan býr til vigur (vector), það er að segja lista af stökum af sömu gerð, sem við gefum nafnið \texttt{utkomur}: $(\texttt{Þorskur}, \texttt{Bergrisi})$. Ein meginskipunin í R er \texttt{c()} sem skeytir saman stökum eða vigrum í lengri vigur, en c stendur fyrir concatenate sem þýðir að skeyta saman. Önnur línan býr til vigurinn \texttt{urtak} með því að taka úrtak (sample) úr vigrinum \texttt{utkomur}, sem inniheldur 20 útkomur, með endurtekningu. Þriðja línan prentar út úrtaksvigurinn. 
+\begin{enumerate}[(a)]
+    \item R virkar þannig að það er hægt að gera samanburð á öllum stökum vigurs í einu. Þannig er hægt að bæta við forritið að ofan línunni \texttt{urtak == "Bergrisi"} og niðurstaðan birtist sem vigur þar sem hvert stak er \texttt{TRUE} eða \texttt{FALSE}. Í reikningi gildir að $\texttt{TRUE} = 1$ og $\texttt{FALSE} = 0$. Þetta er haft svona til þess að hægt sé að telja hluti eins og „hve oft kom Bergrisinn upp“, með \texttt{sum(urtak == "Bergrisi")}. Svo er hægt að reikna út hlutfall Bergrisa með \texttt{(sum(urtak == "Bergrisi"))/length(urtak)}. Berið saman hlutföll Bergrisa, ef þið takið úrtak af stærðunum 5, 10, 100, 1000 og 10000. Athugið að mörgum finnst skýrara og þægilegra að forrita með því að geyma niðurstöður millireikninga í vigrum, til dæmis með \texttt{fjoldi <- sum(urtak == "Bergrisi")} og svo framvegis.
+    \item Við getum gefið útkomum tiltekin líkindi. Segjum til dæmis að við viljum láta líkindi þess að Bergrisi komi upp vera $0.7$. Þá búum við til vigur fyrir líkindin \texttt{likindi <- c(0.3, 0.7)} og biðjum um úrtak með 
+    
+    \texttt{urtak = sample(utkomur, 10, prob=likindi, replace=TRUE)}.
+    
+    Metið líkindi þess að við fáum 5 eða færri bergrisa ef við köstum 10 sinnum, með hermun: látið tölvuna kasta 10 sinnum, ítrekað, og athugið hve oft það gerist að það komi upp 5 eða færri Bergrisa. 
+    \item Það er hægt að láta R taka mörg úrtök af sömu stærð. Tökum 100 úrtök af stærð 10 (köstum tíkallinum 10 sinnum, 10 sinnum): \texttt{urtak <- replicate(100, sample(utkomur, size = 10, prob = likindi, replace = TRUE))} og látum R telja fjölda Bergrisa í hverju úrtaki með 
+    \texttt{fjoldi <- colSums(urtak=="Bergrisi")}. Að lokum er hægt að telja hve oft fjöldinn er 5 eða minni með \texttt{sum (fjoldi <= 5)}. Hvaða hlutfall fáið þið? 
+    \item Berið nú saman ykkar svör út frá tilrauninni við fræðilegu líkindin, sem fást beint með skipuninni \texttt{pbinom(5, size = 10, prob = 0.7)}. Þetta form á skipuninni reiknar út líkindin á því að fá 5 eða færri „það tókst“ útkomur, í 10 tilraunum, þar sem líkindin á „það tókst“ eru 0.7. (pbinom stendur fyrir probability of the binomial distribution), tvíkostadreifingarinnar.
+    \item Búið nú til töflu yfir fjölda Bergrisa í tíu tíkallaköstum með skipunum \texttt{table(fjoldi)} og \texttt{barplot(table(fjoldi))}.
+\end{enumerate}
+
+\section{Dreifingar og stöplarit í R}
+Til er einföld leið til að búa til stöplarit (bar chart) og mörg önnur rit, með R. Í kennslu getur verið gott að geta búið þau til og afritað yfir í önnur skjöl fyrir nemendur. Skoðið eftirfarandi kóða og útkomuna ef hann er keyrður:
+\begin{verbatim}
+    gildi <- c(0,1,2,3,4,5,6)
+    tidni <- c(1,2,4,5,4,2,1)
+    barplot(tidni, names.arg = gildi, 
+    xlab = "Gildi", ylab = "Tíðni")
+\end{verbatim}
+Búið svo til dreifingu í R, eins og á mynd \ref{sec:tidni_1}: 
+ \begin{figure}[h]
+  \includegraphics[scale=0.2, center]{tidni_1.png}
+  \caption{Tíðnidreifing með stöplariti}
+  \label{sec:tidni_1}
+\end{figure}
+Búið svo til fleiri tíðnidreifingar sem hafa sama meðalgildi en eru ekki samhverfar um það. Finnið svo leið til að birta líkindi í stað tíðni á $y$-ás.  
+\end{document}

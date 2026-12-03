@@ -1,0 +1,92 @@
+---
+title: "Tíðnigröf A–H"
+lang: is
+format:
+  html:
+    page-layout: full
+execute:
+  echo: false
+---
+
+```{r}
+#| label: fig-tidnigrof
+#| fig-width: 9
+#| fig-height: 11.5
+#| out-width: "100%"
+#| dev: quartz_png
+#| dpi: 200
+
+# Hnitin eru lesin af fyrirmyndinni og því nálgun, ekki frumgögn.
+# Í hverju grafi eru fyrst stigin (x) og síðan tíðnin (y).
+# Einhæf brúun milli mælipunkta heldur lögun ferlanna og myndar
+# ekki nýja toppa eða dali milli aðliggjandi punkta.
+ferlar <- list(
+  A = list(
+    x = c(0, 5, 10, 15, 20, 25, 30, 31, 35, 40, 45, 50, 55, 60, 67, 100),
+    y = c(0.3, 1.4, 4.5, 10.7, 21.3, 33, 39.7, 40, 37.6, 28.5,
+          16.8, 7.7, 2.8, 0.6, 0, 0)),
+  B = list(
+    x = c(0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100),
+    y = c(31, 20, 12, 6, 2, 0, 1.3, 4.8, 10, 18.5, 29)),
+  C = list(
+    x = c(0, 15, 22, 30, 35, 40, 44, 48, 51, 53, 56, 60, 65, 70, 75, 82, 100),
+    y = c(0, 0, 0.3, 2.7, 8, 17.5, 31, 46.5, 53, 51, 40.5, 23,
+          11, 4.8, 1.5, 0, 0)),
+  D = list(
+    x = c(0, 10, 20, 30, 40, 50, 52, 60, 70, 80, 90, 100),
+    y = c(0.7, 2.7, 6.1, 11.2, 17.2, 20, 20, 18.1, 12.9, 7, 2.8, 0.8),
+    ymax = 80, bil = 20),
+  E = list(
+    x = c(0, 5, 10, 15, 20, 21, 25, 30, 35, 40, 47, 53,
+          60, 65, 70, 75, 80, 81, 85, 90, 95, 100),
+    y = c(0.8, 3.2, 9.5, 18.5, 24.7, 25, 22.4, 14.8, 6.6, 1.8,
+          0, 0, 0.8, 3.7, 10, 18.7, 24.8, 25, 22.8, 14.9, 6.2, 1.5)),
+  F = list(
+    x = c(0, 7, 12, 17, 21, 25, 29, 32, 35, 40, 45, 50, 60, 70, 80, 90, 100),
+    y = c(0, 0.2, 0.9, 3.3, 8.5, 20.5, 36, 42, 37.2, 24.6, 18.5,
+          14.6, 8.6, 4.3, 1.4, 0.2, 0)),
+  G = list(
+    x = c(0, 10, 20, 30, 40, 50, 55, 60, 65, 68, 70, 73, 76, 80, 85, 90, 100),
+    y = c(0, 0.1, 1.1, 3.5, 7.5, 13, 16.5, 21, 30.5, 39, 42, 38.5,
+          28.5, 13.2, 4, 1, 0)),
+  H = list(
+    x = c(0, 10, 11, 90, 91, 100),
+    y = c(0, 0, 12.5, 12.5, 0, 0),
+    ymax = 20, bil = 5, bein = TRUE)
+)
+
+teikna_grof <- function(ferlar) {
+  # Tvö gröf í hverri röð, í sömu röð og á fyrirmyndinni.
+  stillingar <- par(mfrow = c(4, 2), mar = c(3.35, 3.55, 2.25, 0.85),
+                    mgp = c(2.15, 0.55, 0), tcl = -0.2, family = "sans")
+  on.exit(par(stillingar))
+
+  for (heiti in names(ferlar)) {
+    f <- ferlar[[heiti]]
+    ymax <- if (is.null(f$ymax)) 60 else f$ymax
+    bil <- if (is.null(f$bil)) 10 else f$bil
+    x_merki <- seq(0, 100, by = 10)
+    y_merki <- seq(0, ymax, by = bil)
+
+    plot(NA_real_, NA_real_, type = "n", xlim = c(0, 100),
+         ylim = c(0, ymax), xaxs = "i", yaxs = "i", axes = FALSE,
+         xlab = "Stig", ylab = "Tíðni", cex.lab = 1.1)
+    abline(v = x_merki, h = y_merki, col = "#d8d8d8", lwd = 0.7)
+    axis(1, at = x_merki, cex.axis = 0.95)
+    axis(2, at = y_merki, las = 1, cex.axis = 0.95)
+    box()
+    mtext(paste("Tíðnigraf", heiti), side = 3, adj = 0,
+          line = 0.65, font = 2, cex = 0.86)
+
+    if (isTRUE(f$bein)) {
+      lines(f$x, f$y, lwd = 2.3)
+    } else {
+      x <- seq(0, 100, length.out = 1001)
+      y <- splinefun(f$x, f$y, method = "monoH.FC")(x)
+      lines(x, y, lwd = 2.3)
+    }
+  }
+}
+
+teikna_grof(ferlar)
+```
